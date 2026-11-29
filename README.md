@@ -89,7 +89,7 @@ npm run build                                     # 产出根目录 dist/ 供后
 ```bash
 # 全量离线测试（缺 faiss/bs4 时测试文件自带桩，无需额外安装）
 python tests/test_prd_sessions.py    # 单个文件
-for f in tests/test_*.py; do python "$f"; done   # 全部（12 文件，310+ 断言）
+for f in tests/test_*.py; do python "$f"; done   # 全部（22 文件，660 条断言）
 ```
 
 ## MCP 接入（A5 stdio 桥 / A6 远程端点）
