@@ -63,9 +63,10 @@ export function DemoModal({ title, row, onClose, onUse, children }) {
     return () => window.removeEventListener('keydown', onKey);
   }, [onClose]);
 
-  // 壳只补「这条示例本身」的元信息：真跑耗时。置信度属于结果，由各产品自己的结果条展示，
-  // 壳再显示一遍就成了两个「置信度 80%」。
+  // 壳只补「这条示例本身」的元信息：输入规模 + 真跑耗时，成对出现才说明结果不是试出来的。
+  // 置信度属于结果，由各产品自己的结果条展示，壳再显示一遍就成了两个「置信度 80%」。
   const meta = [];
+  if (row?.input_scale) meta.push(row.input_scale);
   if (typeof row?.latency_ms === 'number') meta.push(`实测耗时 ${(row.latency_ms / 1000).toFixed(1)} 秒`);
 
   return (

@@ -212,7 +212,7 @@ export default function AgentPRD({ agent, onClose }) {
 
             <div className="prd-actions">
               <button className="btn btn-primary" onClick={generate} disabled={!canSubmit}>
-                {loading ? '正在生成（约 15–40 秒）…' : '生成 PRD'}
+                {loading ? '正在生成（约 1–2 分钟）…' : '生成 PRD'}
               </button>
               {result && !demo && (
                 <>

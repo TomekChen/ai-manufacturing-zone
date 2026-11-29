@@ -120,8 +120,10 @@ data = r.get_json()
 check("形状：agent_id + showcases", set(data) == {"agent_id", "showcases"}, str(data))
 item = data["showcases"][0]
 check("对外键收敛（无 no/ts）",
-      set(item) == {"label", "input", "output", "confidence", "coverage", "latency_ms"},
+      set(item) == {"label", "input", "output", "confidence", "coverage", "latency_ms",
+                    "input_scale"},
       str(sorted(item)))
+check("公开接口带出输入规模", item["input_scale"] == "示例输入 5 字", str(item["input_scale"]))
 check("未知产品 404", c.get("/api/agents/nope/showcases").status_code == 404)
 check("未知产品不泄内容", "showcases" not in (c.get("/api/agents/nope/showcases").get_json() or {}))
 
@@ -174,6 +176,26 @@ kb = ls.SAMPLES.get("kb-assistant") or []
 check("知识管家至少 4 组样例", len(kb) >= 4, str(len(kb)))
 check("含一条知识库里没有的问题",
       any("报销" in (s.get("question") or "") for s in kb), str(kb))
+
+print("\n[7] 示例输入规模（A14c：与实测耗时成对出现）")
+check("单行输入只给字数",
+      sc.input_scale({"text": "询盘：精密轴 φ20x100mm 5000 支"}) == "示例输入 23 字",
+      sc.input_scale({"text": "询盘：精密轴 φ20x100mm 5000 支"}))
+check("多行输入字数带行数",
+      sc.input_scale({"statement": "a 1\nb 2\nc 3", "ledger": "a 1\nb 2"}) == "示例输入 18 字 · 5 行",
+      sc.input_scale({"statement": "a 1\nb 2\nc 3", "ledger": "a 1\nb 2"}))
+check("多个单行字段不谎报行数",
+      sc.input_scale({"company": "华阳", "business": "法兰盘精加工"}) == "示例输入 8 字",
+      sc.input_scale({"company": "华阳", "business": "法兰盘精加工"}))
+check("mode 这类程序开关不计入",
+      sc.input_scale({"business": "五字业务介绍", "mode": "guide"}) == "示例输入 6 字",
+      sc.input_scale({"business": "五字业务介绍", "mode": "guide"}))
+check("空输入不硬凑数字", sc.input_scale({}) == "" and sc.input_scale(None) == "")
+check("空白字段不算规模", sc.input_scale({"text": "   "}) == "")
+for aid, samples in ls.SAMPLES.items():
+    scales = [sc.input_scale(s) for s in samples]
+    check("%s 每组样例都算得出规模" % aid, all(x.startswith("示例输入 ") for x in scales),
+          str(scales))
 
 print("\n==== %d passed, %d failed ====" % (PASS, FAIL))
 sys.exit(1 if FAIL else 0)

@@ -102,10 +102,36 @@ def set_showcase(agent_id, no, label):
     return item
 
 
+# 程序开关不是客户输入，不计入规模
+SCALE_SKIP = {"mode"}
+
+
+def input_scale(payload):
+    """示例输入的人类可读规模（字数；多行输入再补行数）。
+
+    和实测耗时成对展示：客户只看到「示例为内置样例实测结果」还不够，得知道这条结果是
+    拿多大规模的输入跑出来的——一句话的询盘跑 8 秒和一份 6 行流水跑 8 秒不是一回事。
+    规模由输入本身派生，所以候选池与出厂种子都不用回填。
+    """
+    texts = [str(v).strip() for k, v in (payload or {}).items()
+             if k not in SCALE_SKIP and isinstance(v, str) and v.strip()]
+    if not texts:
+        return ""
+    chars = sum(len(t) for t in texts)
+    # 行数只在输入本身是多行文本时才报：PRD 那种「公司/行业/业务」三个单行字段
+    # 凑成「3 行」只会让客户误以为示例是份三行文档。
+    if not any("\n" in t for t in texts):
+        return "示例输入 %d 字" % chars
+    lines = sum(len([x for x in t.splitlines() if x.strip()]) for t in texts)
+    return "示例输入 %d 字 · %d 行" % (chars, lines)
+
+
 def _public_view(item):
     """对外只给展示需要的键，内部键（样例序号、来源 job）不出门。"""
-    return {k: item.get(k) for k in
-            ("label", "input", "output", "confidence", "coverage", "latency_ms")}
+    out = {k: item.get(k) for k in
+           ("label", "input", "output", "confidence", "coverage", "latency_ms")}
+    out["input_scale"] = input_scale(item.get("input"))
+    return out
 
 
 def _now():
