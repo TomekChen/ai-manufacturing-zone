@@ -3,6 +3,17 @@ import { readError } from './api';
 
 const API_BASE = '/api';
 
+/* 售前方案师表单文案：后台版与公开版（AgentPRD.jsx）共用一份，改口径不会只改到一半。
+   行业示例按高新制造画像写：电子、半导体、新能源、精密器械。 */
+export const PRD_HINTS = {
+  company: '例如：某某精密制造股份有限公司',
+  industry: '例如：半导体封装 / SMT 电子组装 / 新能源电池 / 精密器械',
+  business: '客户主营什么、规模、现有系统（ERP/MES/PLM…）、想解决的核心问题等，越具体越好。',
+  raw: '把客户口述/微信/邮件里的需求原样贴进来，越全越好。',
+  guide: '客户还不太清楚要什么，先给一版完整方案草稿 + 待澄清问题',
+  normalize: '客户已给原始需求，整理成规范 PRD 并标注缺口/歧义',
+};
+
 
 // ── 轻量 Markdown 渲染（不引第三方库）：标题 / 粗体 / 行内码 / 有序无序列表 / 表格 / 分隔线 ──
 function inline(text) {
@@ -150,18 +161,18 @@ export default function AdminPRD({ token }) {
       <div className="prd-form">
         <div className="prd-field">
           <label>公司名称 <span className="prd-req">*</span></label>
-          <input value={company} maxLength={60} placeholder="例如：某某精密制造股份有限公司"
+          <input value={company} maxLength={60} placeholder={PRD_HINTS.company}
                  onChange={e => setCompany(e.target.value)} />
         </div>
         <div className="prd-field">
           <label>所属行业 <span className="prd-opt">（选填，留空则从业务描述推断）</span></label>
-          <input value={industry} maxLength={40} placeholder="例如：汽车零部件 / 3C 电子 / 装备制造"
+          <input value={industry} maxLength={40} placeholder={PRD_HINTS.industry}
                  onChange={e => setIndustry(e.target.value)} />
         </div>
         <div className="prd-field">
           <label>业务介绍 <span className="prd-req">*</span></label>
           <textarea value={business} maxLength={4000} rows={4}
-                    placeholder="客户主营什么、规模、现有系统（ERP/MES/PLM…）、想解决的核心问题等，越具体越好。"
+                    placeholder={PRD_HINTS.business}
                     onChange={e => setBusiness(e.target.value)} />
           <div className="prd-count">{business.length}/4000</div>
         </div>
@@ -173,13 +184,13 @@ export default function AdminPRD({ token }) {
               <input type="radio" name="prd-mode" value="guide" checked={mode === 'guide'}
                      onChange={() => setMode('guide')} />
               <span className="prd-mode-name">引导模式</span>
-              <span className="prd-mode-desc">客户还不太清楚要什么，先给一版完整方案草稿 + 待澄清问题</span>
+              <span className="prd-mode-desc">{PRD_HINTS.guide}</span>
             </label>
             <label className={`prd-mode ${mode === 'normalize' ? 'active' : ''}`}>
               <input type="radio" name="prd-mode" value="normalize" checked={mode === 'normalize'}
                      onChange={() => setMode('normalize')} />
               <span className="prd-mode-name">规范化模式</span>
-              <span className="prd-mode-desc">客户已给原始需求，整理成规范 PRD 并标注缺口/歧义</span>
+              <span className="prd-mode-desc">{PRD_HINTS.normalize}</span>
             </label>
           </div>
         </div>
@@ -188,7 +199,7 @@ export default function AdminPRD({ token }) {
           <div className="prd-field">
             <label>客户原始需求 <span className="prd-req">*</span></label>
             <textarea value={raw} maxLength={6000} rows={5}
-                      placeholder="把客户口述/微信/邮件里的需求原样贴进来，越全越好。"
+                      placeholder={PRD_HINTS.raw}
                       onChange={e => setRaw(e.target.value)} />
             <div className="prd-count">{raw.length}/6000</div>
           </div>

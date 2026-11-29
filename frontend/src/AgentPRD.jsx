@@ -1,5 +1,5 @@
 import React, { useState, useCallback, useRef } from 'react';
-import { MarkdownView } from './AdminPRD';
+import { MarkdownView, PRD_HINTS } from './AdminPRD';
 import { readError } from './api';
 import ShowcasePicker, { DemoSlot, AgentBoundary } from './Showcase';
 
@@ -166,18 +166,18 @@ export default function AgentPRD({ agent, onClose }) {
             <ShowcasePicker agentId={agent?.id} active={demo?.label} onShow={showDemo} onUse={useDemo} />
             <div className="prd-field">
               <label>公司名称 <span className="prd-req">*</span></label>
-              <input value={company} maxLength={60} placeholder="例如：某某精密制造股份有限公司"
+              <input value={company} maxLength={60} placeholder={PRD_HINTS.company}
                      onChange={e => setCompany(e.target.value)} />
             </div>
             <div className="prd-field">
               <label>所属行业 <span className="prd-opt">（选填，留空则从业务描述推断）</span></label>
-              <input value={industry} maxLength={40} placeholder="例如：汽车零部件 / 3C 电子 / 装备制造"
+              <input value={industry} maxLength={40} placeholder={PRD_HINTS.industry}
                      onChange={e => setIndustry(e.target.value)} />
             </div>
             <div className="prd-field">
               <label>业务介绍 <span className="prd-req">*</span></label>
               <textarea value={business} maxLength={4000} rows={4}
-                        placeholder="客户主营什么、规模、现有系统（ERP/MES/PLM…）、想解决的核心问题等，越具体越好。"
+                        placeholder={PRD_HINTS.business}
                         onChange={e => setBusiness(e.target.value)} />
               <div className="prd-count">{business.length}/4000</div>
             </div>
@@ -189,13 +189,13 @@ export default function AgentPRD({ agent, onClose }) {
                   <input type="radio" name="agent-prd-mode" value="guide" checked={mode === 'guide'}
                          onChange={() => setMode('guide')} />
                   <span className="prd-mode-name">引导模式</span>
-                  <span className="prd-mode-desc">客户还不太清楚要什么，先给一版完整方案草稿 + 待澄清问题</span>
+                  <span className="prd-mode-desc">{PRD_HINTS.guide}</span>
                 </label>
                 <label className={`prd-mode ${mode === 'normalize' ? 'active' : ''}`}>
                   <input type="radio" name="agent-prd-mode" value="normalize" checked={mode === 'normalize'}
                          onChange={() => setMode('normalize')} />
                   <span className="prd-mode-name">规范化模式</span>
-                  <span className="prd-mode-desc">客户已给原始需求，整理成规范 PRD 并标注缺口/歧义</span>
+                  <span className="prd-mode-desc">{PRD_HINTS.normalize}</span>
                 </label>
               </div>
             </div>
@@ -204,7 +204,7 @@ export default function AgentPRD({ agent, onClose }) {
               <div className="prd-field">
                 <label>客户原始需求 <span className="prd-req">*</span></label>
                 <textarea value={raw} maxLength={6000} rows={5}
-                          placeholder="把客户口述/微信/邮件里的需求原样贴进来，越全越好。"
+                          placeholder={PRD_HINTS.raw}
                           onChange={e => setRaw(e.target.value)} />
                 <div className="prd-count">{raw.length}/6000</div>
               </div>

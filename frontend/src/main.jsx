@@ -637,14 +637,14 @@ function App() {
         <div className="container">
           <div className="hero-tag">智能制造 · AI 转型解决方案</div>
           <h1 className="hero-title">让每家制造厂，<br />都有自己的 <span className="hero-accent">AI 供应商</span></h1>
-          <p className="hero-sub">聚焦智能制造全场景、覆盖全部门全行业的 AI 转型解决方案：售前方案、知识问答、质量检测等智能体持续接入，一个门户统一体验、统一预约、统一交付。</p>
+          <p className="hero-sub">面向电子、半导体、新能源与精密器械等高新制造企业，按研发、生产、质量、供应、经营五个环节交付 AI 智能体：售前方案、知识问答、订单录入、财务对账、场景分镜已上线，一个门户统一体验、统一预约、统一交付。</p>
           <div className="hero-actions">
             <button className="btn btn-primary" onClick={() => document.getElementById('agents')?.scrollIntoView({ behavior: 'smooth' })}>体验智能体</button>
             <button className="btn btn-ghost" onClick={() => document.getElementById('tour')?.scrollIntoView({ behavior: 'smooth' })}>3 分钟演示动线 →</button>
           </div>
           <div className="hero-stats">
             <div className="hero-stat"><b>{liveAgents.length} 个</b><span>智能体已上线</span></div>
-            <div className="hero-stat"><b>150+</b><span>项自动化测试</span></div>
+            <div className="hero-stat"><b>600+</b><span>项自动化测试</span></div>
             <div className="hero-stat"><b>引用可溯</b><span>回答附知识库出处</span></div>
             <div className="hero-stat"><b>7×24</b><span>心跳监控值守</span></div>
           </div>
@@ -657,7 +657,7 @@ function App() {
             <div className="section-tag"><span className="section-tag-line"></span>智能体套件<span className="section-tag-line"></span></div>
             <h2 className="section-title">已上线的智能体套件</h2>
             <p className="section-desc">
-              每个智能体专注一个制造场景，注册表统一调度，新场景智能体持续接入
+              每个智能体专注一个制造环节，注册表统一调度，新环节智能体持续接入
             </p>
           </div>
           {liveAgents.length > 0 && (
@@ -739,7 +739,7 @@ function App() {
           <div className="section-header">
             <div className="section-tag"><span className="section-tag-line"></span>行业场景<span className="section-tag-line"></span></div>
             <h2 className="section-title">行业场景与案例</h2>
-            <p className="section-desc">覆盖研发、生产、质量、供应链、售后的 AI 转型场景；未常驻项目支持预约演示，随叫随起。</p>
+            <p className="section-desc">案例按价值链环节分组，分组可后台增删改名；未常驻项目支持预约演示，随叫随起。</p>
           </div>
           {/* 分区展示与卡片渲染全在 Cases.jsx 一份，此处只负责把数据与回调传下去 */}
           <CaseGroups
