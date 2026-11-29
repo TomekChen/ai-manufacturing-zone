@@ -21,6 +21,9 @@ import AdminOrderMail from './AdminOrderMail';
 import AdminApproval from './AdminApproval';
 import AdminWebCapture from './AdminWebCapture';
 import AdminListing from './AdminListing';
+import { Icon, ICONS, toHex, withAlpha } from './ui';
+import CaseGroups, { AdminCategories } from './Cases';
+import { SCENARIO_OPTIONS } from './architectureData';
 
 import { API_BASE, readError, apiGet, apiPost, apiDelete, apiUpload } from './api';
 
@@ -32,72 +35,34 @@ try {
   document.documentElement.setAttribute('data-theme', 'light');
 }
 
-/* ===== SVG 图标组件 ===== */
-const Icon = ({ d, size = 22, color = 'currentColor' }) => (
-  <svg width={size} height={size} viewBox="0 0 24 24" fill="none"
-    stroke={color} strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-    <path d={d} />
-  </svg>
-);
-
-const ICONS = {
-  plus: 'M12 5v14M5 12h14',
-  edit: 'M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L10.582 16.07a4.5 4.5 0 01-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 011.13-1.897l8.932-8.931zm0 0L19.5 7.125M18 14v4.75A2.25 2.25 0 0115.75 21H5.25A2.25 2.25 0 013 18.75V8.25A2.25 2.25 0 015.25 6H10',
-  trash: 'M14.74 9l-.346 9m-4.788 0L9.26 9m9.968-3.21c.342.052.682.107 1.022.166m-1.022-.165L18.16 19.673a2.25 2.25 0 01-2.244 2.077H8.084a2.25 2.25 0 01-2.244-2.077L4.772 5.79m14.456 0a48.108 48.108 0 00-3.478-.397m-12 .562c.34-.059.68-.114 1.022-.165m0 0a48.11 48.11 0 013.478-.397m7.5 0v-.916c0-1.018-.4-1.505-1.17-1.505H11.28c-.77 0-1.17.487-1.17 1.505V5.79m7.5 0L14.74 9M18 5.79L6 5.79m6 9.19v6',
-  close: 'M6 18L18 6M6 6l12 12',
-  settings: 'M9.594 3.94c.09-.542-.433-.957-.877-.745L6.47 3.84c-.436-.18-.863.194-.793.655l.36 2.554a.93.93 0 01-.563.9l-2.012.83a.938.938 0 00-.46 1.287l1.32 2.29c.222.384.674.534 1.073.36l2.154-.916c.17-.073.36.008.454.197l.002.003c.272.58.64 1.115 1.09 1.59.146.154.15.397.01.557l-1.52 1.762a.94.94 0 00.12 1.36l2.29 1.32c.384.222.87.117 1.112-.246l.996-1.61c.11-.178.35-.25.544-.167l.005.002c.58.27 1.2.457 1.855.557.21.032.383.186.427.395l.36 2.193c.074.45.5.777.955.706l2.55-.405c.455-.072.77-.49.707-.955l-.405-2.55a.666.666 0 01.395-.427c.655-.1 1.275-.288 1.855-.557.195-.083.435-.011.544.167l.996 1.61c.242.363.728.468 1.112.246l2.29-1.32a.94.94 0 00.12-1.36l-1.52-1.762a.48.48 0 01.01-.557 6.58 6.58 0 001.09-1.59.455.455 0 01.454-.197l2.154.916c.4.173.85.023 1.073-.36l1.32-2.29a.938.938 0 00-.46-1.287l-2.012-.83a.93.93 0 01-.563-.9l.36-2.554c.07-.46-.357-.835-.793-.655L18.11 3.195c-.444-.212-.967.203-.877.745l.5 3.007a.49.49 0 01-.154.472A6.7 6.7 0 0112 12a6.7 6.7 0 01-5.58-2.58.49.49 0 01-.154-.472l.5-3.007z',
-  heart: 'M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.936 0-3.598 1.126-4.312 2.733-.714-1.607-2.376-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z',
-  login: 'M15.75 9V5.25A2.25 2.25 0 0013.5 3h-6a2.25 2.25 0 00-2.25 2.25v13.5A2.25 2.25 0 007.5 21h6a2.25 2.25 0 002.25-2.25V15m3 0l3-3m0 0l-3-3m3 3H9',
-  logout: 'M15.75 9V5.25A2.25 2.25 0 0013.5 3h-6a2.25 2.25 0 00-2.25 2.25v13.5A2.25 2.25 0 007.5 21h6a2.25 2.25 0 002.25-2.25V15M12 12h9m0 0l-3-3m3 3l-3 3',
-  sun: 'M12 3v1.5M12 19.5V21M4.22 4.22l1.06 1.06M17.72 17.72l1.06 1.06M3 12h1.5M19.5 12H21M4.22 19.78l1.06-1.06M17.72 6.28l1.06-1.06M12 7.5a4.5 4.5 0 100 9 4.5 4.5 0 000-9z',
-  moon: 'M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z',
-};
-
-/* 主题色：兼容旧的命名色（blue…）与新的十六进制色，统一转成 hex 供 CSS 变量使用 */
-const NAMED_COLORS = {
-  blue: '#3b82f6', green: '#22c55e', purple: '#a855f7',
-  orange: '#f97316', cyan: '#22d3ee', pink: '#ec4899',
-};
-function toHex(color) {
-  if (!color) return NAMED_COLORS.blue;
-  if (color.startsWith('#')) return color;
-  return NAMED_COLORS[color] || NAMED_COLORS.blue;
-}
-// 由主色生成柔和背景（叠加透明度）
-function withAlpha(hex, alpha) {
-  const h = toHex(hex).replace('#', '');
-  const r = parseInt(h.slice(0, 2), 16), g = parseInt(h.slice(2, 4), 16), b = parseInt(h.slice(4, 6), 16);
-  return `rgba(${r}, ${g}, ${b}, ${alpha})`;
-}
-
 const AGENTS_FALLBACK = [
   {
-    emoji: '🔧', color: 'blue', name: '设备医生', role: '预测性维护智能体',
+    emoji: '🔧', color: 'blue', name: '设备医生', category: 'asset', role: '预测性维护智能体',
     desc: '7×24 小时监测设备健康状态，通过振动频谱分析和温度趋势预测，提前发现潜在故障。',
     caps: ['振动频谱实时分析', '故障预警提前 7-30 天', '自动生成维护工单', '备件库存智能建议'],
   },
   {
-    emoji: '🔍', color: 'green', name: '质量鹰眼', role: 'AI 质检智能体',
+    emoji: '🔍', color: 'green', name: '质量鹰眼', category: 'qc', role: 'AI 质检智能体',
     desc: '基于深度学习的视觉检测系统，支持多种缺陷类型的实时识别与分类。',
     caps: ['检测精度 ≥ 99.5%', '支持 20+ 缺陷类型', '毫秒级响应速度', '缺陷趋势统计分析'],
   },
   {
-    emoji: '📋', color: 'purple', name: '排产大师', role: '智能排程智能体',
+    emoji: '📋', color: 'purple', name: '排产大师', category: 'prod', role: '智能排程智能体',
     desc: '多约束优化排产引擎，在交期、产能、物料、成本之间找到最优平衡点。',
     caps: ['排产效率提升 10 倍', '支持 50+ 约束条件', '动态插单快速响应', '产能利用率提升 15%'],
   },
   {
-    emoji: '🛡️', color: 'orange', name: '安全卫士', role: '安全监控智能体',
+    emoji: '🛡️', color: 'orange', name: '安全卫士', category: 'prod', role: '安全监控智能体',
     desc: '融合视频 AI 与 IoT 传感器数据，实时监测人员行为、环境参数和设备状态。',
     caps: ['违规行为实时告警', '环境参数越线预警', '应急预案自动触发', '安全报表自动生成'],
   },
   {
-    emoji: '📊', color: 'cyan', name: '数据炼金师', role: '数据分析智能体',
+    emoji: '📊', color: 'cyan', name: '数据炼金师', category: 'data', role: '数据分析智能体',
     desc: '打通 ERP、MES、SCADA 等系统数据壁垒，提供全局数据视图和智能洞察。',
     caps: ['多源数据自动融合', '自然语言查询分析', '异常模式自动发现', '管理驾驶舱实时看板'],
   },
   {
-    emoji: '⚡', color: 'pink', name: '能效管家', role: '能源优化智能体',
+    emoji: '⚡', color: 'pink', name: '能效管家', category: 'prod', role: '能源优化智能体',
     desc: '实时追踪能耗数据，识别浪费模式，自动调节设备运行参数实现节能降耗。',
     caps: ['能耗降低 20-35%', '峰谷用电智能调度', '碳排放实时核算', '节能方案自动推荐'],
   },
@@ -164,9 +129,13 @@ function ProbeBadge({ res }) {
   );
 }
 
-/* ===== 项目管理弹窗 ===== */
-function ProjectEditorModal({ project, token, onClose, onSave }) {
+/* ===== 项目管理弹窗 =====
+   分类与场景（A14a）都来自接口：卡片存的是分类 id 和架构图场景 id，
+   这里改的是归类，不把中文名写进卡片，改名也就不需要迁移数据。 */
+function ProjectEditorModal({ project, categories, token, onClose, onSave }) {
   const [name, setName] = useState(project?.name || '');
+  const [category, setCategory] = useState(project?.category || '');
+  const [scene, setScene] = useState(project?.scene || '');
   const [role, setRole] = useState(project?.role || '');
   const [desc, setDesc] = useState(project?.desc || '');
   const [url, setUrl] = useState(project?.url || '');
@@ -175,6 +144,7 @@ function ProjectEditorModal({ project, token, onClose, onSave }) {
   const [preview, setPreview] = useState(project?.image || '');
   const [caps, setCaps] = useState(project?.caps?.join('\n') || '');
   const [color, setColor] = useState(project?.color || 'blue');
+  const [emoji, setEmoji] = useState(project?.emoji || '');
   const [uploading, setUploading] = useState(false);
   const [saving, setSaving] = useState(false);
   const [formError, setFormError] = useState('');
@@ -226,6 +196,9 @@ function ProjectEditorModal({ project, token, onClose, onSave }) {
       await onSave({
         id: project?.id,
         name,
+        category,
+        scene,
+        emoji,
         role,
         desc,
         url,
@@ -245,18 +218,39 @@ function ProjectEditorModal({ project, token, onClose, onSave }) {
     <div className="modal-backdrop" onClick={onClose}>
       <div className="modal modal-lg" onClick={(e) => e.stopPropagation()}>
         <div className="modal-header">
-          <h3>{project ? '编辑项目' : '新增项目'}</h3>
+          <h3>{project?.id ? '编辑项目' : '新增项目'}</h3>
           <button className="icon-btn" onClick={onClose}><Icon d={ICONS.close} size={18} /></button>
         </div>
         <form onSubmit={handleSubmit} className="admin-form">
           <label>项目名称</label>
           <input type="text" value={name} onChange={(e) => setName(e.target.value)} placeholder="如：设备医生" required />
+          <div className="form-grid-3">
+            <div>
+              <label>图标</label>
+              <input type="text" value={emoji} onChange={(e) => setEmoji(e.target.value)} placeholder="🏭" maxLength={4} />
+            </div>
+            <div>
+              <label>所属分类</label>
+              <select value={category} onChange={(e) => setCategory(e.target.value)}>
+                <option value="">未分类（不在案例区单独成组）</option>
+                {(categories || []).map((c) => <option key={c.id} value={c.id}>{c.emoji} {c.label}</option>)}
+              </select>
+            </div>
+            <div>
+              <label>对应企业架构图场景</label>
+              <select value={scene} onChange={(e) => setScene(e.target.value)}>
+                <option value="">不关联</option>
+                {SCENARIO_OPTIONS.map((s) => <option key={s.id} value={s.id}>{s.dept} · {s.name}</option>)}
+              </select>
+            </div>
+          </div>
+          <p className="field-hint">分类和场景都只存编号：后台改分类名、架构图改场景名，这张卡不用重新保存也不会失效。图标只在没上传封面图时显示。</p>
           <label>角色/副标题</label>
           <input type="text" value={role} onChange={(e) => setRole(e.target.value)} placeholder="如：预测性维护智能体" required />
           <label>项目介绍</label>
           <textarea value={desc} onChange={(e) => setDesc(e.target.value)} rows={3} placeholder="请输入项目简介" required />
           <label>访问地址（用户点击跳转的地址）</label>
-          <input type="url" value={url} onChange={(e) => setUrl(e.target.value)} placeholder="如 http://180.127.11.169:21886/" required />
+          <input type="url" value={url} onChange={(e) => setUrl(e.target.value)} placeholder="如 http://47.115.223.159:8812/" required />
           <div className="field-actions">
             <button type="button" className="btn btn-ghost btn-sm" onClick={() => handleProbe('url')} disabled={probing}>
               <Icon d={ICONS.heart} size={14} /> {probing ? '测试中...' : '测试访问地址连通'}
@@ -311,7 +305,8 @@ function ProjectEditorModal({ project, token, onClose, onSave }) {
 }
 
 /* ===== 管理员面板 ===== */
-function AdminPanel({ config, projects, token, onClose, onChange, onAddProject, onEditProject }) {
+function AdminPanel({ config, projects, categories, token, onClose, onChange, onAddProject, onEditProject }) {
+  const categoryName = (id) => (categories || []).find((c) => c.id === id)?.label || '未分类';
   const [activeTab, setActiveTab] = useState('projects');
   const [localConfig, setLocalConfig] = useState(config || {});
 
@@ -377,6 +372,7 @@ function AdminPanel({ config, projects, token, onClose, onChange, onAddProject, 
         </div>
         <div className="admin-tabs">
           <button className={activeTab === 'projects' ? 'active' : ''} onClick={() => setActiveTab('projects')}>项目管理</button>
+          <button className={activeTab === 'categories' ? 'active' : ''} onClick={() => setActiveTab('categories')}>案例分类</button>
           <button className={activeTab === 'kb' ? 'active' : ''} onClick={() => setActiveTab('kb')}>知识库管理</button>
           <button className={activeTab === 'analytics' ? 'active' : ''} onClick={() => setActiveTab('analytics')}>问答分析</button>
           <button className={activeTab === 'eval' ? 'active' : ''} onClick={() => setActiveTab('eval')}>评测</button>
@@ -404,12 +400,13 @@ function AdminPanel({ config, projects, token, onClose, onChange, onAddProject, 
               <div className="admin-table-wrap">
                 <table className="admin-table">
                   <thead>
-                    <tr><th>名称</th><th>地址</th><th>状态</th><th>操作</th></tr>
+                    <tr><th>名称</th><th>分类</th><th>地址</th><th>状态</th><th>操作</th></tr>
                   </thead>
                   <tbody>
                     {(projects || []).map(p => (
                       <tr key={p.id}>
                         <td><strong>{p.name}</strong><div className="muted">{p.role}</div></td>
+                        <td className="muted">{categoryName(p.category)}</td>
                         <td className="muted" style={{maxWidth:260,overflow:'hidden',textOverflow:'ellipsis',whiteSpace:'nowrap'}}>{p.url}</td>
                         <td>
                           <span className={`status-pill ${p.alive ? 'online' : 'offline'}`}>
@@ -427,6 +424,7 @@ function AdminPanel({ config, projects, token, onClose, onChange, onAddProject, 
               </div>
             </>
           )}
+          {activeTab === 'categories' && <AdminCategories token={token} onChanged={onChange} />}
           {activeTab === 'kb' && <AdminKB token={token} />}
           {activeTab === 'analytics' && <AdminAnalytics token={token} />}
           {activeTab === 'eval' && <AdminEval token={token} />}
@@ -473,9 +471,6 @@ const AGENT_FLOWS = {
   'kb-assistant': ['提问题', '检索知识库', '附引用作答', '不足即明说'],
 };
 
-// 部门场景（呼应"全部门全行业 AI 转型"定位；项目卡按 scenario 字段归组，缺省归"其他"）
-const SCENARIOS = ['研发设计', '生产制造', '质量检测', '供应链', '售后服务'];
-
 // 演示动线：一条照着点就能讲的 3 分钟剧本（kind=agent 打开体验弹窗，kind=link 新窗口打开外部系统）
 const TOUR_STEPS = [
   { no: '01', title: '客户来了，先出方案', desc: '跟售前方案师聊几句需求，当场生成一份对标知识库的《AI 落地方案》草案。', cta: '打开售前方案师', kind: 'agent', agentId: 'prd-advisor' },
@@ -490,12 +485,13 @@ function App() {
   const [token, setToken] = useState(localStorage.getItem('admin_token') || '');
   const [config, setConfig] = useState(null);
   const [projects, setProjects] = useState([]);
+  const [categories, setCategories] = useState([]); // 案例分类（A14a：后台可增删改，不再写死前端）
+  const [focusScene, setFocusScene] = useState(null); // 案例卡点「对应场景」时传给架构图 { id, tick }
   const [loaded, setLoaded] = useState(false);
   const [editorProject, setEditorProject] = useState(null); // null | {} | project
   const [liveAgents, setLiveAgents] = useState([]); // 已上线智能体注册表（/api/agents）
   const [activeAgent, setActiveAgent] = useState(null); // 正在体验的智能体
   const [bookingFor, setBookingFor] = useState(null); // 预约演示：null | 项目对象
-  const [scenario, setScenario] = useState('全部'); // 行业场景筛选（P1 包装升级）
   const [theme, setTheme] = useState(() => {
     if (typeof document !== 'undefined') {
       const t = document.documentElement.getAttribute('data-theme');
@@ -506,9 +502,15 @@ function App() {
 
   const fetchData = useCallback(async () => {
     try {
-      const [cfg, projs] = await Promise.all([apiGet('/config'), apiGet('/projects')]);
+      const [cfg, projs, cats] = await Promise.all([
+        apiGet('/config'),
+        apiGet('/projects'),
+        // 分类拉不到就退化成不分组的平铺，不影响案例展示
+        apiGet('/categories').catch(() => ({ categories: [] })),
+      ]);
       setConfig(cfg);
       setProjects(projs);
+      setCategories(Array.isArray(cats?.categories) ? cats.categories : []);
     } catch (err) {
       console.error(err);
       setConfig({});
@@ -583,15 +585,11 @@ function App() {
     }
   };
 
+  // 案例卡的「对应场景」只把场景 id 交给架构图，打开详情与滚动定位都由图自己做
+  const focusScenario = (id) => setFocusScene({ id, tick: Date.now() });
+
   const displayTitle = config?.title || '智能制造专区';
   const displayAgents = projects?.length > 0 ? projects : AGENTS_FALLBACK;
-  // 行业场景筛选：项目卡按 scenario 字段归组，未标注的归"其他"
-  const scenarioOf = (p) => (SCENARIOS.includes(p.scenario) ? p.scenario : '其他');
-  const hasOther = (displayAgents || []).some((p) => scenarioOf(p) === '其他');
-  const shownProjects = scenario === '全部'
-    ? displayAgents
-    : displayAgents.filter((p) => scenarioOf(p) === scenario);
-
   if (!loaded) return <div className="loading">加载中...</div>;
 
   return (
@@ -743,78 +741,21 @@ function App() {
             <h2 className="section-title">行业场景与案例</h2>
             <p className="section-desc">覆盖研发、生产、质量、供应链、售后的 AI 转型场景；未常驻项目支持预约演示，随叫随起。</p>
           </div>
-          <div className="scenario-chips">
-            {['全部', ...SCENARIOS, ...(hasOther ? ['其他'] : [])].map((s) => (
-              <button key={s} className={`scenario-chip${scenario === s ? ' active' : ''}`} onClick={() => setScenario(s)}>{s}</button>
-            ))}
-          </div>
-          <div className="agents-grid">
-            {shownProjects.map((a, i) => {
-              const pc = toHex(a.color);
-              return (
-              <div className="agent-card" key={a.id || i} style={{ '--proj-color': pc, '--proj-soft': withAlpha(pc, 0.14), '--proj-glow': withAlpha(pc, 0.35) }}>
-                <div className="agent-image-wrap">
-                  {a.image ? (
-                    <img src={a.image} alt={a.name} className="agent-image" />
-                  ) : (
-                    <div className="agent-image agent-image-fallback" style={{ background: `linear-gradient(135deg, ${withAlpha(pc, 0.55)}, ${pc})` }}>
-                      <span>{a.emoji || '🤖'}</span>
-                    </div>
-                  )}
-                  {isAdmin && a.id && (
-                    <div className="agent-card-actions">
-                      <button className="agent-card-action" onClick={() => { setShowAdmin(false); setEditorProject(a); }} title="编辑"><Icon d={ICONS.edit} size={14} /></button>
-                      <button className="agent-card-action danger" onClick={() => deleteProject(a.id)} title="删除"><Icon d={ICONS.trash} size={14} /></button>
-                    </div>
-                  )}
-                </div>
-                <div className="agent-header">
-                  <div className="agent-avatar" style={{ background: `linear-gradient(135deg, ${withAlpha(pc, 0.55)}, ${pc})` }}>
-                    {a.image ? <img src={a.image} alt={a.name} /> : <span>{a.emoji || '🤖'}</span>}
-                  </div>
-                  <div>
-                    <div className="agent-name">{a.name}</div>
-                    <div className="agent-role">{a.role}</div>
-                  </div>
-                </div>
-                <p className="agent-desc">{a.desc}</p>
-                {Array.isArray(a.caps) && a.caps.length > 0 && (
-                  <ul className="agent-capabilities">
-                    {a.caps.map((c, j) => <li key={j}>{c}</li>)}
-                  </ul>
-                )}
-                <div className="agent-footer">
-                  <div className={`agent-status ${a.alive ? 'online' : 'offline'}`}>
-                    <span className="agent-status-dot"></span>
-                    {a.alive ? '运行中' : '待演示'}
-                  </div>
-                  {a.alive ? (
-                    a.url && <a className="agent-link" href={a.url} target="_blank" rel="noreferrer">访问项目 →</a>
-                  ) : (
-                    /* 项目未常驻时，把死链换成预约演示入口（提交后邮件通知管理员） */
-                    <button className="btn btn-primary btn-sm" onClick={() => setBookingFor(a)}>预约演示</button>
-                  )}
-                </div>
-              </div>
-              );
-            })}
-            {shownProjects.length === 0 && (
-              <p className="scenario-empty">该场景的项目正在整理中，欢迎预约演示，按需定制。</p>
-            )}
-            {isAdmin && (
-              <button className="agent-card agent-add-card" onClick={() => setEditorProject({})}>
-                <div className="agent-add-inner">
-                  <div className="agent-add-icon"><Icon d={ICONS.plus} size={40} /></div>
-                  <div className="agent-add-title">添加项目</div>
-                  <div className="agent-add-desc">上传图片、填写信息并接入新项目</div>
-                </div>
-              </button>
-            )}
-          </div>
+          {/* 分区展示与卡片渲染全在 Cases.jsx 一份，此处只负责把数据与回调传下去 */}
+          <CaseGroups
+            projects={displayAgents}
+            categories={categories}
+            isAdmin={isAdmin}
+            onEdit={(a) => { setShowAdmin(false); setEditorProject(a); }}
+            onDelete={deleteProject}
+            onBook={setBookingFor}
+            onAdd={(cid) => { setShowAdmin(false); setEditorProject({ category: cid }); }}
+            onScene={focusScenario}
+          />
         </div>
       </section>
 
-      <ArchitectureDiagram />
+      <ArchitectureDiagram focusScene={focusScene} />
 
       <KnowledgeQA />
 
@@ -833,6 +774,7 @@ function App() {
         <AdminPanel
           config={config}
           projects={projects}
+          categories={categories}
           token={token}
           onClose={() => setShowAdmin(false)}
           onChange={fetchData}
@@ -842,7 +784,8 @@ function App() {
       )}
       {editorProject !== null && (
         <ProjectEditorModal
-          project={editorProject.id ? editorProject : null}
+          project={editorProject}
+          categories={categories}
           token={token}
           onClose={() => setEditorProject(null)}
           onSave={saveProject}

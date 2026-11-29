@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { ARCHITECTURE, findAgentByScenario, getAgentsByDepartment, getDepartmentById } from './architectureData';
 import './architecture.css';
 
@@ -81,7 +81,7 @@ function OrgTree() {
 }
 
 /* ===== 第一层：部门-岗位-业务场景 ===== */
-function DepartmentLayer({ onScenarioClick }) {
+function DepartmentLayer({ onScenarioClick, activeScene }) {
   const { departments } = ARCHITECTURE;
   return (
     <div className="arch-layer arch-dept-layer">
@@ -112,7 +112,8 @@ function DepartmentLayer({ onScenarioClick }) {
               {dept.scenarios.map((s) => (
                 <button
                   key={s.id}
-                  className="arch-scenario-box"
+                  id={'arch-scene-' + s.id}
+                  className={`arch-scenario-box${activeScene === s.id ? ' active' : ''}`}
                   onClick={() => onScenarioClick(s.id)}
                   style={{ '--dept-color': dept.color }}
                 >
@@ -392,14 +393,30 @@ function DetailSidebar({ data, onClose }) {
   );
 }
 
-/* ===== 主组件 ===== */
-export default function ArchitectureDiagram() {
+/* ===== 主组件 =====
+   focusScene 供案例卡「对应场景」调用：外部传 { id, tick }，内部复用同一个
+   handleScenarioClick 打开详情，不再另写一份组装 sidebarData 的代码。
+   带 tick 是为了连点同一张卡的场景也能再次触发。 */
+export default function ArchitectureDiagram({ focusScene }) {
   const [sidebarData, setSidebarData] = useState(null);
+  const [activeScene, setActiveScene] = useState('');
 
   const handleScenarioClick = (scenarioId) => {
     const data = findAgentByScenario(scenarioId);
-    if (data) setSidebarData(data);
+    if (!data) return;
+    setSidebarData(data);
+    setActiveScene(scenarioId);
   };
+
+  /* 案例卡点「对应场景」：复用同一个点击逻辑打开详情，再把这个场景盒子滚到视野内。
+     定位写在图内部，因为只有它知道场景盒子长在哪儿。 */
+  useEffect(() => {
+    if (!focusScene || !focusScene.id) return;
+    handleScenarioClick(focusScene.id);
+    const el = document.getElementById('arch-scene-' + focusScene.id) || document.getElementById('architecture');
+    if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [focusScene]);
 
   const handleAgentClick = (agentId) => {
     // 找到该智能体对应的第一个场景
@@ -435,7 +452,7 @@ export default function ArchitectureDiagram() {
           <EnterpriseLayer />
           <OrgTree />
           <LayerConnector />
-          <DepartmentLayer onScenarioClick={handleScenarioClick} />
+          <DepartmentLayer onScenarioClick={handleScenarioClick} activeScene={activeScene} />
           <LayerConnector />
           <AgentLayer onAgentClick={handleAgentClick} />
           <LayerConnector />

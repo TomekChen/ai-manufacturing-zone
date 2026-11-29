@@ -1,8 +1,9 @@
 # -*- coding: utf-8 -*-
-"""门户展示域（R5 自 app.py 拆出）：外观配置、项目卡 CRUD、探活心跳。
+"""门户展示域（R5 自 app.py 拆出）：外观配置、项目卡 CRUD、案例分类 CRUD、探活心跳。
 
-一个变更理由：首页对外呈现什么、活不活着。项目卡后台异步心跳、
+一个变更理由：首页对外呈现什么、怎么归组、活不活着。项目卡后台异步心跳、
 保存后异步复测（不阻塞响应）的行为保持与拆分前一致。
+分类是数据不是常量：卡片挂 category（分类 id），改名不迁移、删分类只解绑。
 """
 import time
 import secrets
@@ -14,8 +15,9 @@ from requests.packages.urllib3.exceptions import InsecureRequestWarning
 requests.packages.urllib3.disable_warnings(InsecureRequestWarning)
 from flask import Blueprint, request, jsonify
 
-from core import (CONFIG_FILE, PROJECTS_FILE, DEFAULT_CONFIG,
-                  load_json, save_json, get_config, get_projects, require_admin)
+from core import (CONFIG_FILE, DEFAULT_CONFIG,
+                  save_json, get_config, get_projects, save_projects,
+                  get_categories, save_categories, upsert_by_id, remove_by_id, require_admin)
 
 bp = Blueprint("portal", __name__)
 
@@ -71,7 +73,7 @@ def heartbeat_all():
         p["last_check"] = datetime.now().isoformat()
         if was_alive != is_alive:
             changed = True
-    save_json(PROJECTS_FILE, projects)
+    save_projects(projects)
     return changed
 
 
@@ -142,6 +144,22 @@ def api_projects():
     return jsonify(get_projects())
 
 
+def _category_counts():
+    """各分类下的案例数（空串=未挂分类）。读一次项目表，公开端点与后台面板共用。"""
+    counts = {}
+    for p in get_projects():
+        cid = p.get("category") or ""
+        counts[cid] = counts.get(cid, 0) + 1
+    return counts
+
+
+@bp.route("/api/categories", methods=["GET"])
+def api_categories():
+    """案例分类：对外分区展示与后台维护面板读同一份数据，带每类案例数，前端不再自己数。"""
+    counts = _category_counts()
+    return jsonify({"categories": [dict(c, count=counts.get(c["id"], 0)) for c in get_categories()]})
+
+
 @bp.route("/api/admin/projects", methods=["GET", "POST"])
 @require_admin
 def api_admin_projects():
@@ -161,6 +179,10 @@ def api_admin_projects():
         "image": (payload.get("image") or "").strip(),
         "caps": [c.strip() for c in payload.get("caps", []) if c.strip()],
         "color": (payload.get("color") or "blue").strip(),
+        "emoji": (payload.get("emoji") or "").strip(),
+        # 分类只挂 id（改名零迁移）；scene 关联企业架构图的场景 id，可留空
+        "category": (payload.get("category") or "").strip(),
+        "scene": (payload.get("scene") or "").strip(),
         "alive": False,
         "last_check": datetime.now().isoformat(),
     }
@@ -178,24 +200,53 @@ def api_admin_projects():
     # 保存时不阻塞等待心跳，返回后由后台异步检测
     proj["alive"] = False
 
-    existing_ids = {p["id"] for p in projects}
-    if payload.get("id") in existing_ids:
-        projects = [p if p["id"] != payload["id"] else {**p, **proj} for p in projects]
-    else:
-        projects.append(proj)
-
-    save_json(PROJECTS_FILE, projects)
+    save_projects(upsert_by_id(projects, proj))
     # 异步触发一次心跳检测，让前端尽快看到最新状态，但不阻塞保存响应
     threading.Thread(target=lambda: (time.sleep(1), heartbeat_all()), daemon=True).start()
-    return jsonify(projects)
+    return jsonify(get_projects())
 
 
 @bp.route("/api/admin/projects/<pid>", methods=["DELETE"])
 @require_admin
 def api_admin_delete_project(pid):
-    projects = [p for p in get_projects() if p["id"] != pid]
-    save_json(PROJECTS_FILE, projects)
+    projects = remove_by_id(get_projects(), pid)
+    save_projects(projects)
     return jsonify(projects)
+
+
+@bp.route("/api/admin/categories", methods=["POST"])
+@require_admin
+def api_admin_categories():
+    """新增或修改分类（按 id upsert）。id 一经生成即固定：改名只动 label，卡片挂的是 id，无需迁移。"""
+    payload = request.get_json(force=True) or {}
+    label = (payload.get("label") or "").strip()
+    if not label:
+        return jsonify({"error": "label is required"}), 400
+    try:
+        order = int(payload.get("order") or 100)
+    except (TypeError, ValueError):
+        return jsonify({"error": "order must be an integer"}), 400
+    cat = {
+        "id": (payload.get("id") or "").strip() or secrets.token_hex(8),
+        "label": label,
+        "desc": (payload.get("desc") or "").strip(),
+        "emoji": (payload.get("emoji") or "📁").strip(),
+        "color": (payload.get("color") or "#3b82f6").strip(),
+        "order": order,
+    }
+    rows = upsert_by_id(get_categories(), cat)
+    save_categories(rows)
+    return jsonify({"categories": rows})
+
+
+@bp.route("/api/admin/categories/<cid>", methods=["DELETE"])
+@require_admin
+def api_admin_delete_category(cid):
+    """删分类只解绑不删案例：卡片挂不上分类时前端归入「未分类」，永不因删分类丢内容。"""
+    rows = remove_by_id(get_categories(), cid)
+    save_categories(rows)
+    detached = sum(1 for p in get_projects() if p.get("category") == cid)
+    return jsonify({"categories": rows, "detached": detached})
 
 
 @bp.route("/api/admin/heartbeat", methods=["POST"])

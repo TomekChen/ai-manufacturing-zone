@@ -330,6 +330,19 @@
 .arch-scenario-box:active {
   transform: translateY(0);
 }
+/* 案例卡点「对应场景」跳过来时高亮这一格，闪两下再稳定描边，让客户看得见位置 */
+.arch-scenario-box.active {
+  border-color: var(--dept-color, #3b82f6);
+  color: var(--ink-strong, #fff);
+  background: color-mix(in srgb, var(--dept-color, #3b82f6) 18%, transparent);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--dept-color, #3b82f6) 45%, transparent);
+  animation: arch-scene-flash 1.1s ease-out 2;
+}
+@keyframes arch-scene-flash {
+  0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--dept-color, #3b82f6) 60%, transparent); }
+  70% { box-shadow: 0 0 0 10px transparent; }
+  100% { box-shadow: 0 0 0 2px color-mix(in srgb, var(--dept-color, #3b82f6) 45%, transparent); }
+}
 
 /* ===== 第二层：智能体集群 ===== */
 .arch-agent-layer {

@@ -863,3 +863,13 @@ export function getAgentsByDepartment(deptId) {
 export function getDepartmentById(deptId) {
   return ARCHITECTURE.departments.find((d) => d.id === deptId);
 }
+
+/* ===== 场景索引（A14a）：案例卡与企业架构图共用同一份场景定义 =====
+   案例卡只存 scene（场景 id），显示名、后台下拉选项都从这张表派生，不再各处抄一份场景名。 */
+export const SCENARIO_OPTIONS = ARCHITECTURE.departments.flatMap((d) =>
+  d.scenarios.map((s) => ({ id: s.id, name: s.name, dept: d.name })));
+
+export function scenarioName(scenarioId) {
+  const hit = SCENARIO_OPTIONS.find((s) => s.id === scenarioId);
+  return hit ? hit.name : '';
+}

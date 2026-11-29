@@ -605,6 +605,13 @@ img { max-width: 100%; display: block; }
 .icon-btn:hover { color: var(--ink); background: var(--surface-2); }
 
 .admin-form { padding: 24px; display: flex; flex-direction: column; gap: 14px; }
+/* 短字段并排（如案例的图标 + 分类 + 场景），窄屏自动回落到一列 */
+.form-grid-2, .form-grid-3 { display: grid; column-gap: 16px; }
+.form-grid-2 { grid-template-columns: 1fr 1fr; }
+.form-grid-3 { grid-template-columns: 96px 1fr 1fr; }
+.form-grid-2 > div, .form-grid-3 > div { display: flex; flex-direction: column; gap: 14px; }
+@media (max-width: 900px) { .form-grid-3 { grid-template-columns: 1fr 1fr; row-gap: 14px; } }
+@media (max-width: 720px) { .form-grid-2, .form-grid-3 { grid-template-columns: 1fr; row-gap: 14px; } }
 .admin-form label {
   font-size: 13px; font-weight: 500; color: var(--ink);
   margin-bottom: -6px;
@@ -660,12 +667,15 @@ img { max-width: 100%; display: block; }
 .admin-tabs {
   display: flex; gap: 8px; padding: 12px 24px 0;
   border-bottom: 1px solid var(--hairline);
+  /* 标签会随功能增加，换行会把字竖排，改成单行横向滚动 */
+  overflow-x: auto;
 }
 .admin-tabs button {
   background: transparent; border: none; color: var(--muted);
   padding: 10px 16px; font-size: 14px; cursor: pointer;
   border-bottom: 2px solid transparent; margin-bottom: -1px;
   transition: all 0.2s ease;
+  flex: none; white-space: nowrap;
 }
 .admin-tabs button:hover { color: var(--ink); }
 .admin-tabs button.active { color: var(--accent); border-bottom-color: var(--accent); }
@@ -1469,6 +1479,30 @@ a.qa-source-name:hover { color: var(--accent); }
 .scenario-chip:hover { color: var(--accent); border-color: var(--accent); }
 .scenario-chip.active { color: #fff; background: var(--accent); border-color: var(--accent); }
 .scenario-empty { text-align: center; color: var(--faint); padding: 24px 0; }
+
+/* ===== 案例分区（A14a）：分类由接口驱动，一个分类一个区块 ===== */
+.case-group { margin-top: 34px; scroll-margin-top: 84px; }
+.case-group-head {
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+  margin-bottom: 16px; padding-bottom: 11px; border-bottom: 1px dashed var(--hairline);
+}
+.case-group-dot { width: 9px; height: 9px; border-radius: 50%; flex: none; }
+.case-group-name { font-size: 16.5px; font-weight: 700; letter-spacing: .3px; }
+.case-group-count {
+  font-size: 12px; color: var(--faint); border: 1px solid var(--hairline);
+  border-radius: 999px; padding: 2px 9px;
+}
+.case-group-desc { font-size: 12.5px; color: var(--faint); flex: 1 1 240px; line-height: 1.6; }
+.case-scene { margin: 12px 0 0; font-size: 12.5px; color: var(--faint); }
+.case-scene-btn {
+  background: none; border: none; padding: 0; margin-left: 2px; cursor: pointer;
+  color: var(--accent); font-size: 12.5px; text-decoration: underline dotted;
+  text-underline-offset: 3px;
+}
+.case-scene-btn:hover { text-decoration-style: solid; }
+@media (max-width: 860px) {
+  .case-group-desc { flex: 1 1 100%; order: 3; }
+}
 @media (max-width: 860px) {
   .tour-grid { grid-template-columns: 1fr; }
   .hero { padding: 64px 0 48px; }
