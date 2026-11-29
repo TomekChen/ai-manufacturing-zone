@@ -36,6 +36,19 @@ export function DemoNote() {
   return <div className="prd-sources" style={{ color: '#0369a1' }}>ℹ️ {DEMO_NOTE}</div>;
 }
 
+/* ===== 这一步的边界（A14b）=====
+   客户最怕「AI 说完了然后呢」。每个智能体在注册表里写清产出到哪为止、哪些必须人来确认，
+   体验弹窗结果区原样显示。渲染只有一份：五个弹窗（含知识问答）各自传 agent.boundary 字符串。 */
+export function AgentBoundary({ text }) {
+  if (!text) return null;
+  return (
+    <div className="agent-boundary">
+      <span className="agent-boundary-label">这一步的边界</span>
+      <span className="agent-boundary-text">{text}</span>
+    </div>
+  );
+}
+
 /* ===== 示例查看弹窗（A13）=====
    「看示例」点下去必须当场看到东西。A12 把示例结果塞进弹窗正文，位置在表单下方，
    笔记本一屏放不下，客户点了以为按钮坏了。改成独立浮层：壳只管遮罩、标题、口径

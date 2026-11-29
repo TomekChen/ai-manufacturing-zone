@@ -1,6 +1,7 @@
 import React, { useState, useRef, useEffect, useCallback } from 'react';
 import renderMarkdown from './markdown';
 import { readError } from './api';
+import { AgentBoundary } from './Showcase';
 
 const API_BASE = '/api';
 const STORE_KEY = 'kb_chats_v1';
@@ -26,7 +27,7 @@ function saveChats(chats) {
 }
 
 /* ===== 首页「知识库问答」：多会话侧栏 + 意图路由 + 多轮上下文 + 公开上传 ===== */
-export default function KnowledgeQA() {
+export default function KnowledgeQA({ agent }) {
   const [chats, setChats] = useState(loadChats);
   const [activeId, setActiveId] = useState(() => localStorage.getItem(ACTIVE_KEY) || '');
   const [question, setQuestion] = useState('');
@@ -283,6 +284,7 @@ export default function KnowledgeQA() {
               </button>
               <input ref={fileRef} type="file" accept=".txt,.md,.pdf" onChange={upload} hidden />
             </form>
+            <AgentBoundary text={agent?.boundary} />
             {uploadMsg && (
               <div className={`qa-upload-msg ${uploadMsg.ok ? 'ok' : 'err'}`}>{uploadMsg.text}</div>
             )}

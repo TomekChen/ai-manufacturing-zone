@@ -757,7 +757,8 @@ function App() {
 
       <ArchitectureDiagram focusScene={focusScene} />
 
-      <KnowledgeQA />
+      {/* 知识问答的「这一步的边界」取自注册表元数据，不在前端另写一份 */}
+      <KnowledgeQA agent={liveAgents.find((a) => a.id === 'kb-assistant')} />
 
       <footer className="footer">
         <LinkFooter isAdmin={isAdmin} token={token} />

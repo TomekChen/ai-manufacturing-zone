@@ -45,6 +45,8 @@ class OrderCatcherAgent(AgentBase):
     endpoint = "/api/agents/order-catcher/run"
     triggers = ["订单", "抓单", "询盘", "下单", "漏单"]
     ui = "order"
+    boundary = ("抽取结果是待确认的工单草稿，金额、数量、单价、交期以原始单据为准；"
+                "人工确认后才写入 ERP，也不会自动回复客户。")
 
     def available(self):
         return kb_prd.has_api_key()

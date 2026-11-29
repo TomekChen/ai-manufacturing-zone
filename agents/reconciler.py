@@ -96,6 +96,8 @@ class ReconcilerAgent(AgentBase):
     endpoint = "/api/agents/reconciler/run"
     triggers = ["对账", "流水核对", "核销", "未达账", "银企"]
     ui = "recon"
+    boundary = ("只做逐笔比对与差异归类，不改账、不出凭证；"
+                "疑似匹配和未达账项要财务复核后才能入账。")
 
     def available(self):
         return kb_prd.has_api_key()

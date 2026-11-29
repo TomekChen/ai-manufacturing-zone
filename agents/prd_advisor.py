@@ -28,6 +28,8 @@ class PrdAdvisorAgent(AgentBase):
     endpoint = "/api/agents/prd-advisor/run"
     triggers = ["prd", "方案", "需求文档", "售前", "标书", "可行性"]
     ui = "prd"
+    boundary = ("产出的是需求梳理与功能清单草案，用来跟客户对齐范围；"
+                "报价、工期、接口清单和承诺指标都要售前与交付确认后才对客户生效。")
 
     def available(self):
         return kb_prd.has_api_key()

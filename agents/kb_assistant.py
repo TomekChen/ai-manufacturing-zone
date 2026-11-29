@@ -28,6 +28,8 @@ class KbAssistantAgent(AgentBase):
     endpoint = "/api/agents/kb-assistant/run"
     triggers = ["知识库", "问答", "咨询", "查询", "是什么", "怎么查", "科普", "介绍一下", "了解"]
     ui = "qa"
+    boundary = ("只回答知识库里已有依据的内容，缺依据会明确说不知道；"
+                "具体报价、合同条款和现场改造可行性一律转人工，不由模型下结论。")
 
     def available(self):
         return runtime.kb_ask is not None

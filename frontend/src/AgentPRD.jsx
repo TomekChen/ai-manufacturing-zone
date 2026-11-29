@@ -1,7 +1,7 @@
 import React, { useState, useCallback, useRef } from 'react';
 import { MarkdownView } from './AdminPRD';
 import { readError } from './api';
-import ShowcasePicker, { DemoSlot } from './Showcase';
+import ShowcasePicker, { DemoSlot, AgentBoundary } from './Showcase';
 
 
 /* ===== 售前方案师 · 公开在线体验弹窗（A1 曳光弹，A2 接入注册表） =====
@@ -265,6 +265,7 @@ export default function AgentPRD({ agent, onClose }) {
                   </span>
                 )}
               </div>
+              <AgentBoundary text={agent?.boundary} />
               {view.sources && view.sources.length > 0 && (
                 <div className="prd-sources">
                   参考来源：

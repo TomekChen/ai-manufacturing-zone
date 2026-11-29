@@ -1,6 +1,6 @@
 import React, { useState, useCallback } from 'react';
 import { readError } from './api';
-import ShowcasePicker, { DemoSlot } from './Showcase';
+import ShowcasePicker, { DemoSlot, AgentBoundary } from './Showcase';
 
 /* ===== 场景分镜师 · 公开在线体验弹窗（第五个上线智能体） =====
    品牌/行业输入 → 分镜脚本（场景顺序/内容/静帧提示词/镜头衔接）。
@@ -99,6 +99,7 @@ export default function AgentScenes({ agent, onClose }) {
                   置信度：{typeof confidence === 'number' ? Math.round(confidence * 100) + '%' : '—'}
                 </span>
               </div>
+              <AgentBoundary text={agent?.boundary} />
               {plan.brand && (
                 <div style={{ margin: '10px 0', fontSize: 15, fontWeight: 600 }}>
                   {plan.brand} · 滚动漫游分镜

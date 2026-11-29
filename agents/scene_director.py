@@ -48,6 +48,8 @@ class SceneDirectorAgent(AgentBase):
     endpoint = "/api/agents/scene-director/run"
     triggers = ["分镜", "漫游", "场景动画", "分镜脚本", "镜头脚本"]
     ui = "scenes"
+    boundary = ("产出的是分镜脚本和素材清单，不生成成品视频；"
+                "画面里出现的数据、品牌和产线表述要人工核对后才对外使用。")
 
     def available(self):
         return kb_prd.has_api_key()

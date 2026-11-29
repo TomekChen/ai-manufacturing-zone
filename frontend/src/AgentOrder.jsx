@@ -1,6 +1,6 @@
 import React, { useState, useCallback } from 'react';
 import { readError } from './api';
-import ShowcasePicker, { DemoSlot } from './Showcase';
+import ShowcasePicker, { DemoSlot, AgentBoundary } from './Showcase';
 
 /* ===== 订单机器人 · 公开在线体验弹窗（A7 第三个上线智能体） =====
    粘贴订单原文（邮件/网页询盘/聊天记录）→ 后端抽成结构化工单。
@@ -142,6 +142,7 @@ export default function AgentOrder({ agent, onClose }) {
                   {submitting ? '提交中…' : '提交人工审批'}
                 </button>
               </div>
+              <AgentBoundary text={agent?.boundary} />
               {approvalMsg && <div style={{ margin: '8px 0', fontSize: 13, color: '#15803d' }}>{approvalMsg}</div>}
               {missing.length > 0 && (
                 <div className="prd-sources" style={{ color: '#b45309' }}>

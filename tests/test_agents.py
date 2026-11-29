@@ -267,9 +267,22 @@ def test_endpoints():
     check("admin PRD 端点未登录仍 401", r.status_code == 401)
 
 
+def test_boundary_meta():
+    """A14b：每个上线智能体都要写清「这一步的边界」，公开元数据必须带出去。"""
+    print("\n[boundary / A14b]")
+    # list_agents 对外给的就是 meta 字典，正好验到公开 API 的形状
+    for meta in agents.list_agents(only_live=True):
+        text = meta.get("boundary") or ""
+        check("%s meta.boundary 非空" % meta["id"], len(text) >= 20)
+        # 边界要说清「不做什么」，只写功能描述等于没写
+        check("%s boundary 含人工确认口径" % meta["id"],
+              any(k in text for k in ("人工", "复核", "确认", "转人工", "核对")))
+
+
 if __name__ == "__main__":
     test_registry_unit()
     test_endpoints()
     test_kb_assistant()  # 必须在 test_endpoints 之后：dispatch 限流桶计数断言依赖调用顺序
+    test_boundary_meta()
     print("\n==== %d passed, %d failed ====" % (PASS, FAIL))
     sys.exit(1 if FAIL else 0)

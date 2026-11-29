@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { ARCHITECTURE, findAgentByScenario, getAgentsByDepartment, getDepartmentById } from './architectureData';
+import { AgentBoundary } from './Showcase';
 import './architecture.css';
 
 /* ===== 层间连接箭头 ===== */
@@ -352,6 +353,7 @@ function DetailSidebar({ data, onClose }) {
                 </div>
               </div>
               <p className="arch-sidebar-agent-desc">{agent.desc}</p>
+              <AgentBoundary text={agent.boundary} />
               <div className="arch-sidebar-agent-caps">
                 {agent.capabilities.map((c, i) => (
                   <span key={i} className="arch-cap-tag" style={{ borderColor: agent.color + '60', color: agent.color }}>{c}</span>
@@ -370,6 +372,7 @@ function DetailSidebar({ data, onClose }) {
                 <span key={i} className="arch-cap-tag" style={{ borderColor: agent.color + '60', color: agent.color }}>{c}</span>
               ))}
             </div>
+            <AgentBoundary text={agent.boundary} />
           </div>
         )}
 

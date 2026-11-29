@@ -1,6 +1,6 @@
 import React, { useState, useCallback } from 'react';
 import { readError } from './api';
-import ShowcasePicker, { DemoSlot } from './Showcase';
+import ShowcasePicker, { DemoSlot, AgentBoundary } from './Showcase';
 
 /* ===== 对账助手 · 公开在线体验弹窗（A9 第四个上线智能体） =====
    粘贴银行流水（必填）+ 应收应付台账（可选）→ 后端逐笔比对：
@@ -215,6 +215,7 @@ export default function AgentRecon({ agent, onClose }) {
                   {submitting ? '提交中…' : '提交人工审批'}
                 </button>
               </div>
+              <AgentBoundary text={agent?.boundary} />
               {approvalMsg && <div style={{ margin: '8px 0', fontSize: 13, color: '#15803d' }}>{approvalMsg}</div>}
               {(summary.matched_count !== undefined || matched.length > 0) && (
                 <div className="prd-sources">
