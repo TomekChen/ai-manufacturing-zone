@@ -18,7 +18,8 @@
     "category": "rd",
     "scene": "",
     "alive": true,
-    "last_check": "2026-11-29T22:51:59.348927"
+    "last_check": "2026-11-30T09:21:22.122787",
+    "scenario": "研发设计"
   },
   {
     "id": "90de49521c23b4f6",
@@ -39,7 +40,8 @@
     "category": "rd",
     "scene": "eng-bom",
     "alive": true,
-    "last_check": "2026-11-29T22:51:59.395285"
+    "last_check": "2026-11-30T09:21:22.125182",
+    "scenario": "研发设计"
   },
   {
     "id": "b3054266b8f2a68e",
@@ -60,7 +62,8 @@
     "category": "rd",
     "scene": "",
     "alive": true,
-    "last_check": "2026-11-29T22:51:59.442532"
+    "last_check": "2026-11-30T09:21:22.127657",
+    "scenario": "研发设计"
   },
   {
     "id": "da243c4a662c54dd",
@@ -81,7 +84,8 @@
     "category": "qc",
     "scene": "qa-visual",
     "alive": true,
-    "last_check": "2026-11-29T22:51:59.490428"
+    "last_check": "2026-11-30T09:21:22.130626",
+    "scenario": "质量检测"
   },
   {
     "id": "b449086ca99feffb",
@@ -102,7 +106,8 @@
     "category": "qc",
     "scene": "",
     "alive": true,
-    "last_check": "2026-11-29T22:51:59.550081"
+    "last_check": "2026-11-30T09:21:22.132541",
+    "scenario": "质量检测"
   },
   {
     "id": "87335df1ab56647c",
@@ -123,7 +128,8 @@
     "category": "asset",
     "scene": "adm-equip",
     "alive": true,
-    "last_check": "2026-11-29T22:51:59.584020"
+    "last_check": "2026-11-30T09:21:22.136059",
+    "scenario": "生产制造"
   },
   {
     "id": "b37aaa580ba00dd4",
@@ -144,7 +150,8 @@
     "category": "data",
     "scene": "qa-visual",
     "alive": true,
-    "last_check": "2026-11-29T22:51:59.641520"
+    "last_check": "2026-11-30T09:21:22.137955",
+    "scenario": "其他"
   },
   {
     "id": "8ce2cb81af58a21f",
@@ -165,7 +172,8 @@
     "category": "data",
     "scene": "",
     "alive": true,
-    "last_check": "2026-11-29T22:51:59.690409"
+    "last_check": "2026-11-30T09:21:22.139840",
+    "scenario": "其他"
   },
   {
     "id": "de2ccd20033d13fc",
@@ -186,7 +194,8 @@
     "category": "platform",
     "scene": "",
     "alive": true,
-    "last_check": "2026-11-29T22:51:59.732846"
+    "last_check": "2026-11-30T09:21:22.141826",
+    "scenario": "其他"
   },
   {
     "id": "20606cf1b5dd40fa",
@@ -207,7 +216,8 @@
     "category": "market",
     "scene": "",
     "alive": true,
-    "last_check": "2026-11-29T22:51:59.785173"
+    "last_check": "2026-11-30T09:21:22.145553",
+    "scenario": "售后服务"
   },
   {
     "id": "771dacd581a50db8",
@@ -228,7 +238,8 @@
     "category": "platform",
     "scene": "",
     "alive": true,
-    "last_check": "2026-11-29T22:51:59.826991"
+    "last_check": "2026-11-30T09:21:22.147672",
+    "scenario": "其他"
   },
   {
     "id": "b1378cc96d1d1b7f",
@@ -249,7 +260,8 @@
     "category": "platform",
     "scene": "fin-reimburse",
     "alive": true,
-    "last_check": "2026-11-29T22:51:59.875738"
+    "last_check": "2026-11-30T09:21:22.149817",
+    "scenario": "其他"
   },
   {
     "id": "410584980febd375",
@@ -270,7 +282,8 @@
     "category": "prod",
     "scene": "",
     "alive": false,
-    "last_check": "2026-11-29T22:52:04.133750"
+    "last_check": "2026-11-30T09:21:22.152668",
+    "scenario": "生产制造"
   },
   {
     "id": "21b0a9d78d9896fe",
@@ -291,7 +304,8 @@
     "category": "prod",
     "scene": "",
     "alive": false,
-    "last_check": "2026-11-29T22:52:08.395376"
+    "last_check": "2026-11-30T09:21:22.154813",
+    "scenario": "生产制造"
   },
   {
     "id": "e0ac898c55ae55c4",
@@ -312,7 +326,8 @@
     "category": "prod",
     "scene": "",
     "alive": false,
-    "last_check": "2026-11-29T22:52:12.655843"
+    "last_check": "2026-11-30T09:21:22.156738",
+    "scenario": "生产制造"
   },
   {
     "id": "00742a4df8ec7e11",
@@ -333,7 +348,8 @@
     "category": "asset",
     "scene": "",
     "alive": false,
-    "last_check": "2026-11-29T22:52:16.903795"
+    "last_check": "2026-11-30T09:21:22.159094",
+    "scenario": "生产制造"
   },
   {
     "id": "d116c854a0167ce5",
@@ -354,7 +370,8 @@
     "category": "asset",
     "scene": "",
     "alive": false,
-    "last_check": "2026-11-29T22:52:21.152339"
+    "last_check": "2026-11-30T09:21:22.161265",
+    "scenario": "生产制造"
   },
   {
     "id": "9a0066e1f379581f",
@@ -375,13 +392,14 @@
     "category": "asset",
     "scene": "adm-it",
     "alive": false,
-    "last_check": "2026-11-29T22:52:28.270765"
+    "last_check": "2026-11-30T09:21:22.163421",
+    "scenario": "生产制造"
   },
   {
     "id": "1e9a5a905ec17390",
     "name": "NexusHive",
     "role": "低空无人机调度管理",
-    "desc": "设备档案、航线编辑、任务下发与三维监控一体化，把巡检航迹与影像归档统一管理。",
+    "desc": "机队与设备档案、航线编辑、任务下发到实时图传与三维态势监控，巡检航迹和影像统一归档。",
     "url": "http://47.115.223.159:8803",
     "heartbeatUrl": "",
     "image": "/uploads/cover_nexus.png",
@@ -389,14 +407,15 @@
       "机队与设备管理",
       "航线编辑",
       "任务下发",
-      "三维实时监控"
+      "实时图传监控"
     ],
     "color": "#22c55e",
     "emoji": "🛸",
     "category": "asset",
     "scene": "",
     "alive": false,
-    "last_check": "2026-11-29T22:52:32.534611"
+    "last_check": "2026-11-30T09:21:22.165849",
+    "scenario": "生产制造"
   },
   {
     "id": "ec710c3390ea27a1",
@@ -417,7 +436,8 @@
     "category": "asset",
     "scene": "",
     "alive": false,
-    "last_check": "2026-11-29T22:52:36.824927"
+    "last_check": "2026-11-30T09:21:22.167828",
+    "scenario": "生产制造"
   },
   {
     "id": "c089a3daeb33c480",
@@ -438,7 +458,8 @@
     "category": "platform",
     "scene": "",
     "alive": false,
-    "last_check": "2026-11-29T22:52:41.051479"
+    "last_check": "2026-11-30T09:21:22.169698",
+    "scenario": "其他"
   },
   {
     "id": "96465aba477743c0",
@@ -459,7 +480,8 @@
     "category": "platform",
     "scene": "",
     "alive": false,
-    "last_check": "2026-11-29T22:52:45.300493"
+    "last_check": "2026-11-30T09:21:22.171661",
+    "scenario": "其他"
   },
   {
     "id": "abf3bf2976c355f8",
@@ -480,7 +502,8 @@
     "category": "platform",
     "scene": "",
     "alive": false,
-    "last_check": "2026-11-29T22:52:49.530088"
+    "last_check": "2026-11-30T09:21:22.174274",
+    "scenario": "其他"
   },
   {
     "id": "1e2e43bb85e57544",
@@ -501,7 +524,8 @@
     "category": "market",
     "scene": "biz-cs",
     "alive": false,
-    "last_check": "2026-11-29T22:52:53.775117"
+    "last_check": "2026-11-30T09:21:22.176259",
+    "scenario": "售后服务"
   },
   {
     "id": "3ddd0aad69ea5fc2",
@@ -522,7 +546,8 @@
     "category": "market",
     "scene": "",
     "alive": false,
-    "last_check": "2026-11-29T22:52:57.969454"
+    "last_check": "2026-11-30T09:21:22.178232",
+    "scenario": "售后服务"
   },
   {
     "id": "345a74c79c678b76",
@@ -543,7 +568,8 @@
     "category": "platform",
     "scene": "",
     "alive": false,
-    "last_check": "2026-11-29T22:53:02.198089"
+    "last_check": "2026-11-30T09:21:22.180752",
+    "scenario": "其他"
   },
   {
     "id": "e12a4245e20ed221",
@@ -564,7 +590,8 @@
     "category": "data",
     "scene": "qa-visual",
     "alive": false,
-    "last_check": "2026-11-29T22:53:06.436970"
+    "last_check": "2026-11-30T09:21:22.182786",
+    "scenario": "其他"
   },
   {
     "id": "e2837043bbc60bf6",
@@ -585,6 +612,205 @@
     "category": "rd",
     "scene": "",
     "alive": false,
-    "last_check": "2026-11-29T22:53:10.646695"
+    "last_check": "2026-11-30T09:21:22.184881",
+    "scenario": "研发设计"
+  },
+  {
+    "id": "32ef710cdfe8448c",
+    "name": "方盒沙箱 OpenSandbox",
+    "role": "沙箱执行环境",
+    "desc": "给 AI 应用提供隔离执行环境：统一沙箱 API、多语言 SDK，容器与集群运行时都能接。",
+    "url": "",
+    "heartbeatUrl": "",
+    "image": "",
+    "caps": [
+      "统一沙箱 API",
+      "多语言 SDK",
+      "容器与集群运行时",
+      "代码与界面隔离执行"
+    ],
+    "color": "#6366f1",
+    "emoji": "🧪",
+    "category": "platform",
+    "scene": "",
+    "alive": false,
+    "last_check": "",
+    "scenario": "其他"
+  },
+  {
+    "id": "5b67aebb9f5a4137",
+    "name": "万象智能体平台",
+    "role": "智能体生产底座",
+    "desc": "智能体从创建、调试到运行、流通的一站式底座：一句话生成可运行的智能体并分享出去。",
+    "url": "",
+    "heartbeatUrl": "",
+    "image": "",
+    "caps": [
+      "智能体创建与调试",
+      "沙箱隔离执行",
+      "工具与扩展协议接入",
+      "智能体广场流通"
+    ],
+    "color": "#6366f1",
+    "emoji": "🌐",
+    "category": "platform",
+    "scene": "",
+    "alive": false,
+    "last_check": "",
+    "scenario": "其他"
+  },
+  {
+    "id": "1a63466095764af5",
+    "name": "Rebucca 智能视频监控",
+    "role": "多路视频布控分析",
+    "desc": "直连现有摄像头做多路视频接入与智能布控，小模型加大模型双引擎检测，报警带截图留证。",
+    "url": "",
+    "heartbeatUrl": "",
+    "image": "",
+    "caps": [
+      "RTSP/GB28181/ONVIF 接入",
+      "双引擎目标检测",
+      "五类布控规则",
+      "带截图的结构化报警"
+    ],
+    "color": "#06b6d4",
+    "emoji": "📹",
+    "category": "asset",
+    "scene": "",
+    "alive": false,
+    "last_check": "",
+    "scenario": "生产制造"
+  },
+  {
+    "id": "2fac1af6838e4198",
+    "name": "智标 AI 智能标注平台",
+    "role": "多模态数据标注",
+    "desc": "浏览器里完成图像、文本、视频与多模态数据的自动标注与人工精修，结果按主流格式导出。",
+    "url": "",
+    "heartbeatUrl": "",
+    "image": "",
+    "caps": [
+      "自动预标注",
+      "人工精修",
+      "多模态数据",
+      "YOLO/COCO/VOC 导出"
+    ],
+    "color": "#10b981",
+    "emoji": "🏷",
+    "category": "qc",
+    "scene": "",
+    "alive": false,
+    "last_check": "",
+    "scenario": "质量检测"
+  },
+  {
+    "id": "13413cf9750c4318",
+    "name": "蜂鸟物联网平台",
+    "role": "轻量设备接入",
+    "desc": "自研的超轻量物联网平台：设备接入、物模型、告警与规则引擎，低规格机器也能带数千设备。",
+    "url": "",
+    "heartbeatUrl": "",
+    "image": "",
+    "caps": [
+      "设备接入与影子",
+      "物模型定义",
+      "规则引擎联动",
+      "告警中心"
+    ],
+    "color": "#06b6d4",
+    "emoji": "🐦",
+    "category": "asset",
+    "scene": "",
+    "alive": false,
+    "last_check": "",
+    "scenario": "生产制造"
+  },
+  {
+    "id": "ce5383f09b6e44c7",
+    "name": "云枢 · 工业网关系统",
+    "role": "云边协同网关",
+    "desc": "面向现场的云边协同边缘网关：协议采集、边缘计算与上云转发放在一套系统里管理。",
+    "url": "",
+    "heartbeatUrl": "",
+    "image": "",
+    "caps": [
+      "现场协议采集",
+      "边缘计算",
+      "断续传与缓存",
+      "云端统一纳管"
+    ],
+    "color": "#06b6d4",
+    "emoji": "🔗",
+    "category": "asset",
+    "scene": "",
+    "alive": false,
+    "last_check": "",
+    "scenario": "生产制造"
+  },
+  {
+    "id": "2421bbf0b1644146",
+    "name": "3D 机房可视化控制台",
+    "role": "机房资产可视化",
+    "desc": "数据中心运维的资产与可视化平台：内置二维机柜图与三维机房拓扑，工单、告警、备份一条线。",
+    "url": "",
+    "heartbeatUrl": "",
+    "image": "",
+    "caps": [
+      "二维机柜图",
+      "三维机房拓扑",
+      "上下架工单",
+      "权限审计与加密备份"
+    ],
+    "color": "#06b6d4",
+    "emoji": "🗄",
+    "category": "asset",
+    "scene": "",
+    "alive": false,
+    "last_check": "",
+    "scenario": "其他"
+  },
+  {
+    "id": "ee1e16a860ed4c97",
+    "name": "TvT.js 三维可视化框架",
+    "role": "数字孪生前端框架",
+    "desc": "以 Three.js 与 Vue3 为底座的 Web 三维工程框架，面向数字孪生与工业可视化，支持插件化交付。",
+    "url": "",
+    "heartbeatUrl": "",
+    "image": "",
+    "caps": [
+      "三维场景搭建",
+      "组件与插件化",
+      "数据驱动渲染",
+      "工程化打包交付"
+    ],
+    "color": "#3b82f6",
+    "emoji": "🧊",
+    "category": "rd",
+    "scene": "",
+    "alive": false,
+    "last_check": "",
+    "scenario": "生产制造"
+  },
+  {
+    "id": "83a60e9e93d34476",
+    "name": "SmartCall 智能呼叫中心",
+    "role": "语音外呼与坐席辅助",
+    "desc": "可私有化部署的呼叫中心：智能外呼、语音导航、实时转写与合成，通话全程质检与合规分析。",
+    "url": "",
+    "heartbeatUrl": "",
+    "image": "",
+    "caps": [
+      "智能外呼任务",
+      "语音导航 IVR",
+      "实时转写与合成",
+      "通话质检与合规分析"
+    ],
+    "color": "#ec4899",
+    "emoji": "☎",
+    "category": "market",
+    "scene": "",
+    "alive": false,
+    "last_check": "",
+    "scenario": "售后服务"
   }
 ]

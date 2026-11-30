@@ -49,6 +49,20 @@ function Block({ item, valueLabel }) {
   );
 }
 
+/* 操作说明按纯文本逐行渲染，但平台稿里可能夹着 markdown 内联图 ![](/uploads/…)。
+   语法原样显示等于给客户看源码，这里把文字段和图按原顺序拆开，图渲染成真图。 */
+function RichText({ text }) {
+  const parts = text.split(/!\[[^\]]*\]\((\/[^)\s]+)\)/);
+  return (
+    <>
+      {parts.map((p, i) => i % 2
+        ? <img key={i} src={p} alt="" loading="lazy" style={{ ...IMG, margin: '2px 0 12px' }} />
+        : p.trim() && <div key={i} className="agent-desc"
+                           style={{ whiteSpace: 'pre-line', lineHeight: 1.85 }}>{p}</div>)}
+    </>
+  );
+}
+
 export default function CaseDetailModal({ project, onClose, onBook }) {
   const [detail, setDetail] = useState(null);
   const [err, setErr] = useState('');
@@ -109,9 +123,7 @@ export default function CaseDetailModal({ project, onClose, onBook }) {
                 <Section title="操作说明"
                          hint={project.alive ? '按这个顺序点，就能把主流程走一遍'
                                              : '以下为交付时的操作路径；该服务当前未常驻，演示时由我们现场打开'}>
-                  <div className="agent-desc" style={{ whiteSpace: 'pre-line', lineHeight: 1.85 }}>
-                    {detail.operationInstructions.trim()}
-                  </div>
+                  <RichText text={detail.operationInstructions.trim()} />
                 </Section>
               )}
 

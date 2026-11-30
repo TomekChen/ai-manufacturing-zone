@@ -1065,12 +1065,12 @@
   ],
   "coverImage": "/uploads/case/apm/f50e49b16f514154aa73b6fa385de675.png",
   "descriptionImages": [
-   "/uploads/case/apm/e2554db0-6b28-4188-8ab6-c032663f901a-%E5%AF%B9%E8%AF%9D.png",
-   "/uploads/case/apm/1119b074-804e-4fb4-b124-e3e9ce785301-%E5%91%8A%E8%AD%A6%E5%88%97%E8%A1%A8.png",
-   "/uploads/case/apm/c165e65c-8b09-4baa-ad56-b7a4ed479ce0-%E5%B7%A5%E5%85%B7%E7%AE%A1%E7%90%86.png",
-   "/uploads/case/apm/a66a82e5-ab4e-40cc-bba2-1a41c4a57c43-%E6%8A%80%E8%83%BD%E7%AE%A1%E7%90%86.png",
-   "/uploads/case/apm/b0712a42-fd65-4e8f-949a-b85d628325db-%E5%85%A8%E5%B1%80%E5%A4%A7%E7%9B%98.png",
-   "/uploads/case/apm/ced2efff-f6e1-4d7d-bf2c-cc35c87f08dc-%E5%85%A8%E5%B1%80%E6%8B%93%E6%89%91.png"
+   "/uploads/case/apm/e2554db0-6b28-4188-8ab6-c032663f901a-对话.png",
+   "/uploads/case/apm/1119b074-804e-4fb4-b124-e3e9ce785301-告警列表.png",
+   "/uploads/case/apm/c165e65c-8b09-4baa-ad56-b7a4ed479ce0-工具管理.png",
+   "/uploads/case/apm/a66a82e5-ab4e-40cc-bba2-1a41c4a57c43-技能管理.png",
+   "/uploads/case/apm/b0712a42-fd65-4e8f-949a-b85d628325db-全局大盘.png",
+   "/uploads/case/apm/ced2efff-f6e1-4d7d-bf2c-cc35c87f08dc-全局拓扑.png"
   ],
   "source": {
    "platform_agent": "552"
@@ -1145,11 +1145,11 @@
   "coverImage": "/uploads/case/nexushive/4749b63d76b84c31a7a08df0398ab030.jpg",
   "descriptionImages": [
    "/uploads/case/nexushive/b57e4eee-2606-4472-a2c3-237fb3d31783-1.png",
-   "/uploads/case/nexushive/62a667df-eac1-4833-9f0f-f205a387c395-%E9%A3%9E%E8%A1%8C%E7%A9%BA%E9%97%B4.png",
-   "/uploads/case/nexushive/0e8c153c-1095-4a68-8e03-4e544aa48711-%E9%A6%96%E9%A1%B5.png",
-   "/uploads/case/nexushive/0a319f20-7486-426a-bc78-578fbc48b3e9-CRUD%E4%BB%A3%E7%A0%81%E7%94%9F%E6%88%90.png",
-   "/uploads/case/nexushive/c8c7d094-92ff-4048-952c-30e5c396064b-%E8%AE%BE%E5%A4%87%E7%AE%A1%E7%90%86.png",
-   "/uploads/case/nexushive/7f196b7c-9277-405d-baca-054b7c90e7f9-%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86.png"
+   "/uploads/case/nexushive/62a667df-eac1-4833-9f0f-f205a387c395-飞行空间.png",
+   "/uploads/case/nexushive/0e8c153c-1095-4a68-8e03-4e544aa48711-首页.png",
+   "/uploads/case/nexushive/0a319f20-7486-426a-bc78-578fbc48b3e9-CRUD代码生成.png",
+   "/uploads/case/nexushive/c8c7d094-92ff-4048-952c-30e5c396064b-设备管理.png",
+   "/uploads/case/nexushive/7f196b7c-9277-405d-baca-054b7c90e7f9-项目管理.png"
   ],
   "source": {
    "platform_agent": "551"
@@ -1478,13 +1478,13 @@
     "image": null
    }
   ],
-  "coverImage": "/uploads/case/snail-ai/56011400-9e27-42b9-9c2f-79f504c400dc-%E9%A6%96%E9%A1%B5.png",
+  "coverImage": "/uploads/case/snail-ai/56011400-9e27-42b9-9c2f-79f504c400dc-首页.png",
   "descriptionImages": [
-   "/uploads/case/snail-ai/56011400-9e27-42b9-9c2f-79f504c400dc-%E9%A6%96%E9%A1%B5.png",
-   "/uploads/case/snail-ai/a5d7ad9a-f8ee-42c8-97f5-320c61416362-%E6%99%BA%E8%83%BD%E4%BD%93.png",
+   "/uploads/case/snail-ai/56011400-9e27-42b9-9c2f-79f504c400dc-首页.png",
+   "/uploads/case/snail-ai/a5d7ad9a-f8ee-42c8-97f5-320c61416362-智能体.png",
    "/uploads/case/snail-ai/f15700ff-de2f-49e6-b834-c2c3d3c0eced-rag.png",
-   "/uploads/case/snail-ai/bb02deb5-4f3f-495c-ac0c-89de5ada6159-%E6%A8%A1%E5%9E%8B%E7%AE%A1%E7%90%86.png",
-   "/uploads/case/snail-ai/372f0616-6470-4eb6-a044-ed00df91af09-%E6%8A%80%E8%83%BD%E7%AE%A1%E7%90%86.png"
+   "/uploads/case/snail-ai/bb02deb5-4f3f-495c-ac0c-89de5ada6159-模型管理.png",
+   "/uploads/case/snail-ai/372f0616-6470-4eb6-a044-ed00df91af09-技能管理.png"
   ],
   "source": {
    "platform_agent": "556"
@@ -1883,6 +1883,768 @@
   ],
   "source": {
    "platform_agent": "546"
+  }
+ },
+ "5b67aebb9f5a4137": {
+  "coreFeatures": [
+   {
+    "title": "一句话生成智能体",
+    "description": "传统智能体开发需手动编排 prompt、工具调用、知识库与状态机（痛点）→ 万象智能体平台支持自然语言一句话描述需求，自动生成能力清单、指令与工具编排（功能）→ 平均 30 秒生成一个可运行智能体，零代码门槛，5 分钟上手（量化价值）。",
+    "image": "/uploads/case/wanxiang/a7126ef49d86414b9a83c602a36f57cf.png",
+    "highlights": [
+     "自然语言生成",
+     "零代码",
+     "30 秒出智能体",
+     "工具编排自动化"
+    ]
+   },
+   {
+    "title": "智能体广场 · 一站流通",
+    "description": "开发者各自实现孤岛智能体无法复用，行业知识散落各处（痛点）→ 万象广场把可发布、可订阅、可收藏的智能体集中起来（功能）→ 现已支撑数百个领域智能体的发现、试用、二次创作，单智能体复用率提升 10 倍（量化价值）。",
+    "image": "/uploads/case/wanxiang/6eff25ec5c754b89a3de74caef41faba.png",
+    "highlights": [
+     "智能体广场",
+     "订阅与收藏",
+     "二次创作",
+     "领域复用"
+    ]
+   },
+   {
+    "title": "沙箱隔离运行",
+    "description": "智能体执行代码与数据存在泄漏风险，调试与生产环境难以分开（痛点）→ 平台为每个智能体分配独立 Docker 沙箱，代码与数据完全隔离（功能）→ 沙箱内支持实时对话、代码上传、日志查看，单实例冷启动 < 5s（量化价值）。",
+    "image": "/uploads/case/wanxiang/b112738d44674ecc98be7206313647d6.png",
+    "highlights": [
+     "Docker 沙箱",
+     "数据隔离",
+     "实时日志",
+     "< 5s 冷启动"
+    ]
+   },
+   {
+    "title": "知识抽取 · RAG 闭环",
+    "description": "私域文档散落各处，智能体无法直接拥有企业知识（痛点）→ 上传文档后自动抽取实体与三元组，构建图谱（Neo4j）与向量索引（Weaviate），智能体秒变领域专家（功能）→ 支持 PDF/Word/Markdown 多格式，端到端索引准确率 90% 以上（量化价值）。",
+    "image": "/uploads/case/wanxiang/b112738d44674ecc98be7206313647d6.png",
+    "highlights": [
+     "实体抽取",
+     "Neo4j 图谱",
+     "Weaviate 向量",
+     "多格式解析"
+    ]
+   }
+  ],
+  "operationInstructions": "1. 访问平台首页（演示地址（现场提供）），点击右上角「登录」，使用手机号注册或使用预置账号 admin（口令见交付说明）登录；\n2. 进入「智能体广场」，点击「新建智能体」按钮，用一句话描述你的需求（如「帮我做小红书爆款文案写手」），点击「生成」；\n3. 平台 30 秒内生成智能体的能力清单、指令与工具编排，进入沙箱对话页调试运行；可上传文档构建私域知识；\n4. 调试满意后点击「发布到广场」，填写简介与封面，你的智能体会出现在广场供他人订阅与收藏；\n5. 高级用法：在「我的智能体」中接入 MCP 工具、定制工作流、查看运行日志，或通过 RESTful API 调用已发布的智能体。",
+  "applicationScenarios": [
+   {
+    "title": "电商运营 · 自动化内容生成",
+    "description": "小红书、抖音、淘宝店铺需要日更大量种草文案与商品描述，运营人员加班加点仍产能有限。万象智能体可一键生成符合平台调性的爆款文案，支持私域商品知识库检索与多平台风格切换，运营效率提升 300%。",
+    "coreValue": null,
+    "image": "/uploads/case/wanxiang/730124f7ebcd4a0786f9d18abc0ab83b.png"
+   },
+   {
+    "title": "企业知识助手 · 私有化部署",
+    "description": "集团内部制度、产品手册、培训资料沉淀多年，员工查阅困难。万象支持上传企业文档自动抽取知识图谱，员工用对话即可获取准确答案，相比传统检索工具减少 60% 培训成本，支持私有化部署与权限隔离。",
+    "coreValue": null,
+    "image": "/uploads/case/wanxiang/a7126ef49d86414b9a83c602a36f57cf.png"
+   },
+   {
+    "title": "教育科研 · 个性化学习伙伴",
+    "description": "K12 与高校教师希望为每个学生定制答疑助教，但一对一辅导成本极高。万象支持按学科、章节、难度定制智能体，结合学生错题本做个性化辅导，仿真一对一场景，单教师可同时服务 200+ 学生。",
+    "coreValue": null,
+    "image": "/uploads/case/wanxiang/6eff25ec5c754b89a3de74caef41faba.png"
+   },
+   {
+    "title": "工业研发 · 工艺与代码助手",
+    "description": "制造与软件团队的工艺规范、API 文档、代码片段繁多，新人上手周期长。万象智能体可充当团队专属的工艺/代码助手，结合团队知识库即时解答，覆盖多语言代码生成与审查，缩短新人培养周期 50%。",
+    "coreValue": null,
+    "image": "/uploads/case/wanxiang/b112738d44674ecc98be7206313647d6.png"
+   }
+  ],
+  "coverImage": "/uploads/case/wanxiang/730124f7ebcd4a0786f9d18abc0ab83b.png",
+  "descriptionImages": [
+   "/uploads/case/wanxiang/730124f7ebcd4a0786f9d18abc0ab83b.png",
+   "/uploads/case/wanxiang/a7126ef49d86414b9a83c602a36f57cf.png",
+   "/uploads/case/wanxiang/6eff25ec5c754b89a3de74caef41faba.png",
+   "/uploads/case/wanxiang/b112738d44674ecc98be7206313647d6.png"
+  ],
+  "source": {
+   "platform_agent": "579"
+  }
+ },
+ "1a63466095764af5": {
+  "coreFeatures": [
+   {
+    "title": "多协议视频接入与纯软件流媒体底座",
+    "description": "现网摄像头品牌杂、协议乱，换个平台往往要先换掉整套设备。Rebucca 同时支持 RTSP、GB28181、ONVIF 三种主流协议，海康、大华等既有设备按标准协议直连即可，底层用 ZLMediaKit 做流转发，HTTP-FLV、RTSP、RTMP 多路分发。硬件改造为零，也不需要额外采购专用流媒体服务器，一台服务器就能跑完整条链路。",
+    "image": "/uploads/case/rebucca/200e2033ffad4959b26ad404eac62c4c.png",
+    "highlights": [
+     "RTSP",
+     "GB28181",
+     "ONVIF",
+     "ZLMediaKit",
+     "零硬件改造"
+    ]
+   },
+   {
+    "title": "YOLO 三后端实时检测 + 大模型二次复核",
+    "description": "纯小模型检测虽然快，但容易误报，风吹动的树影也能触发告警。Rebucca 采用两段式检测：第一段用 YOLOv5–v8 实时锁定画面目标，支持 PyTorch、ONNX、OpenVINO 三种推理后端；第二段接入任意 OpenAI 兼容大模型接口，对疑似目标再做一次判断。误报被挡在报警之前，纯 CPU 也能跑通，GPU 仅作为可选加速项。",
+    "image": "/uploads/case/rebucca/200e2033ffad4959b26ad404eac62c4c.png",
+    "highlights": [
+     "YOLOv5-v8",
+     "PyTorch",
+     "ONNX",
+     "OpenVINO",
+     "OpenAI 兼容接口"
+    ]
+   },
+   {
+    "title": "五大布控规则与多边形区域绑定",
+    "description": "画面里有人有车不等于有事，全员告警等于没有告警。Rebucca 内置入侵检测、越线计数、跌倒检测、抽烟检测、离岗检测五类后处理规则，可在画面上绘制多边形精确圈定重点区域并绑定业务算法。只有业务规则命中才产生报警，7×24 无人值守，做到少打扰、多有效。",
+    "image": "/uploads/case/rebucca/200e2033ffad4959b26ad404eac62c4c.png",
+    "highlights": [
+     "入侵检测",
+     "越线计数",
+     "跌倒检测",
+     "抽烟检测",
+     "离岗检测"
+    ]
+   },
+   {
+    "title": "结构化报警与统计看板",
+    "description": "事后翻录像找证据，动辄耗费几个小时。Rebucca 在规则命中时即时生成带识别框的报警快照，坐标按缩放比例还原回原图分辨率，报警管理支持按摄像头与类型检索；统计看板集中呈现今日报警、近 7 天报警、累计报警与 TOP 摄像头排行，每张卡片可点击下钻到明细列表。取证从翻录像变成看一条报警，追溯分钟级完成。",
+    "image": "/uploads/case/rebucca/200e2033ffad4959b26ad404eac62c4c.png",
+    "highlights": [
+     "带截图报警",
+     "识别框还原",
+     "统计看板",
+     "TOP 排行",
+     "下钻检索"
+    ]
+   }
+  ],
+  "operationInstructions": "1. 浏览器访问 演示地址（现场提供）/，使用默认账号 admin（口令见交付说明）登录（首次登录后请立即修改密码）。\n2. 视频管理：添加摄像头，填入 RTSP 地址，或以 GB28181 方式注册设备，确认拉流正常。\n3. 小模型：上传 YOLO 权重，选择推理后端（PyTorch / ONNX / OpenVINO），仓库已内置 yolo11n 的三种格式可直接使用。\n4. 大模型（可选）：配置 OpenAI 兼容接口的服务地址、模型名称与 API Key，用于二次复核。\n5. 业务算法：新建算法并勾选需要检测的目标类别。\n6. 布控管理：在画面上绘制多边形圈定重点区域，绑定上一步创建的算法。\n7. 点击「启动分析」开始实时推理（服务重启后需重新点击一次）。\n8. 报警管理与统计看板：查看命中记录、报警快照与报警态势统计。",
+  "applicationScenarios": [
+   {
+    "title": "厂区与工业园区周界防护",
+    "description": "夜间及非工作时段，对围墙、料场、变电房等区域圈定入侵检测范围，人员闯入立即报警并留存带识别框的快照，替代传统人力巡逻，值守成本显著下降。",
+    "coreValue": null,
+    "image": "/uploads/case/rebucca/6bd8323300d64fe0976f19bfebf93fcd.png"
+   },
+   {
+    "title": "仓储与物流月台管理",
+    "description": "对月台、装卸区做越线计数与滞留检测，掌握车辆与人员的通行节奏，装卸效率高低、有无异常停留，都能在统计看板上一眼看明白。",
+    "coreValue": null,
+    "image": "/uploads/case/rebucca/200e2033ffad4959b26ad404eac62c4c.png"
+   },
+   {
+    "title": "商超与门店合规巡检",
+    "description": "对后厨、收银台、仓库死角做抽烟检测与离岗检测，把原本需要店长反复盯看的合规项交给算法，巡检从抽检变成全天候。",
+    "coreValue": null,
+    "image": "/uploads/case/rebucca/200e2033ffad4959b26ad404eac62c4c.png"
+   },
+   {
+    "title": "养老与看护场景跌倒识别",
+    "description": "在走廊、卫生间门口等高风险区域布防跌倒检测，缩短从意外发生到被发现的时间差，为看护人员争取处置窗口。",
+    "coreValue": null,
+    "image": "/uploads/case/rebucca/200e2033ffad4959b26ad404eac62c4c.png"
+   }
+  ],
+  "coverImage": "/uploads/case/rebucca/6bd8323300d64fe0976f19bfebf93fcd.png",
+  "descriptionImages": [
+   "/uploads/case/rebucca/6bd8323300d64fe0976f19bfebf93fcd.png",
+   "/uploads/case/rebucca/200e2033ffad4959b26ad404eac62c4c.png"
+  ],
+  "source": {
+   "platform_agent": "573"
+  }
+ },
+ "2fac1af6838e4198": {
+  "coreFeatures": [
+   {
+    "title": "AI 智能预标注",
+    "description": "内置 YOLO 系列、SAM/SAM2、RT-DETR、Grounding DINO 等主流视觉大模型，上传图片后一键自动生成初始标注框，人工只需复核与微调，标注效率提升 5-10 倍。支持文本提示（Grounding）与点/框交互式提示（SAM）两种引导方式。",
+    "image": "/uploads/case/zhibiao-ai/1dee9e99-b207-4075-9a5d-c4c100cd2378-f_ai.jpg",
+    "highlights": [
+     "50+ 预置模型",
+     "一键预标注",
+     "点/框/文本三种提示",
+     "CPU 推理可用"
+    ]
+   },
+   {
+    "title": "多类型标注工具",
+    "description": "覆盖主流视觉任务的全部标注形态：矩形框、多边形、折线、关键点、旋转框、圆、立方体、画笔分割、魔术棒、语义分割等 10 余种；配合分组、属性、难度标记与描述字段，满足复杂业务标签体系。",
+    "image": "/uploads/case/zhibiao-ai/ed1bb579-3613-4278-832e-46aa0139cac6-f_multi.jpg",
+    "highlights": [
+     "10+ 标注类型",
+     "旋转框/立方体",
+     "分组与属性",
+     "快捷键全覆盖"
+    ]
+   },
+   {
+    "title": "多格式导入导出与互转",
+    "description": "原生支持 XAnyLabeling / YOLO / YOLO-OBB / VOC / COCO / mask / DOTA / MOT 等格式的导入导出，内置 200+ 格式互转任务（如 yolo2xlabel、coco2yolo），无需写脚本即可对接任意训练链路。",
+    "image": "/uploads/case/zhibiao-ai/729e5a69-78cb-49f3-b792-aef908b19ca5-f_export.jpg",
+    "highlights": [
+     "200+ 互转任务",
+     "YOLO/COCO/VOC",
+     "CLI 批量转换",
+     "标签文件校验"
+    ]
+   },
+   {
+    "title": "标注-训练-推理闭环",
+    "description": "平台内置 Ultralytics 训练与导出能力：标注完成后可直接发起 YOLO 训练任务，训练产物一键导出 ONNX 并回流到自动标注模型列表，形成「标注→训练→推理→再标注」的数据飞轮。",
+    "image": "/uploads/case/zhibiao-ai/f0a971d3-1b7d-4045-a6e0-62c8bdc4bf90-f_circle.jpg",
+    "highlights": [
+     "内置训练任务",
+     "ONNX 导出",
+     "模型回流复用",
+     "数据飞轮"
+    ]
+   }
+  ],
+  "operationInstructions": "1. 进入平台：点击「进入标注平台」，浏览器将自动连接云端标注桌面（noVNC Web 桌面，无需安装任何客户端）。\n2. 打开数据：系统已预置「智慧交通」演示数据集（6 张 1280×720 图像 + 预置标注），左侧文件列表可直接点击切换图片；也可通过 文件 → 打开目录 加载自己的数据。\n3. 人工标注：快捷键 R 绘制矩形框、P 绘制多边形、O 旋转框；双击已标注目标可修改标签，Ctrl+S 保存（默认自动保存已开启）。\n4. AI 自动标注：菜单「智能」选择预置模型（如 YOLO / SAM），首次使用会自动下载模型权重，之后按 I 运行推理，自动生成标注框后人工复核。\n5. 导出结果：「上传」菜单选择导出格式（YOLO / COCO / VOC / mask 等），导出的标注文件可从工作区目录获取，直接用于模型训练。\n6. 注意事项：云端桌面对所有人开放只读演示环境时请勿删除演示数据；标注成果保存在容器持久化目录，服务重启不丢失；页面长时间无响应时刷新浏览器即可重连。",
+  "applicationScenarios": [
+   {
+    "title": "智慧交通 / 自动驾驶数据标注",
+    "description": "针对道路场景的车辆、行人、非机动车、交通灯、车道线等目标进行检测与分割标注。平台预置智慧交通演示数据集，支持逐帧视频标注与多目标跟踪（MOT）格式导出，可直接服务于 2D/3D 感知模型训练数据生产。",
+    "coreValue": null,
+    "image": "/uploads/case/zhibiao-ai/4f2b9463-50fd-47d2-b0a9-6257254f2d76-s_traffic.jpg"
+   },
+   {
+    "title": "工业质检缺陷标注",
+    "description": "面向表面缺陷检测（划痕、凹坑、锈蚀、脏污等）与小目标异物的矩形/多边形标注，配合 AI 预标注可将缺陷样本标注效率提升数倍；标注结果导出 YOLO/COCO 格式后可直接对接缺陷检测模型训练。",
+    "coreValue": null,
+    "image": "/uploads/case/zhibiao-ai/9b9b7cd3-3622-49c6-a4b4-88bce49e8fa8-s_quality.jpg"
+   },
+   {
+    "title": "OCR 与文档结构化标注",
+    "description": "内置 PPOCR 系列模型支持文字检测与识别的预标注，提供文本行、四边形、KIE 字段关联（kie_linking）等能力，适合发票、合同、表单等文档的版面分析与键值对标注，导出结果可直接用于 OCR 模型微调。",
+    "coreValue": null,
+    "image": "/uploads/case/zhibiao-ai/ed1f4d76-5b82-43c4-8317-1e1c95e53aef-s_ocr.jpg"
+   },
+   {
+    "title": "多模态 / 大模型数据标注",
+    "description": "支持图文对描述、VQA 问答、图像分类多标签、区域级描述等多模态任务标注，配合内置 Chatbot 与 VLM 能力可对图像内容进行语义化描述与质检，为多模态大模型微调提供高质量图文数据。",
+    "coreValue": null,
+    "image": "/uploads/case/zhibiao-ai/46ec6db8-af97-4b6c-a5f4-1e5e9edecfac-s_auto.jpg"
+   }
+  ],
+  "coverImage": "/uploads/case/zhibiao-ai/e9bb64256ea24cac8f73aee94a97f8ae.jpg",
+  "descriptionImages": [
+   "/uploads/case/zhibiao-ai/0b574347-c0f2-43e6-a364-3d13449f1554-f_ai.jpg",
+   "/uploads/case/zhibiao-ai/551d2549-9021-4b36-b27b-8c85190126f7-f_multi.jpg",
+   "/uploads/case/zhibiao-ai/9ec04f90-0d6a-4494-80bf-d172715933f3-f_export.jpg"
+  ],
+  "source": {
+   "platform_agent": "571"
+  }
+ },
+ "13413cf9750c4318": {
+  "coreFeatures": [
+   {
+    "title": "设备接入与管理",
+    "description": "内置 MQTT Broker，设备直连上云，设备状态、影子与日志一站式管理，海量连接稳定可靠。",
+    "image": null,
+    "highlights": [
+     "1C/1G 承载数千设备",
+     "MQTT 直连",
+     "设备影子与日志"
+    ]
+   },
+   {
+    "title": "产品与物模型",
+    "description": "产品-设备两级模型，物模型标准化定义属性、事件与服务，设备快速标准化接入与批量管理。",
+    "image": null,
+    "highlights": [
+     "物模型三要素",
+     "批量管理",
+     "本地+第三方产品"
+    ]
+   },
+   {
+    "title": "规则引擎（eKuiper）",
+    "description": "集成 eKuiper 轻量流式计算引擎，SQL 化编写数据流转规则，打通消息转发与边缘计算链路。",
+    "image": null,
+    "highlights": [
+     "SQL 化流转",
+     "边缘计算",
+     "云边协同"
+    ]
+   },
+   {
+    "title": "超轻量高存储",
+    "description": "核心服务 Golang 全自研、内存占用极低；默认 SQLite+LevelDB 可平滑切换 MySQL+TDengine。",
+    "image": null,
+    "highlights": [
+     "8000 万条消息存储",
+     "1C/1G 可跑",
+     "多数据库兼容"
+    ]
+   }
+  ],
+  "operationInstructions": "1. 浏览器访问 演示地址（现场提供）进入蜂鸟物联网平台（管理员账号已由部署方初始化，密码请向管理员获取）\n2. 首页「平台概述」查看产品数、设备数、云插件与告警总览\n3. 左侧「设备接入」→ 添加产品：定义物模型（属性/事件/服务）\n4. 「设备接入」→ 添加设备：获取设备凭证，用 MQTT 客户端连接内置 Broker（58090 端口）实现上下行消息\n5. 「运维监控」→ 规则引擎：SQL 化配置数据流转；告警中心配置阈值告警\n6. 「工具与文档」查看 Swagger API 与使用文档，二次开发走开放 API\n\n【界面预览】（演示环境已预置 4 个产品、8 台设备、3 条告警规则）\n![](/uploads/case/hummingbird/d6ec71c4d6194731bae965b251066789.jpg)\n▲ 平台概述：产品数 4 · 设备数 8 实时统计\n![](/uploads/case/hummingbird/30e5c7ed69884315be7b36fd84789ba4.jpg)\n▲ 产品管理：智能温湿度传感器 / 智能电表 / 工业物联网关 / AI 摄像头（均已发布）\n![](/uploads/case/hummingbird/a97aa134d45b40889182a91d2d019407.jpg)\n▲ 设备管理：8 台演示设备（温湿度计×3、电表×2、网关、摄像头×2）",
+  "applicationScenarios": [
+   {
+    "title": "工业设备远程运维",
+    "description": "工厂 PLC、网关等设备通过 MQTT 接入平台，实时采集运行状态与工艺参数，结合告警中心实现故障秒级发现、远程诊断与预测性维护，降低停机损失。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "智慧农业环境监测",
+    "description": "温湿度、光照、土壤墒情传感器大规模接入，规则引擎按阈值自动触发灌溉/通风联动，1C/1G 低成本服务器即可承载园区级设备规模。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "智能楼宇与能源管理",
+    "description": "电表、水表、空调等设施统一接入，物模型标准化数据口径，消息统计与告警面板支撑能耗分析与异常用电稽查。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "IoT 教学与原型验证",
+    "description": "Docker 一键部署、开箱即用的完整物联网功能集（接入/物模型/规则引擎/告警），是高校物联网课程、毕业设计与产品原型的理想验证平台。",
+    "coreValue": null,
+    "image": "/uploads/case/hummingbird/85323fdf-0355-436b-b140-91795ab500cb-hb-shot-dashboard.jpg"
+   }
+  ],
+  "coverImage": "/uploads/case/hummingbird/c1ff9f74831941179474bef36cf41fe2.jpg",
+  "descriptionImages": [
+   "/uploads/case/hummingbird/d6ec71c4d6194731bae965b251066789.jpg",
+   "/uploads/case/hummingbird/30e5c7ed69884315be7b36fd84789ba4.jpg",
+   "/uploads/case/hummingbird/a97aa134d45b40889182a91d2d019407.jpg"
+  ],
+  "source": {
+   "platform_agent": "570"
+  }
+ },
+ "ce5383f09b6e44c7": {
+  "coreFeatures": [
+   {
+    "title": "全协议设备接入",
+    "description": "支持 MQTT / Modbus TCP-RTU / OPC UA / 自定义 TCP-UDP 等主流工业协议接入，单实例可并发管理数百设备点位，实现异构设备统一纳管。",
+    "image": "/uploads/case/yunshu-gateway/35d033b2-a126-4be7-ae1c-eaa8a6e5738c-yunshu-inend.jpg",
+    "highlights": [
+     "MQTT/Modbus/OPC UA",
+     "数百点位并发",
+     "异构统一纳管"
+    ]
+   },
+   {
+    "title": "可视化规则引擎",
+    "description": "提供基于浏览器的规则编排工作台，支持条件触发、字段映射、JSON 脚本自定义等节点，可在线编辑-调试-发布闭环。",
+    "image": "/uploads/case/yunshu-gateway/35b9bc15-b472-4d8c-b1c5-a7f776ff6d82-yunshu-rule-edit.jpg",
+    "highlights": [
+     "浏览器在线编排",
+     "在线编辑-调试-发布",
+     "JSON 脚本扩展"
+    ]
+   },
+   {
+    "title": "多源数据路由与转发",
+    "description": "内置数据仓库模块统一汇聚边缘侧时序数据，支持按规则路由到 Kafka / Redis / HTTP API / 第三方云平台（AWS IoT、Azure IoT、阿里云物联网平台等）。",
+    "image": "/uploads/case/yunshu-gateway/ea7edeed-d579-472d-8108-d2fe70d083cb-yunshu-outend.jpg",
+    "highlights": [
+     "时序数据汇聚",
+     "多目标路由转发",
+     "云平台无缝对接"
+    ]
+   },
+   {
+    "title": "云边协同与 Web 管理",
+    "description": "Go 后端 + React ProLayout SPA，提供系统首页、设备管理、规则引擎、云平台、应用栈、插件管理等 13 大功能模块，支持跨公网远程运维与版本回滚。",
+    "image": "/uploads/case/yunshu-gateway/23d6d8be-c461-46cf-9732-faad38984e32-yunshu-home-16x9.jpg",
+    "highlights": [
+     "13 大管理模块",
+     "跨公网远程运维",
+     "版本回滚"
+    ]
+   }
+  ],
+  "operationInstructions": "1. 访问主站地址 演示地址（现场提供）/ 进入工业网关管理控制台。\n2. 「设备管理」：创建分组，添加设备点位，配置协议参数（MQTT/Modbus 地址、端口、点位表）。\n3. 「规则引擎」：新建规则，使用拖拽节点编排数据流（采集→转换→过滤→转发），在线调试通过后发布。\n4. 「云平台」：配置云端转发目标（Kafka Topic、HTTP API、第三方云平台），系统按规则自动同步数据。\n5. 「插件管理」：按需安装官方/自定义插件，扩展协议或处理节点能力。\n6. 「应用栈」：组合规则+插件形成端到端业务应用，发布到目标设备组。\n7. 健康检查：curl 演示地址（现场提供）/api/v1/ping 应返回 PONG；详细 API 见后端 /api/v1/* 路由（共 9 大类）。",
+  "applicationScenarios": [
+   {
+    "title": "智能工厂产线数据采集",
+    "description": "部署于工厂车间，纳管 PLC、传感器、扫码枪等异构设备，按规则将产线数据实时汇聚到云端 MES/ERP 系统，替代传统 SCADA 单机方案，实现多车间统一监控与数据分析。",
+    "coreValue": null,
+    "image": "/uploads/case/yunshu-gateway/7142da48-795c-46a0-8c0e-f4aaabe14fb0-yunshu-device.jpg"
+   },
+   {
+    "title": "设备预测性维护",
+    "description": "在边缘侧实时分析设备振动、温度、电流等时序数据流，按规则识别异常模式并触发告警/工单，从「事后维修」转为「事前预警」，降低非计划停机损失。",
+    "coreValue": null,
+    "image": "/uploads/case/yunshu-gateway/c95187cc-d3e5-43e9-84c8-5e88c43bea5a-yunshu-schema.jpg"
+   },
+   {
+    "title": "能源监测与碳排放管理",
+    "description": "对接电表、水表、气表、能耗采集器，按工厂-车间-产线三级层级汇总能耗数据，支持按小时/班次/日维度分析碳排放强度，输出能效优化建议。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "智慧仓储与冷链物流",
+    "description": "纳管温湿度传感器、GPS 定位器、电子标签读写器，按路线-仓库-库位维度实时追踪货物状态，异常温度/位置触发即时告警，保障冷链与贵重品全链路可视化。",
+    "coreValue": null,
+    "image": null
+   }
+  ],
+  "coverImage": "/uploads/case/yunshu-gateway/2118207a-fea2-4217-a180-20a158b0a3c4-yunshu-home-16x9.jpg",
+  "descriptionImages": [
+   "/uploads/case/yunshu-gateway/b1dbaa22-4578-4520-a18a-f408e3d6144f-yunshu-dash.jpg",
+   "/uploads/case/yunshu-gateway/64f2f1dd-6f37-4112-b0db-bc710e01f7cc-yunshu-inend.jpg",
+   "/uploads/case/yunshu-gateway/c3a85a5c-78a9-4519-b657-e320013ea2c3-yunshu-device.jpg",
+   "/uploads/case/yunshu-gateway/53da65b9-782f-4318-a4ca-0d6bb0b62d3d-yunshu-rule-edit.jpg",
+   "/uploads/case/yunshu-gateway/c2ededcb-10d8-484e-bc7d-a0be338afe91-yunshu-outend.jpg"
+  ],
+  "source": {
+   "platform_agent": "568"
+  }
+ },
+ "2421bbf0b1644146": {
+  "coreFeatures": [
+   {
+    "title": "数据中心 / 机房 / 机柜 / 设备 全链路管理",
+    "description": "系统把机房资源拆成清晰的层级：**数据中心 → 机房 → 机柜 → 设备**。每台设备都能记录机柜位置、U 位范围、SN、资产编号、主机 IP、BMC 信息、负责人、部门、运行状态、上下架状态、上架时间和工单编号。设备不再只是表格里的一行数据，而是能被定位、被移动、被审计、被追踪的一项真实资产。在 3D 控制台里已演示：北京亦庄数据中心 → 主机房 A 座 → 12 个机柜（A/B/C 列共 12 台）→ 35+ 台演示设备。",
+    "image": null,
+    "highlights": [
+     "- 4 级层级结构：数据中心 / 机房 / 机柜 / 设备清晰可追溯 - 设备 12 个属性字段：位置 / U 位 / SN / IP / BMC / 负责人 / 部门 / 厂商等 - 数据完整覆盖生命周期：运行状态 + 上下架状态分离管理"
+    ]
+   },
+   {
+    "title": "2D 机柜图 / 3D 机房拓扑：从「查表」变成「定位」",
+    "description": "提供 2D 机柜视图（按 U 位展示设备占用情况）和 3D 机房视图（机房总览 / 单机柜视图 / 设备搜索 / 故障高亮 / 大屏模式 / 设备详情面板）。当知道一台设备的 SN 或名称时，不必再翻台账、找列号、找机柜编号，可以直接在 3D 视图中定位它。点击任意机柜或设备面板都能从「整体视图」切换到「单机柜视图」，放大查看该机柜中的 42 个 U 位设备。",
+    "image": null,
+    "highlights": [
+     "- 2D 机柜图：直观看到哪些 U 位已被占用、设备占用几个 U、哪些位置还空着 - 3D 机房拓扑：拖拽旋转、滚轮缩放、点击交互 - 视角切换：整体视图 ↔ 单机柜视图一键切换",
+     "HUD 自动显示机柜信息"
+    ]
+   },
+   {
+    "title": "故障管理 + 上下架工单",
+    "description": "设备故障可以直接绑定到具体设备，并支持故障等级（高 / 中 / 低）、故障状态、故障摘要、附件上传、全局故障记录查询、当前未恢复故障总览、从故障列表进入 3D 定位、从 3D 设备详情跳转到故障处理。上下架区分「运行状态」(online/offline/maintenance) 与「上下架状态」(mounted/unmounted)，设备下架后不会从资产台账中消失，保留历史位置和工单记录。",
+    "image": null,
+    "highlights": [
+     "- 故障三档：高 / 中 / 低",
+     "标签化区分 - 工单分类：新设备上架 / 旧设备下架 / 位置变更",
+     "各有专门卡片视图 - 闭环流转：从控制台故障 → 设备详情 → 上下架工单 → 知识库应对",
+     "全链路"
+    ]
+   },
+   {
+    "title": "权限 / 审计 / 邮件 / 备份",
+    "description": "内置角色 / 用户 / 数据中心范围控制、审计日志；账号开通、密码重置、自助找回通过 SMTP 邮件闭环；MySQL + 附件加密备份恢复（.rkbak 格式），支持定时备份、保留份数、加密密码、立即备份、下载恢复。查看凭据、导出密码、删除、恢复、访问控制变更等高风险行为写入审计日志。",
+    "image": null,
+    "highlights": [
+     "- 5 类角色：超级管理员 / 普通运维 / 只读用户 / 审计用户 / 业务管理员 - 邮件三场景：账号开通 / 密码重置 / 自助找回",
+     "全程 SMTP 加密 - 备份 .rkbak 加密：含 MySQL 全量 + 附件 + 授权公钥 + 元信息  ---"
+    ]
+   },
+   {
+    "title": "私有化部署 + 可控授权",
+    "description": "支持 Docker Compose 一键部署或本地源码独立构建；授权机制采用「私钥签发 + 公钥校验」思路：客户系统只保留公钥、内部签发环境保留私钥、正式授权文件使用私钥签名、客户导入授权文件后由后端使用公钥校验。支持机器指纹绑定（/etc/machine-id / product_uuid），防止直接克隆绕过授权。",
+    "image": null,
+    "highlights": [
+     "- 一键启动：Docker Compose 三件套（mysql + backend + frontend）全栈 - 授权文件：私钥签发 + 公钥校验的双向体系 - 机器指纹：绑定机器身份",
+     "不可被克隆复制"
+    ]
+   }
+  ],
+  "operationInstructions": "1. 进入系统\n   - 浏览器打开 <演示地址（现场提供） → 进入 3D 大屏\n   - 默认进入「控制台」+「整体视图」展示整个机房布局与设备状态指示灯\n2. 浏览 3D 机房\n   - 顶部 stage-tabs 切换「整体视图 / 单机柜视图 / 复位视角」\n   - 中央画布可**鼠标拖拽旋转**、**滚轮缩放**、**点击机柜或设备**进入详情\n3. 进入机柜或设备详情\n   - 点击任意机柜 → 自动进入「单机柜视图」+ 右侧面板显示 42U 机柜图\n   - 在机柜图或 3D 场景中点击任意设备 → 右侧面板显示设备详情（SN、IP、BMC、负责人等）\n4. 资产检索与导航\n   - 左侧导航点击「数据中心 / 机房 / 机柜 / 设备」逐级定位\n   - 右侧面板顶部搜索栏输入 SN / 名称 / IP → 命中后自动定位到所在机柜\n5. 故障 / 上下架 / 知识库\n   - 左侧菜单「故障管理」查看 3 条未恢复故障，点卡片可跳转设备详情\n   - 「上下架工单」查看最近 4 条上架/下架记录\n   - 「运维知识库」查看 5 篇知识库文档标题与标签",
+  "applicationScenarios": [
+   {
+    "title": "中小型数据中心",
+    "description": "适合维护企业机房、边缘机房、设备资产和机柜 U 位的小型数据中心运维团队。需要把 Excel 台账升级到 Web 管理平台，把机房资源、故障记录、上下架记录、审计日志统一起来，并用 3D 机房视图做设备定位、故障高亮和大屏展示。",
+    "coreValue": "完整生命周期管理：从数据录入 → 资产台账 → 3D 定位 → 故障处理 → 上下架审计，一套系统闭环。",
+    "image": null
+   },
+   {
+    "title": "运维管理驾驶舱",
+    "description": "为运维负责人提供实时大屏，把机房资源、故障记录、上下架记录、审计日志统一呈现，告别多工具切换。管理层也可以通过 3D 大屏一眼看清整体机房状态，无需运维陪同解读表格。",
+    "coreValue": "一张图看清全局：3D 视图配合右侧详情面板，关键信息一目了然。",
+    "image": null
+   },
+   {
+    "title": "数字孪生平台原型",
+    "description": "基于 Vue 3 + Three.js 的可扩展前端骨架，提供 3D 场景、机房布局、U 位热点，开发者可在此基础上做二次开发。组件化设计（Header / Sidebar / Center / Panel / Footer），数据驱动，添加新模块只需在 src/App.jsx 增加新组件与导航项。",
+    "coreValue": "可扩展的技术底座：源码清晰、组件解耦、新增字段与新页面不需修改既有逻辑。",
+    "image": null
+   },
+   {
+    "title": "私有化交付",
+    "description": "支持 Docker Compose 一键部署或本地源码独立构建；私钥签发 + 公钥校验 + 机器指纹绑定，便于交付客户现场。企业可以私有化部署，控制数据库、附件、授权和访问控制，所有数据不出内网。",
+    "coreValue": "可控授权与部署：客户拿到的是带授权文件的镜像，即使源码不可见也能正常运行。",
+    "image": null
+   }
+  ],
+  "coverImage": "/uploads/case/idc-visual/1b121bed83984f558ef639938e8b6a5d.png",
+  "descriptionImages": [
+   "/uploads/case/idc-visual/5be435fe-3dbb-4884-ada4-98ddb3106ccb-整体视图.png",
+   "/uploads/case/idc-visual/f9a353d8-ca5e-4f32-9f8b-62b147afe3c3-单机柜视图.png",
+   "/uploads/case/idc-visual/ba01967c-a5b2-439d-a586-c4d70eac2cd3-知识库.png",
+   "/uploads/case/idc-visual/31ad3129-f28e-40ee-aa49-29addf571f4b-SOP知识库.png",
+   "/uploads/case/idc-visual/a1b58349-2ffb-4d8d-bb1b-f5424ab4fb01-审计日志.png"
+  ],
+  "source": {
+   "platform_agent": "553"
+  }
+ },
+ "ee1e16a860ed4c97": {
+  "coreFeatures": [
+   {
+    "title": "声明式 3D 开发体系",
+    "description": "以 Vue 3 组件方式使用 Three.js 全量能力：场景、相机、光照、材质、动画均声明式配置，TresJS v5 + Cientos v5 提供现成控制器与加载器，3D 开发效率较原生 Three.js 提升 3 倍以上。",
+    "image": "/uploads/case/tvt-3d/b6977314-a944-4469-b7f0-319a4f2ca2de-tvt-home-clean.jpg",
+    "highlights": [
+     "Three.js r180",
+     "TresJS v5",
+     "Cientos v5",
+     "TypeScript"
+    ]
+   },
+   {
+    "title": "AI 协同 Spec 驱动开发",
+    "description": "内置 openspec 工程基线与插件契约：需求沉淀为 proposal/spec/tasks，AI 按仓库约定生成插件代码而非一次性脚本，行为可验证、变更有边界，人与 AI 在同一份上下文里协作。",
+    "image": "/uploads/case/tvt-3d/359d65c0-4319-4bdd-81c9-06d44565bb01-tvt-intro-welcome.jpg",
+    "highlights": [
+     "openspec 基线",
+     "插件契约",
+     "AI 技能封装",
+     "可审查交付"
+    ]
+   },
+   {
+    "title": "插件化交付生态",
+    "description": "统一插件目录、路由、资源与依赖契约，50+ 场景插件即装即用；支持动态组件服务与完整源码导出，项目可沿「需求 → Spec → 实现 → 验证 → 插件/源码交付」的工程路径落地。",
+    "image": "/uploads/case/tvt-3d/e3919281-ec1c-483c-b4e6-10c1a4c00a4f-tvt-intro-material.jpg",
+    "highlights": [
+     "50+ 场景插件",
+     "源码导出",
+     "动态组件服务",
+     "免费商用"
+    ]
+   },
+   {
+    "title": "数字孪生与场景能力",
+    "description": "面向工业可视化与数字孪生的完整技术栈：3D Tiles 大规模瓦片、高斯泼溅渲染、物理引擎、粒子系统、热力图与数据大屏深度融合，支持地理坐标与轨迹动画。",
+    "image": "/uploads/case/tvt-3d/bede136b-7ec0-4905-99f3-38af1bea520b-tvt-intro-digitalcity.jpg",
+    "highlights": [
+     "3D Tiles",
+     "高斯泼溅",
+     "物理引擎",
+     "数据大屏"
+    ]
+   }
+  ],
+  "operationInstructions": "1. 打开实站地址 演示地址（现场提供）/（建议 Chrome/Edge 浏览器，需支持 WebGL2）。\n2. 首页为插件示例广场：顶部按分类浏览，点击任意插件卡片进入对应的 3D 演示场景。\n3. 场景内交互：左键拖拽旋转视角、滚轮缩放、右键平移；部分插件提供 tweakpane 参数面板，可实时调节材质、光照与动画参数。\n4. 重点体验：图生 3D（混元）示例、区域场景编辑器、3D Tiles 瓦片加载、物理引擎演示。\n5. 所有演示均为纯浏览器端 WebGL 渲染，无需登录、无需配置；首次加载插件需下载数据资源，视网络情况等待数秒。",
+  "applicationScenarios": [
+   {
+    "title": "工业数字孪生",
+    "description": "产线、园区、设备的 Web 端三维孪生：接入实时数据驱动三维模型状态，配合热力图、告警标注与数据大屏，实现远程可视化巡检与运维决策。",
+    "coreValue": null,
+    "image": "/uploads/case/tvt-3d/3232cdda-3b55-4a8e-838b-ae157e562e1d-tvt-intro-digitalcity.jpg"
+   },
+   {
+    "title": "智慧城市与园区可视化",
+    "description": "基于 3D Tiles 与地理坐标系加载城市级/园区级场景，叠加轨迹动画、摄像头视角联动与 IoT 数据，构建一体化指挥中心大屏。",
+    "coreValue": null,
+    "image": "/uploads/case/tvt-3d/bf70615e-ce11-49e5-a517-1e4b3d46d7d7-tvt-intro-controller.jpg"
+   },
+   {
+    "title": "AI 图生 3D 内容生产",
+    "description": "对接腾讯混元 3D 开源模型：从一张图片生成三维模型资产，导入 TvT.js 场景编辑器继续编辑与集成，快速完成内容生产闭环。",
+    "coreValue": null,
+    "image": "/uploads/case/tvt-3d/4f7e529b-4dbf-4d54-a660-c065658985ca-tvt-intro-material.jpg"
+   },
+   {
+    "title": "三维编辑器与教学演示",
+    "description": "区域场景编辑器承接自然语言与资产生成；50+ 插件示例亦可作为 Three.js/TresJS 教学案例，覆盖着色器、物理、粒子等进阶主题。",
+    "coreValue": null,
+    "image": "/uploads/case/tvt-3d/7ad3648e-3f6d-489f-8aa0-741289216f4b-tvt-home-clean.jpg"
+   }
+  ],
+  "coverImage": null,
+  "descriptionImages": [
+   "/uploads/case/tvt-3d/4868834e-d64a-4076-b599-c3a27b180ab0-tvt-intro-welcome.jpg",
+   "/uploads/case/tvt-3d/089f6e4b-26e1-4e04-a298-e95886463012-tvt-home-clean.jpg",
+   "/uploads/case/tvt-3d/82945497-02f0-4505-8a74-adbb80302d67-tvt-intro-digitalcity.jpg",
+   "/uploads/case/tvt-3d/6f1d4a16-cf87-470d-86d2-cdc1a0840090-tvt-intro-material.jpg",
+   "/uploads/case/tvt-3d/437b96a9-ede7-499f-879f-a8f63c696d9d-tvt-intro-controller.jpg"
+  ],
+  "source": {
+   "platform_agent": "569"
+  }
+ },
+ "83a60e9e93d34476": {
+  "coreFeatures": [
+   {
+    "title": "AI 智能应答",
+    "description": "集成大模型与知识库智能体，对客户来电进行实时意图识别、多轮问答、情绪感知与关键信息提取，实现 7×24 小时自动客服。",
+    "image": null,
+    "highlights": [
+     "- 大模型意图识别（大模型服务 / 多家大模型 等） - 知识库智能体多轮问答（已对接 MaxKB",
+     "可扩展 Dify / Coze / FastGPT） - 客户情绪分析",
+     "负面情绪自动转人工 - 从对话中自动提取姓名、地址、订单号等结构化信息"
+    ]
+   },
+   {
+    "title": "智能 IVR 流程编排",
+    "description": "基于 LogicFlow 的拖拽式语音交互流程设计器，支持丰富的流程节点与条件分支，实现复杂的来电导航与业务处理。",
+    "image": null,
+    "highlights": [
+     "- 可视化拖拽流程设计 - 12+ 种节点：语音播放、语音识别、DTMF 收号、意图识别、智能体对话、条件分支、HTTP 调用、脚本执行、转人工、子流程、变量赋值、挂断 - 子流程复用与全局变量传递 - 节点级在线调试与语法校验"
+    ]
+   },
+   {
+    "title": "实时语音交互",
+    "description": "集成 ASR 语音识别与 TTS 语音合成，在通话过程中实时将客户语音转为文本、将机器人回复合成语音播报，并支持客户实时打断。",
+    "image": null,
+    "highlights": [
+     "- 实时 ASR 语音转文字 - TTS 动态语音播报",
+     "支持 SpEL 表达式 - 客户实时打断（barge-in） - DTMF 按键采集与按键路由"
+    ]
+   },
+   {
+    "title": "人工坐席与队列管理",
+    "description": "在 AI 无法处理或客户要求时，按策略将通话转接至人工坐席组，并提供录音、监控、报表等运营支撑能力。",
+    "image": null,
+    "highlights": [
+     "- 智能队列分配与坐席组路由 - 通话录音与录音检索 - 坐席状态实时监控 - 满意度统计与服务报表"
+    ]
+   },
+   {
+    "title": "外呼任务管理",
+    "description": "支持批量创建智能外呼任务，自动拨号、播放语音、收集客户反馈，适用于回访、通知、营销等场景。",
+    "image": null,
+    "highlights": [
+     "- 批量号码导入与任务调度 - 外呼策略与重拨规则 - 任务进度与接通率统计 - 合规时段控制与黑名单过滤"
+    ]
+   }
+  ],
+  "operationInstructions": "",
+  "applicationScenarios": [
+   {
+    "title": "电商售后与订单回访",
+    "description": "电商平台或商家使用 SmartCall 处理客户退换货咨询、物流查询、订单状态通知，并在订单完成后自动外呼进行满意度回访。系统通过大模型理解客户问题，自动调用订单接口返回结果，必要时转接人工客服。",
+    "coreValue": "降低人工客服 60% 以上重复咨询量，提升售后响应速度与 NPS 评分。",
+    "image": null
+   },
+   {
+    "title": "金融催收与风控通知",
+    "description": "银行、消费金融、保险机构通过 SmartCall 自动拨打逾期提醒、还款通知、风险提示等电话。IVR 流程可根据客户身份、逾期天数、还款历史动态调整话术与催收强度，并全程录音留痕。",
+    "coreValue": "实现合规、可审计的大规模自动化语音通知，降低人工坐席成本与合规风险。",
+    "image": null
+   },
+   {
+    "title": "教育招生与课程邀约",
+    "description": "在线教育、培训机构通过外呼任务批量触达潜在学员，介绍课程内容、收集意向信息、预约试听。AI 自动筛选高意向客户并转交销售跟进，低意向客户进入长期培育池。",
+    "coreValue": "提升招生线索筛选效率，让销售团队聚焦高价值客户。",
+    "image": null
+   },
+   {
+    "title": "政企客服热线与政策咨询",
+    "description": "政府热线、国企客服中心接入 SmartCall 作为 7×24 小时智能前台，自动应答政策咨询、办事指南、投诉建议等高频问题；复杂诉求按规则转人工或生成工单。",
+    "coreValue": "缓解热线高峰期拥堵，提升公共服务可及性与民众满意度。",
+    "image": null
+   },
+   {
+    "title": "会员关怀与满意度调查",
+    "description": "零售、航空、酒店等行业在会员生日、节日、服务完成后自动外呼送上祝福或进行满意度调查，收集客户反馈并沉淀到 CRM。",
+    "coreValue": "增强客户粘性与品牌温度，持续沉淀可分析的服务反馈数据。",
+    "image": null
+   }
+  ],
+  "coverImage": "/uploads/case/smartcall/b57ff59763cd4f2399dffe210a70eea4.png",
+  "descriptionImages": [],
+  "source": {
+   "platform_agent": "471"
+  }
+ },
+ "e0ac898c55ae55c4": {
+  "coverImage": "/uploads/case/deep-ems/board.png",
+  "descriptionImages": [
+   "/uploads/case/deep-ems/3d-scene.png",
+   "/uploads/case/deep-ems/alarm-realtime.png",
+   "/uploads/case/deep-ems/device-list.png",
+   "/uploads/case/deep-ems/charger-price.png"
+  ],
+  "coreFeatures": [
+   {
+    "title": "能耗分项计量与趋势对比",
+    "description": "按「楼栋—楼层—回路—仪表」建项目拓扑，水、电分列能源分项，插座、照明、空调、特殊用电逐类归集。能耗趋势可切日、月、年三个粒度，用能概况给出今日、当月、今年与去年同期的环比。",
+    "highlights": [
+     "项目拓扑树",
+     "能源分项",
+     "日/月/年趋势",
+     "同比环比"
+    ],
+    "image": "/uploads/case/deep-ems/topology.png"
+   },
+   {
+    "title": "越限报警规则与实时报警台账",
+    "description": "报警规则按参数设阈值、报警等级与事件类型，支持两级条件、提醒人和报警开关，并可打开「自动创建工单」。实时报警台账按参数名称、等级、设备、时间筛选导出，演示库中已积累 860 条记录。",
+    "highlights": [
+     "阈值+等级",
+     "两级条件",
+     "自动建单",
+     "筛选导出"
+    ],
+    "image": "/uploads/case/deep-ems/alarm-realtime.png"
+   },
+   {
+    "title": "3D 组态场景与数据大屏",
+    "description": "3D 可视化把厂区三维场景与左右指标栏放在同一屏：左侧项目总览、设备状态、报警信息，右侧今日用能、综合能耗与碳排放。数据看板是同内容的深色大屏，顶部常驻一般、紧急、严重三档报警计数。",
+    "highlights": [
+     "三维场景",
+     "设备状态占比",
+     "今日用能统计",
+     "报警分级计数"
+    ],
+    "image": "/uploads/case/deep-ems/3d-scene.png"
+   },
+   {
+    "title": "巡检、维修与危化品台账",
+    "description": "业务管理收巡更点位、巡更路线、巡更计划、巡更记录与巡更报警，巡更计划可定周期与起止时段。维修工单带故障类型、优先级、状态、维修人与完成时间；物品与危化品各有库存和出入库记录。",
+    "highlights": [
+     "巡更计划",
+     "维修工单",
+     "物品库存",
+     "危化品出入库"
+    ],
+    "image": "/uploads/case/deep-ems/patrol-plan.png"
+   }
+  ],
+  "operationInstructions": "1. 浏览器打开访问地址，用演示账号登录（口令见交付说明）。\n2. 数据看板：先看项目总数、仪表总数、报警记录三块，再看设备状态占比与今日用能统计。\n3. 3D可视化：中间是厂区三维场景，左侧项目总览/设备状态/报警信息，右侧今日用能与今日碳排放量，右上角有还原和全屏。\n4. 设备管理 → 项目拓扑：展开科研楼到一层、二层与 101、102、201、202 回路；再看能源分项下的水与电（插座用电、照明用电、空调用电、特殊用电）。\n5. 能耗分析 → 用能概况：选项目与能源类型，看今日、当月、今年与去年同期的环比；→ 能耗趋势：在日、月、年三个粒度间切换。\n6. 报警管理 → 报警规则：给电功率、电压设阈值与等级，打开「自动创建工单」开关；→ 实时报警：按参数名称、等级、设备、时间筛选，列表可导出。\n7. 设备管理 → 设备信息：核对仪表名称、设备SN、型号与设备类型（电、水）。\n8. 业务管理 → 巡更计划：看计划对应的巡更路线、巡更人员、周期与起止时段；维修管理 → 维修工单：看故障类型、优先级、工单状态与维修结果。\n9. 充电桩 → 实时订单：看订单状态、车牌、VIN 与充电时长；→ 充电价格策略：看峰平谷计费模式与策略状态。\n10. 碳资产管理 → 碳排分析：查看碳排放走势与分析报告入口。",
+  "applicationScenarios": [
+   {
+    "title": "车间与楼宇的能耗分级考核",
+    "description": "拓扑能下钻到楼层与回路，照明、空调、插座、特殊用电分开计量，分项概览与费用报表在同一模块。",
+    "coreValue": "能耗责任落到具体楼层与回路，班组考核拿得出原始数据。",
+    "image": "/uploads/case/deep-ems/energy-trend.png"
+   },
+   {
+    "title": "用电越限的发现与处置闭环",
+    "description": "参数命中阈值即进实时报警台账，规则开关可自动创建工单，工单再走优先级、维修人、完成时间的流程。",
+    "coreValue": "从报警到修完全程留痕，不靠人工盯屏补记录。",
+    "image": "/uploads/case/deep-ems/alarm-rule.png"
+   },
+   {
+    "title": "厂区充电桩与车辆用电运营",
+    "description": "电站、电桩、商户台账配峰平谷计费策略，实时、历史、异常、占位四类订单分开查看。",
+    "coreValue": "充电业务与用能数据同平台，计费策略调整不用改代码。",
+    "image": "/uploads/case/deep-ems/charger-price.png"
+   },
+   {
+    "title": "双碳口径的对外交付",
+    "description": "碳资产管理下有碳排分析与分析报告，看板与三维页常驻综合能耗（kgce）与今日碳排放量（kg）两个口径。",
+    "coreValue": "对外报送前先自查口径一致，给园区或甲方的数据能对上。",
+    "image": "/uploads/case/deep-ems/board.png"
+   }
+  ],
+  "source": {
+   "authored": "deep-ems.json"
   }
  }
 }
