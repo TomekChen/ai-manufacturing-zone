@@ -23,6 +23,7 @@ import AdminWebCapture from './AdminWebCapture';
 import AdminListing from './AdminListing';
 import { Icon, ICONS, toHex, withAlpha } from './ui';
 import CaseGroups, { AdminCategories } from './Cases';
+import CaseDetailModal from './CaseDetailModal';
 import { SCENARIO_OPTIONS } from './architectureData';
 
 import { API_BASE, readError, apiGet, apiPost, apiDelete, apiUpload } from './api';
@@ -492,6 +493,8 @@ function App() {
   const [liveAgents, setLiveAgents] = useState([]); // 已上线智能体注册表（/api/agents）
   const [activeAgent, setActiveAgent] = useState(null); // 正在体验的智能体
   const [bookingFor, setBookingFor] = useState(null); // 预约演示：null | 项目对象
+  const [detailIds, setDetailIds] = useState([]); // 有图文详情的案例 id（A15）
+  const [caseDetailFor, setCaseDetailFor] = useState(null); // 案例详情弹窗：null | 项目对象
   const [theme, setTheme] = useState(() => {
     if (typeof document !== 'undefined') {
       const t = document.documentElement.getAttribute('data-theme');
@@ -502,15 +505,18 @@ function App() {
 
   const fetchData = useCallback(async () => {
     try {
-      const [cfg, projs, cats] = await Promise.all([
+      const [cfg, projs, cats, caseDetails] = await Promise.all([
         apiGet('/config'),
         apiGet('/projects'),
         // 分类拉不到就退化成不分组的平铺，不影响案例展示
         apiGet('/categories').catch(() => ({ categories: [] })),
+        // 详情索引拉不到就不显示「查看详情」，卡片其余部分照常
+        apiGet('/case-details').catch(() => ({ ids: [] })),
       ]);
       setConfig(cfg);
       setProjects(projs);
       setCategories(Array.isArray(cats?.categories) ? cats.categories : []);
+      setDetailIds(Array.isArray(caseDetails?.ids) ? caseDetails.ids : []);
     } catch (err) {
       console.error(err);
       setConfig({});
@@ -745,10 +751,12 @@ function App() {
           <CaseGroups
             projects={displayAgents}
             categories={categories}
+            detailIds={detailIds}
             isAdmin={isAdmin}
             onEdit={(a) => { setShowAdmin(false); setEditorProject(a); }}
             onDelete={deleteProject}
             onBook={setBookingFor}
+            onDetail={setCaseDetailFor}
             onAdd={(cid) => { setShowAdmin(false); setEditorProject({ category: cid }); }}
             onScene={focusScenario}
           />
@@ -807,6 +815,13 @@ function App() {
           projects={projects || []}
           preselect={bookingFor?.name || ''}
           onClose={() => setBookingFor(null)}
+        />
+      )}
+      {caseDetailFor && (
+        <CaseDetailModal
+          project={caseDetailFor}
+          onClose={() => setCaseDetailFor(null)}
+          onBook={(p) => { setCaseDetailFor(null); setBookingFor(p); }}
         />
       )}
     </div>

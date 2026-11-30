@@ -41,3 +41,5 @@ package-lock.json
 # 示例候选池与定稿示例是运行时产物（出厂示例走 showcases_seed.json 入库）
 data/showcase_candidates.json
 data/showcases.json
+# 案例详情同理：后台改过的内容入库，出厂种子 case_details_seed.json 入库
+data/case_details.json

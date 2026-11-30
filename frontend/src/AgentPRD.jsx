@@ -258,7 +258,6 @@ export default function AgentPRD({ agent, onClose }) {
                   {view.grounded ? `已接地知识库 ${view.hits} 条` : '未接地（知识库无相关命中）'}
                 </span>
                 <span className="prd-badge muted">模式：{MODE_LABEL[view.mode] || view.mode || '—'}</span>
-                <span className="prd-badge muted">模型：{view.model}</span>
                 {!demo && saved && (
                   <span className="prd-badge ok" title="本次会话已存档，旧版本不会被覆盖">
                     已存档 v{saved.version}

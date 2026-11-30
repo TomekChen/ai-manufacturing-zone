@@ -28,7 +28,7 @@ function scrollToGroup(cid) {
 }
 
 /* ===== 一张案例卡（各分类共用这份渲染） ===== */
-export function ProjectCard({ a, isAdmin, onEdit, onDelete, onBook, onScene }) {
+export function ProjectCard({ a, isAdmin, hasDetail, onEdit, onDelete, onBook, onScene, onDetail }) {
   const pc = toHex(a.color);
   const scene = a.scene ? scenarioName(a.scene) : '';
   return (
@@ -74,20 +74,27 @@ export function ProjectCard({ a, isAdmin, onEdit, onDelete, onBook, onScene }) {
           <span className="agent-status-dot"></span>
           {a.alive ? '运行中' : '待演示'}
         </div>
-        {a.alive ? (
-          a.url && <a className="agent-link" href={a.url} target="_blank" rel="noreferrer">访问项目 →</a>
-        ) : (
-          /* 项目未常驻时，把死链换成预约演示入口（提交后邮件通知管理员） */
-          <button className="btn btn-primary btn-sm" onClick={() => onBook(a)}>预约演示</button>
-        )}
+        <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+          {onDetail && hasDetail && (
+            /* A15：详情取自交付时写好的案例详情页，服务停着也能点开看懂，不靠能不能访问 */
+            <button className="btn btn-sm btn-ghost" onClick={() => onDetail(a)}>查看详情</button>
+          )}
+          {a.alive ? (
+            a.url && <a className="agent-link" href={a.url} target="_blank" rel="noreferrer">访问项目 →</a>
+          ) : (
+            /* 项目未常驻时，把死链换成预约演示入口（提交后邮件通知管理员） */
+            <button className="btn btn-primary btn-sm" onClick={() => onBook(a)}>预约演示</button>
+          )}
+        </div>
       </div>
     </div>
   );
 }
 
 /* ===== 分区展示：顶部 chips 做锚点，下面每个分类一个区块 ===== */
-export default function CaseGroups({ projects, categories, isAdmin, onEdit, onDelete, onBook, onAdd, onScene }) {
+export default function CaseGroups({ projects, categories, detailIds, isAdmin, onEdit, onDelete, onBook, onAdd, onScene, onDetail }) {
   const [active, setActive] = useState('');  // 仅记录跳转过哪一类，不过滤其他分类
+  const withDetail = new Set(detailIds || []);
   const all = groupByCategory(projects || [], categories || []);
   // 客户只看得到有案例的分类；管理员空分类照样显示，才知道该往哪儿挂新项目
   const groups = isAdmin ? all : all.filter((g) => g.items.length > 0);
@@ -120,6 +127,7 @@ export default function CaseGroups({ projects, categories, isAdmin, onEdit, onDe
             <div className="agents-grid">
               {g.items.map((a, i) => (
                 <ProjectCard key={a.id || g.id + '-' + i} a={a} isAdmin={isAdmin}
+                             hasDetail={withDetail.has(a.id)} onDetail={onDetail}
                              onEdit={onEdit} onDelete={onDelete} onBook={onBook} onScene={onScene} />
               ))}
             </div>

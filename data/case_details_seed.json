@@ -1,0 +1,1888 @@
+{
+ "90de49521c23b4f6": {
+  "coreFeatures": [
+   {
+    "title": "DWG/DXF 全版本解析与高清预览",
+    "description": "拿到图纸却要先装几个 G 的 CAD 才能打开（痛点）→ 图阅用 Go 原生引擎直接解析 R9–R2018 的 DWG/DXF，浏览器内高清渲染整图（功能）→ 零安装、秒级打开，轴网、墙体、信息点与设备标注清晰无乱码（价值）。",
+    "image": "/uploads/case/tuyue/6c1ca90f3837436492a8e9cf13b618d1.png",
+    "highlights": [
+     "AutoCAD R9–R2018",
+     "零 cgo 依赖",
+     "中文高清渲染"
+    ]
+   },
+   {
+    "title": "智能拆图 · 自动识别图框图名",
+    "description": "一张总图挤着多个图幅，人工框选拆分费时又易错（痛点）→ 自动识别图框与标题栏，按图号图名归位拆成独立图幅（功能）→ 演示样本 5 个图幅一次拆齐，逐张预览，效率成倍提升（价值）。",
+    "image": "/uploads/case/tuyue/43f4ede1288441bf966df018c14f3b8b.png",
+    "highlights": [
+     "图框自动识别",
+     "图号图名归位",
+     "逐幅预览"
+    ]
+   },
+   {
+    "title": "矢量 PDF 导出 · 分幅带图名书签",
+    "description": "图纸归档打印要逐张导出、还得手动编目录（痛点）→ 一键导出整图或分幅矢量 PDF，分幅模式自动以图号图名生成书签（功能）→ 6 页 PDF 带完整书签目录，放大不失真，直接归档打印（价值）。",
+    "image": "/uploads/case/tuyue/764eceff799747d7847a4ea338b162c8.png",
+    "highlights": [
+     "矢量输出",
+     "图名书签目录",
+     "整图/分幅"
+    ]
+   },
+   {
+    "title": "文本提取 + AI 资料整理",
+    "description": "设计说明、设备材料清单散落在图纸各处，人工抄录整理耗时（痛点）→ 提取全部文字及坐标图层，再由大模型整理成图号图名表、设计说明要点与材料清单（功能）→ 保留规范编号、未注明信息单独标注不臆测，分钟级产出结构化资料（价值）。",
+    "image": "/uploads/case/tuyue/527e65a3bcb848efa10a534996a36371.png",
+    "highlights": [
+     "坐标/图层提取",
+     "大模型整理",
+     "不臆测可溯源"
+    ]
+   }
+  ],
+  "operationInstructions": "1. 点击「进入系统」打开图阅工作台，无需注册登录。\n2. 拖拽上传自己的 DWG/DXF 图纸，或点击内置「弱电施工图演示样本」「机械零件图演示样本」一键加载。\n3. 在「整图预览」查看高清渲染；切到「智能拆图」查看自动拆分的各图幅（含图号图名）。\n4. 切到「文本提取」按图幅筛选/搜索图纸文字；点击「导出整图 PDF」或「导出分幅 PDF（带书签）」下载矢量 PDF。\n5. 切到「AI 资料整理」点击「开始整理」，大模型自动产出图号图名表、设计说明要点与设备材料清单。",
+  "applicationScenarios": [
+   {
+    "title": "建筑弱电施工图审查",
+    "description": "面向弱电智能化工程，快速预览各楼层平面图、系统图、设计说明与材料表，AI 自动汇总图号图名与规范依据，辅助图纸会审与资料归档。",
+    "coreValue": "图号图名与规范依据自动汇总，会审效率成倍提升",
+    "image": "/uploads/case/tuyue/2b19551df4b94bb3ba67fba3bc37c20b.png"
+   },
+   {
+    "title": "机械零件图数字化",
+    "description": "解析机械零件 DWG/DXF，提取尺寸标注、粗糙度与技术要求文本，导出矢量 PDF 用于工艺卡片与存档，无需 CAD 环境。",
+    "coreValue": "零件图按图幅独立成幅，数字化零安装成本",
+    "image": "/uploads/case/tuyue/efa8c270249e40b6891ba3baf99a2210.png"
+   },
+   {
+    "title": "工程资料员批量整理",
+    "description": "把整套图纸的设计说明、设备材料清单一次性提取并由 AI 结构化整理，保留规范编号、标注未注明项，大幅减少人工抄录。",
+    "coreValue": "分钟级产出结构化资料，告别人工抄录",
+    "image": "/uploads/case/tuyue/0fccd1074d28421eb1a3061408f9ab2d.png"
+   },
+   {
+    "title": "图纸归档与交付",
+    "description": "一键导出带图名书签的分幅矢量 PDF，目录清晰、放大不失真，满足竣工资料归档、打印与对外交付要求。",
+    "coreValue": "分幅 PDF 带图书签，归档打印一步到位",
+    "image": "/uploads/case/tuyue/d9e92138dc3f4094b088ce2899284315.png"
+   }
+  ],
+  "coverImage": "/uploads/case/tuyue/c6ce7349c0cd4d3686adadc13740ec59.png",
+  "descriptionImages": [
+   "/uploads/case/tuyue/74695fc10a2f4328851fcc080ac6edea.png",
+   "/uploads/case/tuyue/807718bb40de46548d83d7ada03b3116.png",
+   "/uploads/case/tuyue/6a04cdaaab594ec9a5390f61898e60c4.png"
+  ],
+  "source": {
+   "platform_agent": "631"
+  }
+ },
+ "b3054266b8f2a68e": {
+  "coreFeatures": [
+   {
+    "title": "一句话提示词出图",
+    "description": "不会画图、不会写代码也没关系：输入「把数据库索引画成一个档案柜」这样的日常描述，大模型自动完成概念→机械隐喻→零件设计→构建脚本的全链路翻译，提交后约 1–3 分钟即可拿到成品插画，全程零配置、无需任何绘图技能。",
+    "image": "/uploads/case/tujie/507bd9ff52f64c6ab9d45eaa53847946.png",
+    "highlights": [
+     "对话式生成",
+     "大模型 大模型",
+     "1–3 分钟出图",
+     "零配置"
+    ]
+   },
+   {
+    "title": "真实机械隐喻：对象本身就是解释",
+    "description": "拒绝「方块+箭头」式抽象示意图。工作台把每个概念翻译成一台真实机械：缓存 key 命中是一把弹子锁——所有齿对上时锁芯转动、跳过重绘；TCP 三次握手是两座信号塔建立可靠连接。看懂了机器，就看懂了原理。",
+    "image": "/uploads/case/tujie/79902dc4ad77492cbc1761a54ebdf694.png",
+    "highlights": [
+     "等距插画 isometric",
+     "机械隐喻",
+     "4× 细节可查"
+    ]
+   },
+   {
+    "title": "可交互成品演示",
+    "description": "成品不是静态图片：弹子锁可以按住观察锁芯转动与通电，信号塔点击即可重演 SYN→SYN-ACK→ACK 三次握手，弹簧物理与数据流动画实时演示工作机理，可直接嵌入课件、文档或博客。",
+    "image": "/uploads/case/tujie/c9e8c0d603fe4ee1863d38f99b11e0fe.png",
+    "highlights": [
+     "SVG 交互",
+     "弹簧物理",
+     "数据流动画",
+     "HTML 离线可用"
+    ]
+   },
+   {
+    "title": "深浅双主题与作品画廊",
+    "description": "同一概念可按深色/浅色两种主题生成，适配课堂投影与暗光阅读；每次生成自动入档，侧边栏「历史作品」一键回看，成品支持新窗口全屏查看、缩放到 4× 细看零件与 HTML 下载留存。",
+    "image": "/uploads/case/tujie/b0122ddb5a6c4e1daa3c3a851f3a081a.png",
+    "highlights": [
+     "深色主题",
+     "浅色主题",
+     "历史画廊",
+     "HTML 下载"
+    ]
+   }
+  ],
+  "operationInstructions": "1. 访问 http://47.115.223.159:8818 进入「图解工坊 · AI 画图工作台」，无需注册登录。\n2. 在底部输入框用一句中文描述要解释的技术概念（≤4000 字符），例如「把『数据库 B+ 树索引』画成一个可交互的档案柜」；也可以点击界面上的示例胶囊一键填入。在输入框左下角选择「深色」或「浅色」主题，点击「发送」。\n3. 系统自动排队处理，无需任何配置：大模型 大模型构思机械结构（约 1 分钟）→ 生成 TuJie Kit 构建脚本 → 服务器执行构建（数秒）。若构建报错，系统会自动把错误日志回喂给模型修复，最多重试 3 次。\n4. 完成后对话区出现插画卡片：卡片内可直接交互（按住、点击观察机构动作）；点「在新窗口打开」全屏查看，支持缩放到 4× 细看每个零件；点「下载 HTML」保存离线版本（双击即可打开）。\n5. 左侧「历史作品」画廊自动保存每次生成结果，点击任一条目即可回看对应作品。\n6. 服务 7×24 运行。核心引擎 TuJie Kit 为 MIT 开源协议，生成成果归使用者自由使用。",
+  "applicationScenarios": [
+   {
+    "title": "课堂教学与原理讲解",
+    "description": "计算机组成、操作系统、计算机网络等课程里，抽象机制（缓存、握手、中断）是理解重灾区。教师现场输入概念，1–3 分钟生成一台可交互机器投屏演示，学生亲手按动弹子锁理解缓存命中，注意力与理解率双提升。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "技术博客与公众号配图",
+    "description": "原创等距插画是技术内容里的稀缺资源。工作台按文章主题定制生成机械插画，SVG/HTML 成品可下载、可二次修改，同一 kit 出品保证风格统一，让配图从「找图」变成「造图」，彻底规避版权风险。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "面试白板与方案讲解",
+    "description": "讲系统设计时直接抛出一台「缓存弹子锁」或「限流漏斗机」，比干讲架构图更有记忆点；生成快、可交互，适合面试、答辩、方案评审等需要现场演示的场合。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "教材与讲义插图生产",
+    "description": "教材插图要求精确与风格统一。同一工艺规则保证多幅插画视觉一致，深浅双主题适配印刷版与电子版，SVG 源文件可长期维护、按需改版，适合教研室批量产出系列原理插图。",
+    "coreValue": null,
+    "image": null
+   }
+  ],
+  "coverImage": "/uploads/case/tujie/507bd9ff52f64c6ab9d45eaa53847946.png",
+  "descriptionImages": [
+   "/uploads/case/tujie/79902dc4ad77492cbc1761a54ebdf694.png",
+   "/uploads/case/tujie/c9e8c0d603fe4ee1863d38f99b11e0fe.png",
+   "/uploads/case/tujie/b0122ddb5a6c4e1daa3c3a851f3a081a.png"
+  ],
+  "source": {
+   "platform_agent": "619"
+  }
+ },
+ "da243c4a662c54dd": {
+  "coreFeatures": [
+   {
+    "title": "六大类表面缺陷自动检测",
+    "description": "基于 YOLOv8n + ONNX Runtime 推理，自动识别裂纹、夹杂、斑块、麻点、氧化铁皮压入、划痕六类热轧钢带表面缺陷。",
+    "image": "/uploads/case/mes-detect/70aac7aee91e459db7567ccdf6ab4ac6.png",
+    "highlights": [
+     "mAP@0.5 71.1%",
+     "六类缺陷全覆盖"
+    ]
+   },
+   {
+    "title": "毫秒级在线推理",
+    "description": "ONNX 导出 + CPU 推理优化，单张图片推理耗时约 90ms，满足产线在线抽检的实时性要求，无需 GPU 依赖。",
+    "image": "/uploads/case/mes-detect/9dc4f7b9652443869a40818eb326013e.png",
+    "highlights": [
+     "CPU 推理 90ms/张",
+     "零 GPU 成本"
+    ]
+   },
+   {
+    "title": "Web 在线检测工作台",
+    "description": "提供网页端上传图片 / 选择示例图 / 批量检测能力，检测结果以缺陷类型、边界框位置与置信度可视化呈现。",
+    "image": "/uploads/case/mes-detect/315c99b3e4e241a6a81346129f461b3e.png",
+    "highlights": [
+     "可视化标注",
+     "批量检测"
+    ]
+   },
+   {
+    "title": "MES 系统 API 集成",
+    "description": "提供标准 HTTP API 接口，支持与 MES 系统对接，实现质检工单自动判定、缺陷数据回传与统计看板联动。",
+    "image": null,
+    "highlights": [
+     "标准 HTTP API",
+     "MES 无缝对接"
+    ]
+   }
+  ],
+  "operationInstructions": "1. 打开应用地址，进入工业 AI 缺陷检测工作台。\n2. 点击「上传图片」选择待检钢材表面图片，或直接点击示例图快速体验。\n3. 系统自动完成检测，展示缺陷类型、边界框位置与置信度。\n4. 支持批量上传，逐张展示检测结果与统计汇总。\n5. 集成场景：调用 HTTP API 接口，传入图片（Base64 / URL），返回 JSON 格式检测结果，可直接对接 MES 系统。",
+  "applicationScenarios": [
+   {
+    "title": "热轧钢带产线质检",
+    "description": "部署于热轧钢带生产线质检环节，对下线钢卷表面进行全检或抽检，自动判定六类表面缺陷，替代人工目检，提升检出一致性与效率。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "MES 质量闭环管理",
+    "description": "与 MES 系统对接，检测结果自动回传质量工单，缺陷统计数据联动质量看板，实现从检测到处置的质量闭环管理。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "缺陷数据集持续运营",
+    "description": "产线积累的检测样本经人工复核后回流训练集，支撑模型周期性重训练与精度迭代，检测能力随数据增长持续提升。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "多产线快速复制部署",
+    "description": "容器化交付（.NET8 + OpenCVSharp 服务），支持在多产线、多基地快速复制部署，单套 CPU 服务器即可承载在线推理。",
+    "coreValue": null,
+    "image": null
+   }
+  ],
+  "coverImage": "/uploads/case/mes-detect/ec46ba55a0124230a37474bdfd8f4bdc.jpg",
+  "descriptionImages": [
+   "/uploads/case/mes-detect/70aac7aee91e459db7567ccdf6ab4ac6.png",
+   "/uploads/case/mes-detect/9dc4f7b9652443869a40818eb326013e.png",
+   "/uploads/case/mes-detect/315c99b3e4e241a6a81346129f461b3e.png"
+  ],
+  "source": {
+   "platform_agent": "559"
+  }
+ },
+ "b37aaa580ba00dd4": {
+  "coreFeatures": [
+   {
+    "title": "项目级图片管理",
+    "description": "缺陷图片散落各处、版本混乱是数据生产最大的隐性成本。智标工坊按项目统一管理图片素材，批量上传、状态追踪、一键下载删除，单项目 10GB 素材空间、512MB 大文件直传，千张图入库分钟级完成。",
+    "image": "/uploads/case/maskflow/0590948ae1ff45a6bd7951cfd20bbf3c.png",
+    "highlights": [
+     "批量上传",
+     "10GB 项目空间",
+     "512MB 直传",
+     "状态筛选"
+    ]
+   },
+   {
+    "title": "YOLO 标注复核",
+    "description": "纯人工画框慢、纯 AI 标注不可信。平台支持手动画框 + 自动标注双通道，异常框筛选与人工确认一体化，内置 NEU-DET 六类钢材缺陷标签体系（裂纹/夹杂/斑块/点蚀/氧化铁皮/划痕），AI 结果经人工复核后达到生产级可信度。",
+    "image": "/uploads/case/maskflow/30a3e6a61b524c2da53e151cf75b3540.png",
+    "highlights": [
+     "手动画框",
+     "异常框筛选",
+     "人工确认",
+     "标签管理"
+    ]
+   },
+   {
+    "title": "多格式数据集导出",
+    "description": "标注完还要手工整理目录是训练前的最后一公里。一键导出 YOLO 检测、YOLO 分割、分类裁剪三种格式，自动划分 train/val/test 并生成配置文件，导出即可直接训练，数据准备从数天缩短到分钟级。",
+    "image": "/uploads/case/maskflow/63ac1cc6f195484790b32291556e99d6.png",
+    "highlights": [
+     "YOLO 检测",
+     "YOLO 分割",
+     "分类裁剪",
+     "自动划分数据集"
+    ]
+   },
+   {
+    "title": "任务与额度追踪",
+    "description": "标注协作过程黑箱、AI 调用无审计。平台完整记录处理任务、AI 调用额度与项目级统计，每日 10000 次 AI 配额自动重置，数据生产全过程可审计、可回溯。",
+    "image": "/uploads/case/maskflow/5043b5876950446da55839b30bacf8b8.png",
+    "highlights": [
+     "任务审计",
+     "额度管理",
+     "项目统计",
+     "每日配额"
+    ]
+   }
+  ],
+  "operationInstructions": "1. 进入系统：打开 http://47.115.223.159:8830，登录页已预填演示账号（演示邮箱，口令见交付说明），点击「登录」进入控制台。\n2. 创建项目：「上传图片」→「新增项目」，输入项目名并选择数据类型（目标检测/实例分割/分类）。\n3. 上传图片：选择文件（支持批量、单文件最大 512MB），点击「上传到当前项目」，系统自动入库并显示标注状态。\n4. 标注复核：进入「YOLO 标注」→ 选择图片 →「手动画框」打标，或设置置信度后「运行当前图片」AI 自动标注；逐框确认后「保存」。\n5. 导出数据集：「数据集导出」→ 选择项目与格式（YOLO 检测/分割/分类裁剪）→ 应用划分比例 → 导出，在「历史记录」下载训练就绪的数据包。\n6. 任务与额度：「处理记录」查看全部任务与 AI 调用明细；「账单套餐」查看当日剩余 AI 配额（每日 10000 次自动重置）。\n7. 注意事项：SAM 智能分割链路已预留、待模型权重接入后开放；服务 7×24 运行，图片与标注数据持久化于服务器 MinIO/MySQL。",
+  "applicationScenarios": [
+   {
+    "title": "工业质检数据生产",
+    "description": "面向制造产线的表面缺陷检测场景：将产线拍摄的划痕、斑块、点蚀、氧化铁皮压入等缺陷图片批量入库标注，导出标准 YOLO 数据集直接迭代在线检测模型（如 mAP@0.5 71.1% 的 MES 缺陷检测系统即可用此闭环持续补样本）。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "高校科研与教学实训",
+    "description": "大数据与 AI 课程的标注实训平台：学生从上传、画框、复核到导出完整走一遍数据生产流程，理解 YOLO 数据集规范；教师用项目统计跟踪实训进度，导出的数据集可直接用于课程实验与毕设训练。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "已上线模型的困难样本回流",
+    "description": "检测模型上线后误检/漏检样本需要回流再标注：把困难样本导入对应项目，人工精修标签后重新导出，形成数据→训练→部署→回流的持续迭代闭环，让模型精度随数据资产滚动提升。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "私有数据资产建设",
+    "description": "全栈自托管（Vue3 + ASP.NET Core 9 + MySQL + MinIO，Docker Compose 一键部署），图片与标注数据全部留在内网，适合对数据安全有要求的工厂、院所与政务场景，支持按需扩容与备份。",
+    "coreValue": null,
+    "image": null
+   }
+  ],
+  "coverImage": "/uploads/case/maskflow/5043b5876950446da55839b30bacf8b8.png",
+  "descriptionImages": [
+   "/uploads/case/maskflow/0590948ae1ff45a6bd7951cfd20bbf3c.png",
+   "/uploads/case/maskflow/30a3e6a61b524c2da53e151cf75b3540.png"
+  ],
+  "source": {
+   "platform_agent": "618"
+  }
+ },
+ "de2ccd20033d13fc": {
+  "coreFeatures": [
+   {
+    "title": "对话式任务代理",
+    "description": "把需求拆成任务还要逐个盯进度太累（痛点）。OmniSpace 内置对话式任务代理，一句话即可拆解目标、生成执行计划并自动推进（功能）。任务状态、计划步骤与产出物全部可视化追踪，无需任何编排配置（量化价值）。",
+    "image": null,
+    "highlights": [
+     "AG-UI 协议",
+     "任务自动编排",
+     "已接入百炼大模型"
+    ]
+   },
+   {
+    "title": "文档与 PDF 工作区",
+    "description": "长报告、论文读不完、关键信息难检索（痛点）。上传 PDF 与文档自动解析入库，支持针对内容提问、摘要与再创作（功能）。从上传到问答分钟级完成，产出可一键导出（量化价值）。",
+    "image": null,
+    "highlights": [
+     "PDF 解析",
+     "文档问答",
+     "一键导出"
+    ]
+   },
+   {
+    "title": "实时联网搜索",
+    "description": "大模型知识有截止日期，行业动态靠手动查（痛点）。内置 Keyless 公共联网搜索，任务执行中自动检索最新资料并附带来源引用（功能）。零配置、零额外 API 开销（量化价值）。",
+    "image": null,
+    "highlights": [
+     "Keyless 搜索",
+     "来源引用",
+     "任务内自动触发"
+    ]
+   },
+   {
+    "title": "浏览器自动化与多模型接入",
+    "description": "网页上的重复操作与信息采集占用大量时间（痛点）。独立沙箱浏览器 Worker 可代为执行网页查询与截图，模型层支持 OpenAI / Anthropic / Gemini 及任意 OpenAI 兼容端点（功能）。本部署已接入阿里云百炼，模型可按需替换（量化价值）。",
+    "image": null,
+    "highlights": [
+     "沙箱浏览器 Worker",
+     "OpenAI/Anthropic/Gemini",
+     "百炼兼容端点"
+    ]
+   }
+  ],
+  "operationInstructions": "1. 进入应用：点击应用卡片或欢迎页「进入 OmniSpace」按钮，打开 http://47.115.223.159:8826/。\n2. 输入访问密钥：在「工作区访问密钥」输入框填入访问密钥 2ea930f29f51f0032651f36292ac75b6，点击「进入工作区」。\n3. 使用工作区：底部导航栏从左到右依次为「对话 / 文件 / 灵感 / 任务 / 关系图谱」。对话页直接用自然语言下达任务；文件页上传 PDF 或文档后可针对内容提问。\n4. 获得结果：任务执行过程在任务面板可视化追踪，产出物在图谱与会话中查看，支持继续追问与导出。\n5. 注意事项：当前部署的 AI 对话能力已接入 Intelligence Runtime 云端推理，主对话可直接使用；工作区数据保存在服务器本地（PGlite），重启不丢失。",
+  "applicationScenarios": [
+   {
+    "title": "行业调研与简报撰写",
+    "description": "市场、产品、投资岗位需要定期输出行业简报。在对话中下达「生成智能制造 Q4 趋势简报」类任务，代理自动联网检索最新动态、梳理市场规模与竞争格局并产出结构化正文，人工只需复核与润色。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "论文与长文档阅读",
+    "description": "科研与工程场景需要快速消化 PDF 论文、技术白皮书。把文档拖入工作区，针对章节提问、要求对比总结或翻译要点，代理基于文档内容作答并标注来源，阅读效率成倍提升。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "团队知识沉淀",
+    "description": "团队惯例、写作偏好、项目背景散落在聊天记录里。用「记忆」功能让代理长期记住关键上下文，用「目标」把季度 OKR 拆成带里程碑的跟踪项，形成可积累、可检索的团队知识库。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "网页信息监控与自动化",
+    "description": "竞品价格、政策更新、招标公告需要盯守。配置监控任务后，浏览器 Worker 定期访问目标页面、按条件比对变化并生成通知，把重复的人工巡查交给代理完成。",
+    "coreValue": null,
+    "image": null
+   }
+  ],
+  "coverImage": "/uploads/case/omnispace/e40b0020f6584feca3cf4609749d3837.png",
+  "descriptionImages": [
+   "/uploads/case/omnispace/e40b0020f6584feca3cf4609749d3837.png",
+   "/uploads/case/omnispace/aaaaec0be0954c639fa20d9d825a12ae.png",
+   "/uploads/case/omnispace/5278ec3e4a8145569f858d771ff3427e.png"
+  ],
+  "source": {
+   "platform_agent": "620"
+  }
+ },
+ "20606cf1b5dd40fa": {
+  "coreFeatures": [
+   {
+    "title": "多渠道统一收件箱",
+    "description": "线索分散在抖音、小红书、闲鱼、企微、WhatsApp 等十几个入口，坐席多 App 切换必漏接。营枢把 10+ 渠道进线聚成一个工作台，会话、工单、留言集中处理，夜间高峰由 AI 兜底，响应不再靠堆人力。",
+    "image": "/uploads/case/yingshu/fe919a7fa0664840902e586e68abb7fa.png",
+    "highlights": [
+     "10+ 渠道",
+     "统一收件箱",
+     "会话/工单/留言",
+     "7×24 AI 兜底"
+    ]
+   },
+   {
+    "title": "ReAct 自主智能体",
+    "description": "写死的 if-else 机器人遇到预设外场景就哑火。营枢智能体走感知→规划→调工具→反思的自主循环，45 个原子工具（查库存/查物流/改地址/发卡片等）自由组合，配合四层记忆与销冠 SOP，把顶尖销售的谈单能力复制给每个新人。",
+    "image": "/uploads/case/yingshu/c77a27b9798548b9b95c33d5da882e13.png",
+    "highlights": [
+     "ReAct 循环",
+     "45 个原子工具",
+     "四层记忆",
+     "销冠 SOP"
+    ]
+   },
+   {
+    "title": "三级 RAG 知识库",
+    "description": "通用大模型答产品问题容易编造。营枢用 pgvector 向量检索 + BM25 混合粗排 + 重排模型 精排的三级链路，FAQ/文档灌入即答得准；Bad Case 归因与评测导出形成纠偏闭环，知识库越用越准。",
+    "image": "/uploads/case/yingshu/9883199f0a3e416e9d0fd5e277a614a2.png",
+    "highlights": [
+     "pgvector 1024 维",
+     "BM25 混合检索",
+     "重排模型 精排",
+     "Bad Case 闭环"
+    ]
+   },
+   {
+    "title": "客户 360 与营销自动化",
+    "description": "流量来了留不住、复购靠人肉提醒。营枢把全渠道客户沉淀为统一画像，RFM 分层自动圈出高价值与流失风险客群，可视化画布零代码编排营销旅程，短信/邮件/社媒卡片定时触达，复购激活自动跑。",
+    "image": "/uploads/case/yingshu/6af7c6a46c5545e6b495cc54b4d267c0.png",
+    "highlights": [
+     "客户 360 画像",
+     "RFM 分层",
+     "可视化旅程画布",
+     "流失预警"
+    ]
+   }
+  ],
+  "operationInstructions": "1. 进入系统：打开 http://47.115.223.159:8862，登录页已预填演示账号 admin（口令见交付说明），直接点击「登录」进入工作台（另有 cs01~cs03 客服坐席、staff01~staff06 员工演示账号，口令见交付说明）。\n2. 灌入知识库：左侧「知识中心」上传产品 FAQ / 文档（PDF、Word、Markdown、TXT），系统自动切片并向量化（向量模型，1024 维），几分钟后即可检索；在「RAG 产品」里启用对应产品。\n3. 配置智能体：「智能体」列表创建客服/销售智能体，绑定知识库与 SOP 话术，选择 LLM 场景路由（默认大模型），挂接到渠道后即可自动承接进线。\n4. 接入渠道：系统设置 → 桥接凭证生成 Token，安装浏览器扩展后可桥接抖音/小红书/闲鱼/TikTok 网页私信；企微/Telegram/WhatsApp/邮件/短信在渠道配置页填入官方 API 凭证。\n5. 日常运营：「工作台」统一收件箱处理会话与工单；「客户中心」跟进线索、查看 360 画像与 RFM 分层；「触达运营」做短信/邮件/社媒卡片群发。\n6. 增长复盘：「数据分析」看转化漏斗与客户旅程；「Bad Case」列表对智能体错误回答归因标注，导出评测集持续优化；「GEO」模块做 AI 搜索获客（关键词蒸馏→内容创作→多模型验证）。\n7. 注意事项：本实例为演示环境，LLM/Embedding/重排 走大模型云端 API；生产私有化可切换本地推理栈实现数据零出域。演示数据由 seed 生成，请勿存放真实客户资料。系统 7×24 运行，容器异常自动重启。基于开源项目 HiveMTK（AGPL-3.0），修改版源码可从登录页「获取本实例修改版源码」链接下载。",
+  "applicationScenarios": [
+   {
+    "title": "私域获客 → AI 自动谈单",
+    "description": "招商加盟、医美、教培、B2B 销售团队：多端线索接入后由 ReAct 智能体承接咨询、处理异议、逼单邀约，销冠 SOP 保证话术质量下限，新人当天即可上岗接单。\n核心价值：把少数销冠的谈单能力标准化复制，高峰期不再堆人力，线索转化率与响应速度同时提升。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "电商 / SaaS 智能客服",
+    "description": "抖音、小红书、闲鱼店铺与 SaaS 售后：产品 FAQ 与帮助文档灌入知识库，三级 RAG 保证回答有据可查，7×24 自动回复，人工只处理智能体标记的疑难会话。\n核心价值：夜间与高峰零漏接，常见咨询秒回，客服人力聚焦高价值会话，Bad Case 闭环让回答越用越准。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "会员制零售复购运营",
+    "description": "母婴、美业、连锁门店：客户 360 沉淀全渠道消费画像，RFM 自动分层，沉睡客群由营销旅程定时触达激活，流失预警提前介入挽留。\n核心价值：复购激活从人肉提醒变成自动化流程，高价值客群识别不再靠感觉，会员生命周期价值可量化运营。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "合规敏感行业私有化部署",
+    "description": "金融、医疗、政企：整套系统部署在自有服务器，对话、知识库、向量化全程域内完成，行级权限与审计存档满足内控要求；本演示实例 LLM 走大模型 API，生产可切换本地推理栈实现零出域。\n核心价值：数据主权留在自己手里，过等保与数据出境管控不再是障碍，AI 能力与合规可以兼得。",
+    "coreValue": null,
+    "image": null
+   }
+  ],
+  "coverImage": "/uploads/case/yingshu/7fadbc24181049c184f588e471ea30a6.png",
+  "descriptionImages": [
+   "/uploads/case/yingshu/7fadbc24181049c184f588e471ea30a6.png",
+   "/uploads/case/yingshu/c77a27b9798548b9b95c33d5da882e13.png",
+   "/uploads/case/yingshu/6af7c6a46c5545e6b495cc54b4d267c0.png"
+  ],
+  "source": {
+   "platform_agent": "629"
+  }
+ },
+ "771dacd581a50db8": {
+  "coreFeatures": [
+   {
+    "title": "多租户 SaaS 运营",
+    "description": "多家机构混用一个后台容易数据混乱——Organizations 提供独立租户空间，课程、用户、配置按租户隔离，一套系统承载多机构/多品牌运营。",
+    "image": null,
+    "highlights": [
+     "多租户",
+     "数据隔离",
+     "SaaS 化"
+    ]
+   },
+   {
+    "title": "课程三级体系",
+    "description": "零散课件难以沉淀为体系化内容——课程/章节/课时三级结构化编排，支持视频课时与富文本混合，预置 9 门示例课程 77 节课时开箱即用。",
+    "image": "/uploads/case/mentingo/1c986d471a66410fa82bc94fb6c9a73a.png",
+    "highlights": [
+     "9 门课程",
+     "77 节课时",
+     "视频课时"
+    ]
+   },
+   {
+    "title": "AI 助教答疑",
+    "description": "学员课后问题响应慢影响完课率——课程内内置 AI 助教，已接入阿里云百炼大模型（OpenAI 兼容协议），学习卡点即问即答，可按课程知识库定向回答。",
+    "image": null,
+    "highlights": [
+     "AI 助教",
+     "阿里云百炼",
+     "OpenAI 兼容"
+    ]
+   },
+   {
+    "title": "学习数据闭环",
+    "description": "学习过程黑盒难以运营——Dashboard 汇聚进度与活跃数据，Deadline 风险自动预警，Activity Logs 全程留痕，支持一键下载报告。",
+    "image": "/uploads/case/mentingo/fdac9eeb38674a5bb914856ae9f68c21.png",
+    "highlights": [
+     "学习进度",
+     "活跃分析",
+     "一键报告"
+    ]
+   }
+  ],
+  "operationInstructions": "1. 打开 http://47.115.223.159:8841 进入平台（或点击欢迎页「进入系统」按钮）\n2. 管理员账号 演示邮箱，口令见交付说明，学员演示账号 演示邮箱，口令见交付说明，登录后请及时修改密码\n3. 「Courses」页浏览 9 门内置示例课程（77 节课时），点开课程查看章节与视频课时\n4. 「AI Conversations」体验 AI 助教答疑（已接入阿里云百炼大模型）\n5. 「Manage」「Organizations」进行课程上架与租户运营管理",
+  "applicationScenarios": [
+   {
+    "title": "教育机构网校",
+    "description": "快速搭建自有品牌在线网校，多机构 SaaS 化入驻运营。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "企业内训",
+    "description": "内部课程沉淀、员工学习进度管理与活跃度报表。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "个人讲师",
+    "description": "知识付费课程上架，AI 助教辅助学员答疑提升完课率。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "高校实验室",
+    "description": "AI 助教 + 课程资源管理的技术验证与教学科研平台。",
+    "coreValue": null,
+    "image": null
+   }
+  ],
+  "coverImage": "/uploads/case/mentingo/ea757acaf0b44710a2adb4c88a0ad696.png",
+  "descriptionImages": [
+   "/uploads/case/mentingo/fdac9eeb38674a5bb914856ae9f68c21.png",
+   "/uploads/case/mentingo/ea757acaf0b44710a2adb4c88a0ad696.png"
+  ],
+  "source": {
+   "platform_agent": "621"
+  }
+ },
+ "b1378cc96d1d1b7f": {
+  "coreFeatures": [
+   {
+    "title": "系统管理 · SaaS 多租户",
+    "description": "多部门协作时权限混乱、数据互相可见是常见痛点。智办云枢提供用户/角色/菜单/部门/岗位全维度管理，SaaS 多租户透明隔离，按钮级权限控制到每一个操作，一套平台服务多个独立组织。",
+    "image": "/uploads/case/zenoffice/75bc8047c9304ed3bd726c2a7e1d24e4.png",
+    "highlights": [
+     "RBAC 动态权限",
+     "SaaS 多租户",
+     "按钮级控制",
+     "SSO 单点登录"
+    ]
+   },
+   {
+    "title": "工作流 BPM · 在线流程设计",
+    "description": "纸质审批流转慢、过程不可追溯。基于 Flowable 引擎的在线流程设计器，拖拽生成动态表单，支持会签/或签与 7 种任务分配规则，发起→审批→归档全程留痕，OA 请假示例开箱即跑。",
+    "image": "/uploads/case/zenoffice/d87ca71606254bd2bb53c2126c8fbb4b.png",
+    "highlights": [
+     "Flowable 引擎",
+     "动态表单",
+     "会签/或签",
+     "审批时间线"
+    ]
+   },
+   {
+    "title": "CRM + ERP · 业务财务一体",
+    "description": "客户跟进与进销存脱节、对账靠手工。CRM 覆盖线索→客户→商机→合同全链路，ERP 打通采购/销售/库存/财务，单据自动流转、库存实时对账，业务数据一处录入全程复用。",
+    "image": "/uploads/case/zenoffice/6b61d7a2a7dc4d9f912b0eed75c52782.png",
+    "highlights": [
+     "客户公海池",
+     "商机漏斗",
+     "进销存一体",
+     "应收应付"
+    ]
+   },
+   {
+    "title": "商城 + IoT · 全渠道经营",
+    "description": "线上商城与设备管理各自为政。商城中心提供商品/订单/促销/会员完整电商链路，支持拼团砍价秒杀；IoT 模块产品/设备/物模型三级管理，MQTT 接入实时可视，经营与设备一屏统管。",
+    "image": "/uploads/case/zenoffice/2b22ebe0b4384068ab71ad174b6c9bab.png",
+    "highlights": [
+     "营销玩法",
+     "会员体系",
+     "物模型",
+     "MQTT 接入"
+    ]
+   }
+  ],
+  "operationInstructions": "1. 进入应用：点击欢迎页「进入系统」按钮，或直接访问 http://47.115.223.159:8870。\n2. 登录：登录页已预填演示账号——租户「智办云枢」、用户名 admin（口令见交付说明），直接点击「登录」即可（验证码已关闭）。\n3. 浏览工作台：登录后进入首页工作台，查看模块概览、待办事项与快捷入口（CRM/ERP/商城/工作流/IoT）。\n4. 体验核心模块：左侧菜单进入「系统管理」管理用户角色；「工作流程」在线设计审批流程并发起 OA 请假；「CRM」新建客户与商机；「ERP」录入采购/销售单查看库存；「商城中心」管理商品与订单；「IoT」查看产品与设备。\n5. 系统配置：基础设施模块提供代码生成器（一键生成前后端代码）、定时任务、文件服务、API 日志与系统监控。\n6. 注意事项：演示环境数据可随时重置；平台 7×24 云端运行，容器故障自动重启；数据持久化存储于服务器卷；支付/短信等第三方渠道需自行配置密钥后启用。",
+  "applicationScenarios": [
+   {
+    "title": "中小企业数字化底座",
+    "description": "一套平台替代 OA + CRM + 进销存多套系统，员工账号统一、审批线上化、客户与库存数据互通，IT 只需维护一个入口。",
+    "coreValue": "系统数量从 3-5 套收敛到 1 套，账号与数据天然打通，运维成本显著下降。",
+    "image": null
+   },
+   {
+    "title": "SaaS 多租户运营",
+    "description": "为多个客户组织提供独立租户空间，租户间数据透明隔离，套餐化菜单权限分配，适合行业 ISV 快速交付私有化或托管服务。",
+    "coreValue": "租户开通分钟级完成，权限套餐复用，无需为每个客户单独部署。",
+    "image": null
+   },
+   {
+    "title": "电商 + 会员一体化经营",
+    "description": "商品上架、订单履约、促销活动与会员积分在同一平台闭环，CRM 客户画像反哺精准营销。",
+    "coreValue": "订单-会员-客户数据同源，营销活动当日上线，复购运营有据可依。",
+    "image": null
+   },
+   {
+    "title": "轻量 IoT 设备管理",
+    "description": "产品定义物模型、设备扫码注册、MQTT 状态上报，设备在线率与告警一屏查看，适合园区、门店、小型产线设备联网。",
+    "coreValue": "零代码定义物模型，设备接入小时级完成，无需自建物联网平台。",
+    "image": null
+   }
+  ],
+  "coverImage": "/uploads/case/zenoffice/3b0ca812e4d247a880bfdf6e9e88c5d3.png",
+  "descriptionImages": [
+   "/uploads/case/zenoffice/3b0ca812e4d247a880bfdf6e9e88c5d3.png",
+   "/uploads/case/zenoffice/75bc8047c9304ed3bd726c2a7e1d24e4.png",
+   "/uploads/case/zenoffice/d87ca71606254bd2bb53c2126c8fbb4b.png"
+  ],
+  "source": {
+   "platform_agent": "630"
+  }
+ },
+ "410584980febd375": {
+  "coreFeatures": [
+   {
+    "title": "生产工单全生命周期管理",
+    "description": "工单从创建、派工、执行、报工到结案全流程线上化，扫码即可查看工序、录入产量、登记缺陷，替代纸质流转卡，车间效率提升 40%。",
+    "image": "/uploads/case/gaoke-mes/a5cd6284157d46c7b5d40ae85a2b3893.png",
+    "highlights": [
+     "工单流转",
+     "扫码报工",
+     "进度追踪",
+     "无纸化"
+    ]
+   },
+   {
+    "title": "产品与工艺数据底座",
+    "description": "产品、BOM、工序、工艺路线、客户、缺陷分类统一建模，版本可控、变更可追溯，是生产数字化的基础数据源。",
+    "image": "/uploads/case/gaoke-mes/1dfb18d1a0cb44528521456340218211.png",
+    "highlights": [
+     "BOM管理",
+     "工艺路线",
+     "版本控制",
+     "数据追溯"
+    ]
+   },
+   {
+    "title": "质量缺陷闭环追踪",
+    "description": "不良品登记-原因分析-整改措施-验证关闭全闭环，关联具体工单、工序、设备、操作人员，定位根因效率提升 60%。",
+    "image": "/uploads/case/gaoke-mes/95d74ba08b0445d79264cddb8697fac0.png",
+    "highlights": [
+     "缺陷分类",
+     "不良登记",
+     "原因分析",
+     "整改验证"
+    ]
+   },
+   {
+    "title": "AI 智能对话助手",
+    "description": "内置 AI 对话能力，用自然语言查询生产数据、生成统计报表、解答系统使用问题，降低一线员工学习成本。",
+    "image": "/uploads/case/gaoke-mes/06c6025f3f8a43879841d8ac23880350.png",
+    "highlights": [
+     "自然语言查询",
+     "报表生成",
+     "智能问答",
+     "低门槛"
+    ]
+   }
+  ],
+  "operationInstructions": "1. 使用浏览器访问系统地址，输入账号密码登录（默认管理员：admin，口令见交付说明）\n2. 在「基础数据」模块依次录入产品、工艺路线、工序、客户、缺陷分类等基础数据\n3. 在「生产管理」→「生产工单」中创建工单，指定产品、工艺路线与计划数量\n4. 工单派发后，车间工人通过工单号或扫码进行报工，录入产量、工时与不良信息\n5. 通过数据概览看板实时监控生产进度、质量合格率、设备利用率等关键指标\n6. 在「系统管理」中配置用户、角色与权限，满足不同岗位的访问控制需求\n7. 遇到问题可使用内置 AI 对话助手，输入自然语言即可查询数据或获取帮助",
+  "applicationScenarios": [
+   {
+    "title": "中小制造企业数字化转型",
+    "description": "年产值 5000 万-5 亿的离散制造企业，需要快速上线 MES 又不想承担重型系统的实施成本与周期，开箱即用、按需扩展。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "车间生产透明化",
+    "description": "车间处于「黑盒」状态，管理层无法实时掌握工单进度、设备状态、质量数据，通过 MES 看板实现生产全要素可视化。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "产品质量追溯",
+    "description": "客户投诉或质量异常时，需要快速定位涉及的工单、批次、原料、设备、操作人员，几小时到几秒的追溯效率提升。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "多系统协同集成",
+    "description": "已有 ERP、PLM、WMS 等系统，需要 MES 承上启下打通计划层与控制层，构建端到端的数字化制造链路。",
+    "coreValue": null,
+    "image": null
+   }
+  ],
+  "coverImage": "/uploads/case/gaoke-mes/2613e40bd94049b0aa1f44361d2f3bc1.png",
+  "descriptionImages": [
+   "/uploads/case/gaoke-mes/a5cd6284157d46c7b5d40ae85a2b3893.png",
+   "/uploads/case/gaoke-mes/1dfb18d1a0cb44528521456340218211.png",
+   "/uploads/case/gaoke-mes/a1749f2718904752bf6a90a36c086788.png",
+   "/uploads/case/gaoke-mes/95d74ba08b0445d79264cddb8697fac0.png",
+   "/uploads/case/gaoke-mes/06c6025f3f8a43879841d8ac23880350.png"
+  ],
+  "source": {
+   "platform_agent": "580"
+  }
+ },
+ "21b0a9d78d9896fe": {
+  "coreFeatures": [
+   {
+    "title": "拖拽式零代码搭建，大屏周期从天压到小时",
+    "description": "传统大屏要靠前端工程师逐行写 ECharts 配置，改一版样式动辄两三天（痛点）。智屏可视化把图表、信息、列表、小组件等页面元素全部封装为可拖拽组件（功能），业务人员拖进画布即完成布局，单块大屏从零到可预览约 5 分钟，前端人力投入降低约 80%（量化价值）。",
+    "image": "/uploads/case/zhiscreen/35f26cc0aa3f40648b8c474d1507e60f.png",
+    "highlights": [
+     "零代码",
+     "30+ 拖拽组件",
+     "5 分钟出屏",
+     "所见即所得"
+    ]
+   },
+   {
+    "title": "ECharts 5 + VChart 双引擎，一套平台覆盖全部图表形态",
+    "description": "单一图表库往往覆盖不了地图、词云、3D、水球等特殊形态，需求一来就得换方案（痛点）。平台同时内置 ECharts 5 与 VChart 两套渲染引擎，涵盖柱线饼散点、雷达、漏斗、热力、地图、词云、水位球、3D 等 30+ 组件（功能），从常规报表到炫酷指挥大屏用同一套平台即可交付，无需为特殊图表单独开发（量化价值）。",
+    "image": "/uploads/case/zhiscreen/de333658adbb4a5a84fdcdb8f373cf42.png",
+    "highlights": [
+     "ECharts 5",
+     "VChart 2.x",
+     "地图 / 词云 / 3D",
+     "30+ 组件"
+    ]
+   },
+   {
+    "title": "动态数据接入：既有业务 API 直接上屏",
+    "description": "截图式静态大屏反映不了实时业务，而重做后端接口又成本极高（痛点）。每个组件都可独立选择静态 JSON 或 HTTP 接口数据源，支持 GET / POST、动态参数占位符透传、最短 1 秒轮询，并可用脚本过滤器对返回结构做二次加工（功能），MES、SCADA、交通、订单等既有接口无需改造即可直接驱动大屏（量化价值）。",
+    "image": "/uploads/case/zhiscreen/de333658adbb4a5a84fdcdb8f373cf42.png",
+    "highlights": [
+     "HTTP 动态接口",
+     "GET / POST",
+     "参数透传",
+     "最短 1 秒轮询"
+    ]
+   },
+   {
+    "title": "组件联动与全局参数，一张大屏管到底",
+    "description": "多个图表各看各的、点击无法下钻，是传统大屏最常被吐槽的点（痛点）。平台支持点击、悬浮、初始化等事件绑定，配合大屏级全局参数机制，图表之间可互相触发请求、切换数据集、联动过滤（功能），单张大屏即具备「总览看板 + 下钻分析」的完整能力，替代原先多张静态报表（量化价值）。",
+    "image": "/uploads/case/zhiscreen/de333658adbb4a5a84fdcdb8f373cf42.png",
+    "highlights": [
+     "事件绑定",
+     "全局参数",
+     "跨组件联动",
+     "下钻分析"
+    ]
+   }
+  ],
+  "operationInstructions": "1. 访问地址：http://47.115.223.159:8806/ （IP 直连，无需备案，建议使用 Chrome / Edge 等现代浏览器打开）。\n2. 登录：默认账号 admin（口令见交付说明），登录表单已预填，直接点击「登录」即可进入。\n3. 新建大屏：进入「我的项目」→ 点击「新建」→「新建项目」，填写项目名称并确定后，自动进入大屏编辑工作台。\n4. 拖拽组件：左侧组件库按「图表 / 信息 / 列表 / 小组件」分类，按住组件拖入中间画布即可生成对应图表；画布支持缩放、标尺、参考线与框选。\n5. 配置数据：选中组件后，右侧配置面板切到「数据」页签。默认使用内置示例数据即可快速成型；把数据方式切换为「HTTP」，填写接口地址、请求方法（GET / POST）与请求头即可接入真实业务数据；GET 支持 {key} 占位符传参，轮询间隔最短 1 秒。\n6. 调整样式与交互：在「样式」页签调整标题、配色、字号与动画；在「交互」页签为组件绑定点击 / 悬浮事件（切换图表、请求接口、下发全局参数）；「高级事件」可编写 ECharts 原生脚本定制 tooltip 与自定义绘制。\n7. 预览与保存：点击右上角「预览」，可按自适应或等比缩放查看大屏真实效果并支持全屏；点击「保存」后项目会出现在「我的项目」列表中，可随时再次打开编辑。\n8. 复用与备份：项目卡片支持「克隆」快速派生新大屏；可将搭建好的页面保存为「我的模板」复用到其他项目；点击「下载」可导出大屏 JSON 配置，用于备份或迁移到其他环境。\n9. 帮助文档：点击页面左下角「操作文档」，或直接访问 http://47.115.223.159:8806/docs.html，内含核心概念、数据接入、图表交互与常见问题说明。\n10. 注意事项：\n   - 项目数据保存在浏览器本地存储（localStorage）中，请勿使用无痕 / 隐私模式；清理浏览器缓存会导致项目丢失，建议定期用「下载」导出 JSON 备份。\n   - 跨域说明：被调用接口需允许本站访问（CORS）；若接口部署在内网，请确保浏览器所在网络可达。\n   - 当前为开源基础版本，对外发布（免登录访问）功能未启用；如需把大屏分享给他人，请使用「预览」地址或联系管理员开通。",
+  "applicationScenarios": [
+   {
+    "title": "智能制造运营看板",
+    "description": "车间 OEE、设备在线状态、质量缺陷分布、能耗与工单进度需要集中投屏，供厂长、车间主任与班组实时查看。平台可直接对接 MES / SCADA 既有接口，把这些指标拖成一块产线看板，异常值用颜色与动效突出。核心价值：一次配置长期复用，产线换型只需改数据源；异常发现从「班后汇总」变为「分钟级」可见。",
+    "coreValue": null,
+    "image": "/uploads/case/zhiscreen/3d5423f0202c43119a09114e38fb62d1.png"
+   },
+   {
+    "title": "城市交通与应急指挥",
+    "description": "卡口流量、路网拥堵指数、公共交通运力、事件工单需要叠加在地理信息上统一呈现。平台内置地图组件与热力、散点、轨迹等图层，可把交通数据接口与事件工单系统组合成指挥大屏，支持点击区域下钻到路段明细。核心价值：指挥中心一屏掌握路网态势，事件从上报到定位的时间显著缩短；纯浏览器访问，无需安装客户端。",
+    "coreValue": null,
+    "image": "/uploads/case/zhiscreen/35f26cc0aa3f40648b8c474d1507e60f.png"
+   },
+   {
+    "title": "能源与双碳能耗监控",
+    "description": "园区水、电、气、光伏、储能的实时功率与碳排放强度，需要按车间、产线、时段多维拆分展示。平台的脚本过滤器可先对表计原始数据做归集、费率计算与单位换算，再输出到图表，避免改动底层计量系统。核心价值：能耗异常当日定位，为节能改造提供数据依据；一块大屏替代原先多套分散的抄表报表。",
+    "coreValue": null,
+    "image": "/uploads/case/zhiscreen/de333658adbb4a5a84fdcdb8f373cf42.png"
+   },
+   {
+    "title": "电商与零售实时经营分析",
+    "description": "大促期间 GMV、订单量、客单价、渠道转化、爆品排行需要秒级刷新并投屏到运营中心。平台 HTTP 数据源支持最短 1 秒轮询，配合数字翻牌、排行榜、进度条等组件，可把交易接口直接变成实时战报大屏。核心价值：运营团队对实时成交与库存水位同步可见，异常品类分钟级发现；大屏保存为模板后，下一场活动当日即可复用。",
+    "coreValue": null,
+    "image": "/uploads/case/zhiscreen/de333658adbb4a5a84fdcdb8f373cf42.png"
+   }
+  ],
+  "coverImage": "/uploads/case/zhiscreen/3d5423f0202c43119a09114e38fb62d1.png",
+  "descriptionImages": [
+   "/uploads/case/zhiscreen/3d5423f0202c43119a09114e38fb62d1.png",
+   "/uploads/case/zhiscreen/35f26cc0aa3f40648b8c474d1507e60f.png",
+   "/uploads/case/zhiscreen/de333658adbb4a5a84fdcdb8f373cf42.png"
+  ],
+  "source": {
+   "platform_agent": "576"
+  }
+ },
+ "00742a4df8ec7e11": {
+  "coreFeatures": [
+   {
+    "title": "28 种工业协议仿真引擎",
+    "description": "上位机、SCADA 联调总要等现场设备到位，进度被硬件卡死（痛点）→ 智协仿真 内置 Modbus TCP/RTU、Siemens S7、OPC-UA、BACnet、MQTT、GB28181、FANUC FOCAS、Rockwell AB 等 28 种协议仿真器（功能）→ 协议覆盖开箱即用，现场没到位也能先把通信层全部调通（量化价值）。",
+    "image": "/uploads/case/zhixie-sim/bcbeae293c0e4bbbb92ba6b2223c2c04.png",
+    "highlights": [
+     "Modbus",
+     "Siemens S7",
+     "OPC-UA",
+     "BACnet",
+     "MQTT",
+     "GB28181"
+    ]
+   },
+   {
+    "title": "零硬件虚拟设备编排",
+    "description": "采购一套 PLC + 传感器做测试动辄数万元，搭建周期以周计（痛点）→ Web 界面可视化创建虚拟设备、配置数据点与寄存器映射，设备数据实时可读（功能）→ 单台服务器即可模拟整条产线设备群，测试硬件成本降到接近零（量化价值）。",
+    "image": "/uploads/case/zhixie-sim/5d723c65bfe14896b389116777155cc7.png",
+    "highlights": [
+     "虚拟设备",
+     "数据点映射",
+     "Web 编排",
+     "REST API"
+    ]
+   },
+   {
+    "title": "Web 管理界面 + REST API 全覆盖",
+    "description": "传统协议仿真工具靠命令行配置，改个点位要翻文档敲指令（痛点）→ 所有设备、协议实例、数据点全部在 Web 控制台管理，同时提供完整 REST API 供脚本化集成与 CI 自动化（功能）→ 配置效率大幅提升，可无缝嵌入自动化测试流水线（量化价值）。",
+    "image": "/uploads/case/zhixie-sim/cab9c2c699574c35b30063f56e1e6074.png",
+    "highlights": [
+     "可视化控制台",
+     "REST API",
+     "CI 集成",
+     "实时状态"
+    ]
+   },
+   {
+    "title": "Docker 一键部署 + DEMO 数据内置",
+    "description": "工控软件部署环境复杂、依赖一堆，演示环境半天搭不起来（痛点）→ 官方预构建 Docker 镜像，compose 拉起即用，DEMO 模式预置仿真设备与运行中的协议实例，SQLite 数据持久化，容器重启自动恢复（功能）→ 分钟级完成部署，7×24 稳定仿真不中断（量化价值）。",
+    "image": "/uploads/case/zhixie-sim/0ea11fd180484c019871f377ffd40fe5.png",
+    "highlights": [
+     "Docker",
+     "DEMO 预置",
+     "SQLite 持久化",
+     "restart 自动恢复"
+    ]
+   }
+  ],
+  "operationInstructions": "1. 进入应用：打开 智协仿真 控制台 http://47.115.223.159:8820（也可从欢迎页点击「进入系统」直达）。\n2. 登录：账号 admin（口令见交付说明，登录页已预填，直接点登录即可）。\n3. 查看仿真设备：登录后进入设备列表页，DEMO 模式已预置仿真设备与数据点，可浏览设备详情、寄存器/数据点取值（数据实时刷新）。\n4. 查看协议状态：协议管理页显示 28 种协议实例状态，当前 13 个协议运行中（Modbus TCP、Siemens S7、OPC-UA、MQTT Broker、BACnet、GB28181、FANUC FOCAS、Rockwell AB 等），可启停协议实例。\n5. 上位机联调：将上位机/组态软件的设备地址指向本服务器 IP 与对应协议端口（如 Modbus TCP 用 5020 标准端口时需联系管理员追加端口映射），即可读写仿真数据点。\n6. 数据持久化：设备与数据点配置存储于 SQLite（容器 volume），服务重启后自动恢复，7×24 运行。\n7. 注意事项：当前对外仅开放 Web 管理端口 8820；如需从外网直连仿真协议端口（Modbus 5020 / OPC-UA 4840 / MQTT 1883 等），请联系管理员按需追加映射与安全组规则。",
+  "applicationScenarios": [
+   {
+    "title": "上位机 / SCADA 软件开发联调",
+    "description": "组态软件、上位机、HMI 开发过程中，现场设备往往尚未到位或被产线占用。用 智协仿真 仿真 Modbus TCP、S7、OPC-UA 等协议设备作为数据源，开发人员在办公室即可完成点表核对、画面联调、报警逻辑验证，设备到位后直接切换真实地址即可。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "工业网关 / 边缘计算测试",
+    "description": "边缘网关需要对接多种南向协议做采集测试。智协仿真 一台服务器同时提供 Modbus、S7、OPC-UA、MQTT Broker、BACnet 等 13+ 协议实例，网关采集、协议转换、断线重连、数据上报等逻辑可反复回归测试，无需搭建真实多品牌设备环境。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "教学实验与技能培训",
+    "description": "工业通信、物联网、SCADA 课程需要学生动手连接真实 PLC，设备昂贵且易损坏。智协仿真 在云端提供 28 种协议的仿真设备，学生用上位机软件直接连接仿真地址练习读写寄存器、订阅数据点，每人一套互不干扰。",
+    "coreValue": null,
+    "image": "/uploads/case/zhixie-sim/7f0ecc7778ca473482cef99dba76adde.png"
+   },
+   {
+    "title": "自动化回归测试与 CI 集成",
+    "description": "工控软件版本迭代需要反复验证协议通信正确性。智协仿真 提供完整 REST API，可在 CI 流水线中自动创建设备、启停协议实例、断言读写结果，让通信层测试成为每日构建的一部分。",
+    "coreValue": null,
+    "image": null
+   }
+  ],
+  "coverImage": "/uploads/case/zhixie-sim/cab9c2c699574c35b30063f56e1e6074.png",
+  "descriptionImages": [
+   "/uploads/case/zhixie-sim/bcbeae293c0e4bbbb92ba6b2223c2c04.png",
+   "/uploads/case/zhixie-sim/5d723c65bfe14896b389116777155cc7.png",
+   "/uploads/case/zhixie-sim/0ea11fd180484c019871f377ffd40fe5.png"
+  ],
+  "source": {
+   "platform_agent": "606"
+  }
+ },
+ "d116c854a0167ce5": {
+  "coreFeatures": [
+   {
+    "title": "千万行级虚拟表格 ZeroGrid",
+    "description": "单控件承载 10,000,000 行数据实时渲染，虚拟化按需绘制，实测 100,000 行加载仅 120ms，滚动/排序全程 60 FPS 无卡顿。",
+    "image": null,
+    "highlights": [
+     "10M 行实时渲染",
+     "100K 行加载 123ms",
+     "RAM 占用 ~225MB",
+     "0 GC 暂停"
+    ]
+   },
+   {
+    "title": "零分配渲染引擎（Zero-Alloc）",
+    "description": "热渲染循环全程 0 字节托管分配：Span<T> 切片、ArrayPool<T> 池化、非托管 DIBSection 双缓冲 + 零拷贝 BitBlt 呈现，RDP / 虚拟机 100% 抗闪烁。",
+    "image": null,
+    "highlights": [
+     "0 bytes GC churn",
+     "Win32 内存 DC 引擎",
+     "RDP/VM 抗闪烁",
+     "Span<T>/ArrayPool<T>"
+    ]
+   },
+   {
+    "title": "单 HWND 复合控件架构",
+    "description": "复合控件只占 1 个 Win32 窗口句柄，从架构上消除传统表格控件上万句柄导致的耗尽崩溃（10,000 句柄上限）与窗口闪烁问题。",
+    "image": null,
+    "highlights": [
+     "1 句柄/控件",
+     "根除句柄耗尽",
+     "消除画面闪烁"
+    ]
+   },
+   {
+    "title": "工业遥测与协议运行时",
+    "description": "内置 TagEngine v2 三缓冲遥测、Siemens S7 / Modbus TCP 通信适配器、PackML 状态机与 OEE 指标计算，ISA-18.2 全局同步报警闪烁时钟。",
+    "image": null,
+    "highlights": [
+     "S7/Modbus TCP",
+     "TagEngine v2 三缓冲",
+     "PackML + OEE",
+     "ISA-18.2 闪烁同步"
+    ]
+   }
+  ],
+  "operationInstructions": "【ZeroUI 工业 SCADA 基准套件 · 操作说明】\n\n一、进入应用\n1. 打开欢迎页，点击「进入在线演示控制台」（直达地址：http://47.115.223.159:8831/vnc.html）。\n2. 浏览器内打开的是云端 Windows 桌面画面（noVNC），无需安装任何客户端，推荐 Chrome/Edge。\n3. 如画面未自动连接，点击左侧箭头展开侧栏 → 连接（Connect）；密码为空，直接连即可。\n\n二、操作演示程序\n1. 桌面中已启动「ZeroUI Benchmark Suite」演示程序。\n2. 顶部按钮切换数据规模：100K / 500K / 1M / 10M Rows，点击后状态栏显示加载耗时（实测 100K 行约 120ms）。\n3. 点击「Run Auto-Scroll Stress Test」启动自动滚动压力测试，观察右侧滚动条与 RAM / GC Gen0 指标（应基本恒定，体现零分配特性）。\n4. 左侧导航可切换基准场景：Core Benchmarks、Industrial Verticals、SCADA Process & P&ID、MES & Smart Factory、Warehouse & Logistics、Analytics & Charts、UI Component Catalog。\n5. 工具栏可体验：新建订单、详情抽屉、导出 CSV、表格选项、全屏等。\n6. 表格支持表头点击排序、分页（Page size 可调 1000）。\n\n三、注意事项\n1. noVNC 为多人共享同一桌面画面，操作为实时生效，请勿随意关闭演示程序。\n2. 若画面卡住，刷新浏览器页面重连即可。\n3. 本环境通过 Wine 兼容层在 Linux 容器中运行 WinForms 程序，界面已全面中文化。\n\n四、本地运行\n本地运行：dotnet run --project src/ZeroUI.Samples.BenchmarkDemo -f net8.0-windows（需 Windows + .NET 8 SDK）。",
+  "applicationScenarios": [
+   {
+    "title": "MES / 智能工厂生产看板",
+    "description": "产线工位机与车间大屏需要 7×24 小时持续刷新数千标签位号（温度、压力、节拍、良率）。传统 DataGridView 在数万行 + 高频刷新下句柄暴涨、GC 卡顿、屏幕闪烁。ZeroUI 单 HWND + 零分配引擎可在工控机/一体机上稳定运行 10M 行级数据看板，60 FPS 不掉帧。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "SCADA 过程监控与 P&ID 工艺画面",
+    "description": "泵、阀门、储罐 3D、仪表盘等 40+ 工业控件配合 TagEngine v2 三缓冲实时遥测，ISA-18.2 全局同步报警闪烁，PackML 状态机驱动设备流程画面，S7 / Modbus TCP 直连 PLC。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "仓储物流与高频数据网格",
+    "description": "WMS/WCS 场景下订单、波次、库存、AGV 轨迹数据量大且更新频繁。ZeroGrid 透视表 + 虚拟网格支持千万行级数据的即时排序、筛选与导出，内存占用恒定。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "BI 分析与实时图表",
+    "description": "Analytics & Charts 场景提供 OEE 指标、产能趋势、报警统计等可视化组件，与网格联动下钻，Obsidian 暗色主题适配中控室与夜班环境。",
+    "coreValue": null,
+    "image": null
+   }
+  ],
+  "coverImage": "/uploads/case/zeroui/fef5526e78dc46ebaffa607661f3f25b.png",
+  "descriptionImages": [
+   "/uploads/case/zeroui/2d1ab033ebd74630af79a24b3333889d.png"
+  ],
+  "source": {
+   "platform_agent": "609"
+  }
+ },
+ "9a0066e1f379581f": {
+  "coreFeatures": [
+   {
+    "title": "全链路追踪（Trace）",
+    "description": "基于 OpenTelemetry 原生 OTLP 协议接入 Trace 数据，支持按服务、接口、TraceID、时间段等多维度检索调用链，下钻到 Span 级别的耗时、状态码、请求头/响应头与日志关联。",
+    "image": null,
+    "highlights": [
+     "- OTLP gRPC/HTTP 双协议接入 - 支持 SkyWalking Agent 原生 gRPC 兼容 - 调用链火焰图、时序图、列表多视图切换 - 错误 Trace 自动标红",
+     "一键下钻"
+    ]
+   },
+   {
+    "title": "服务拓扑",
+    "description": "自动根据调用关系生成全局服务拓扑图，直观展示服务间依赖、调用方向、流量大小与健康状态，帮助快速理解微服务架构。",
+    "image": null,
+    "highlights": [
+     "- 自动聚合服务与接口级拓扑 - 节点颜色标识健康状态（绿/黄/红） - 支持拓扑下钻到服务详情 - 可自定义布局与显示字段"
+    ]
+   },
+   {
+    "title": "RED 指标监控",
+    "description": "为每个服务实时计算请求量（Request）、错误率（Error）、延迟分布（Duration）三大核心指标，并提供多时间粒度趋势图。",
+    "image": null,
+    "highlights": [
+     "- 请求量 / 错误率 / P50/P95/P99 延迟一目了然 - 按实例、接口、版本多维下钻 - 趋势图支持对比与缩放 - 指标异常自动触发告警"
+    ]
+   },
+   {
+    "title": "AI 智能排障",
+    "description": "内置多智能体协同能力，用户可用自然语言提问（如\"哪个服务最慢\"），AI 自动查询遥测数据并给出结论、根因分析与可转发的巡检报告。",
+    "image": null,
+    "highlights": [
+     "- 自然语言问数",
+     "无需编写查询语言 - 多专家并行协作（问数、巡检、运维、答疑） - 自动生成 HTML 巡检报告 - 支持接入 Kimi、多家大模型、GLM 等 OpenAI 兼容模型"
+    ]
+   },
+   {
+    "title": "告警闭环",
+    "description": "支持阈值规则、定时评估、告警事件记录与通知渠道配置，覆盖从发现问题到通知处理人的完整流程。",
+    "image": null,
+    "highlights": [
+     "- 可视化告警规则配置 - 告警历史与恢复记录可追溯 - 支持多种通知方式 - 与 Trace / Metric 数据联动定位"
+    ]
+   }
+  ],
+  "operationInstructions": "1. 访问控制台：点击欢迎页\"进入控制台\"按钮，或在浏览器输入 `http://47.115.223.159:8901。\n2. 登录系统：使用管理员账号登录（默认后端部署时配置），进入观测首页。\n3. 接入数据：在应用侧配置 OTLP Exporter，将 Endpoint 指向平台 Ingest 服务（默认 gRPC 4317 / HTTP 4318）。\n4. 查看服务：进入\"应用性能\"→\"服务列表\"，查看已接入服务的 RED 指标与健康状态。\n5. 下钻追踪：点击具体服务或接口，进入调用链、拓扑图、错误分析等页面。\n6. AI 排障：进入\"AI 平台\"，输入自然语言问题，让 AI 助手查询数据并生成结论。\n7. 配置告警：进入\"配置管理\"→\"告警\"，新增阈值规则并绑定通知渠道。",
+  "applicationScenarios": [
+   {
+    "title": "微服务可观测",
+    "description": "在分布式微服务架构中，服务间调用关系复杂，单次请求可能经过数十个节点。平台通过 Trace 与拓扑图帮助运维人员快速定位慢请求、错误根因与性能瓶颈。",
+    "coreValue": "缩短 MTTR，降低线上故障排查成本。",
+    "image": null
+   },
+   {
+    "title": " 云原生监控",
+    "description": "容器化与 Kubernetes 环境下，应用实例动态伸缩。平台统一采集指标、日志与追踪数据，提供跨集群、跨命名空间的统一观测视图。",
+    "coreValue": "消除数据孤岛，统一可观测性入口。",
+    "image": null
+   },
+   {
+    "title": "AI 辅助运维",
+    "description": "运维新人或非研发人员需要快速了解系统状态。通过自然语言与 AI 助手交互，无需学习专业查询语言即可获得数据洞察与故障报告。",
+    "coreValue": "降低可观测性工具使用门槛，提升团队协同效率。",
+    "image": null
+   },
+   {
+    "title": "APM 迁移与对标",
+    "description": "企业已有 SkyWalking、Jaeger 等 APM 方案，希望迁移到更轻量、AI 原生的平台。平台兼容 SkyWalking 协议，支持平滑切换与数据对比。",
+    "coreValue": "保护已有投资，渐进式升级可观测性能力。",
+    "image": null
+   },
+   {
+    "title": "自建可观测性底座",
+    "description": "对数据安全与合规要求高的企业希望自托管 APM 平台。平台采用 Ingest + Doris + Web 三组件架构，可在私有环境一键部署。",
+    "coreValue": "数据自主可控，支持生产级扩展。",
+    "image": null
+   }
+  ],
+  "coverImage": "/uploads/case/apm/f50e49b16f514154aa73b6fa385de675.png",
+  "descriptionImages": [
+   "/uploads/case/apm/e2554db0-6b28-4188-8ab6-c032663f901a-%E5%AF%B9%E8%AF%9D.png",
+   "/uploads/case/apm/1119b074-804e-4fb4-b124-e3e9ce785301-%E5%91%8A%E8%AD%A6%E5%88%97%E8%A1%A8.png",
+   "/uploads/case/apm/c165e65c-8b09-4baa-ad56-b7a4ed479ce0-%E5%B7%A5%E5%85%B7%E7%AE%A1%E7%90%86.png",
+   "/uploads/case/apm/a66a82e5-ab4e-40cc-bba2-1a41c4a57c43-%E6%8A%80%E8%83%BD%E7%AE%A1%E7%90%86.png",
+   "/uploads/case/apm/b0712a42-fd65-4e8f-949a-b85d628325db-%E5%85%A8%E5%B1%80%E5%A4%A7%E7%9B%98.png",
+   "/uploads/case/apm/ced2efff-f6e1-4d7d-bf2c-cc35c87f08dc-%E5%85%A8%E5%B1%80%E6%8B%93%E6%89%91.png"
+  ],
+  "source": {
+   "platform_agent": "552"
+  }
+ },
+ "1e9a5a905ec17390": {
+  "coreFeatures": [
+   {
+    "title": "多维管理与设备接入",
+    "description": "项目管理：按项目维度集中管理所有无人机资源与任务，支持多项目并行调度与权限隔离。\n分区管理：灵活划分与切换作业区域，精细化字段级权限。\n设备管理：全面接入大疆机场 (Dock) 及飞行器，实时查看设备状态、告警信息、机场及飞行器详请数据。\n多机型支持：支持大疆机场 2 (Dock 2)、大疆机场 3 (Dock 3)、PX4 云控盒子（Mavlink）等多种机型接入，后续扩展更多机型。",
+    "image": null,
+    "highlights": [
+     "✔ 一处接入",
+     "全局可控 ✔ 设备状态秒级同步 ✔ 多机型协议自动适配"
+    ]
+   },
+   {
+    "title": "远程调度与一键控制",
+    "description": "远程运维：可对远程机场进行重启、升级、参数配置等运维操作。\n一键指令：支持任务一键下发、一键返航、紧急中止等快捷操作。\n任务模板：支持任务模板保存、复制与批量下发，适合周期性巡检任务。",
+    "image": null,
+    "highlights": [
+     "✔ 让一线运维不用爬塔 ✔ 危险场景下提供紧急中止通道 ✔ 模板化降低人为配置错误"
+    ]
+   },
+   {
+    "title": "Cesium 三维航线编辑与监控",
+    "description": "三维飞行空间：基于 Cesium 引擎提供强大的三维可视化航线编辑器，在地球上直接绘制、拖拽、编辑航线。\n丰富动作指令：航点支持拍照、录像、悬停等待、飞行器偏航角调整、云台俯仰角控制、相机变焦 Zoom In/Out 等多种动作。\n三维实时监控：在三维场景中实时监控任务执行全过程，动态更新飞机位置、姿态与状态。",
+    "image": null,
+    "highlights": [
+     "✔ 在地球上直接画航线",
+     "所见即所得 ✔ 一个航点对应一串动作",
+     "复杂任务秒级编排 ✔ 任务全过程秒级回放"
+    ]
+   },
+   {
+    "title": "数据、报告与媒体管理",
+    "description": "飞行记录导出：一键导出完整的飞行任务记录与报告，便于后续分析、汇报与审计。\n设备告警历史：查看所有设备的历史告警信息，按规则生成告警工单与处理记录。\n媒体管理：任务产生的照片/视频自动归档到阿里云 OSS，支持在线预览与回放下载。\n实时直播：声网 Agora RTC SDK 提供 4.23.x 极速直播链路，支持低延迟画质回传。",
+    "image": null,
+    "highlights": [
+     "✔ 历史可回溯",
+     "事故可还原 ✔ 媒体归档零运维 ✔ 直播链路接通指挥中心"
+    ]
+   }
+  ],
+  "operationInstructions": "进入系统：浏览器直接访问 http://47.115.223.159:8803 即可进入主控制台（安装已初始化完成，不再跳转安装向导）。\n登录后台：管理员账号 —— 用户名 admin（口令见交付说明）；首次登录后建议在「管理员管理」中修改密码。\n配置第三方服务（可选）：大疆云 API、MQTT、对象存储、声网 Agora 等面板按需填入凭据；未填项不影响基础调度功能，可后续在后台补齐。\n接入机队：在「设备管理」中添加大疆机场（Dock 2 / Dock 3）或 PX4 云控盒子，绑定 EMQX/MQTT 实时链路。\n航线与任务：在「三维航线编辑」中于地球直接绘制航线并挂载动作，保存为任务模板后一键下发、定时执行。\n数据持久化：任务、媒体、设备、告警均持久化到 MySQL + OSS，容器重启不丢失（自启 + 看门狗已就绪）。",
+  "applicationScenarios": [
+   {
+    "title": "电网与铁路巡检",
+    "description": "电网运维单位在山区分散的输电塔沿线部署多台大疆机场，每台机场负责一段线路；后台统一编排巡检模板与计划。",
+    "coreValue": "降低一线工人登塔风险，巡检效率提升 5~10 倍，故障定位更精准。",
+    "image": null
+   },
+   {
+    "title": "城市安防与应急",
+    "description": "公安或应急部门在城市重要节点部署机场，结合事件触发一键升空、紧急航线、媒体即时回传。",
+    "coreValue": "突发事件下分钟级完成无人机调度，直播链路直接回传到指挥中心大屏。",
+    "image": null
+   },
+   {
+    "title": "测绘与建筑工地",
+    "description": "测绘单位在地球上直接画航线，按区域执行倾斜摄影或正射拍摄；后台自动拼接建模数据。",
+    "coreValue": "三维航线编辑所见即所得，复杂任务可模板化复用。",
+    "image": null
+   },
+   {
+    "title": "教学与科研",
+    "description": "高校实验室通过 NexusHive 接入多型无人机，开展路径规划、视觉感知、多机协同等课题实验；后台沉淀飞行数据用于科研论文复现。",
+    "coreValue": "实验过程可记录、可复现、可导出，与论文级研究闭环。",
+    "image": null
+   }
+  ],
+  "coverImage": "/uploads/case/nexushive/4749b63d76b84c31a7a08df0398ab030.jpg",
+  "descriptionImages": [
+   "/uploads/case/nexushive/b57e4eee-2606-4472-a2c3-237fb3d31783-1.png",
+   "/uploads/case/nexushive/62a667df-eac1-4833-9f0f-f205a387c395-%E9%A3%9E%E8%A1%8C%E7%A9%BA%E9%97%B4.png",
+   "/uploads/case/nexushive/0e8c153c-1095-4a68-8e03-4e544aa48711-%E9%A6%96%E9%A1%B5.png",
+   "/uploads/case/nexushive/0a319f20-7486-426a-bc78-578fbc48b3e9-CRUD%E4%BB%A3%E7%A0%81%E7%94%9F%E6%88%90.png",
+   "/uploads/case/nexushive/c8c7d094-92ff-4048-952c-30e5c396064b-%E8%AE%BE%E5%A4%87%E7%AE%A1%E7%90%86.png",
+   "/uploads/case/nexushive/7f196b7c-9277-405d-baca-054b7c90e7f9-%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86.png"
+  ],
+  "source": {
+   "platform_agent": "551"
+  }
+ },
+ "ec710c3390ea27a1": {
+  "coreFeatures": [
+   {
+    "title": "无人机实时监控",
+    "description": "通过 ZLMediaKit 流媒体服务接入大疆无人机的 RTSP 视频流，并以 MQTT 消息订阅飞行状态数据。管理人员无需到现场，在浏览器里就能查看作业现场的实时画面与设备状态，为远程指挥和快速处置提供第一手依据。",
+    "image": null,
+    "highlights": [
+     "RTSP 实时视频流",
+     "MQTT 消息订阅",
+     "ZLMediaKit 流媒体",
+     "网页端实时画面"
+    ]
+   },
+   {
+    "title": "AI 不安全行为实时检测",
+    "description": "内置基于 YOLOv8s 目标检测模型的 C++ 视频分析模块，对无人机回传画面进行实时分析，自动识别现场的不安全行为，无需人工紧盯屏幕；配合独立部署、开箱即用的 GCC 训练平台（AI 模型训练平台），模型可持续迭代优化。",
+    "image": null,
+    "highlights": [
+     "YOLOv8s 模型",
+     "实时视频分析",
+     "自动识别告警",
+     "独立训练平台对接"
+    ]
+   },
+   {
+    "title": "预警管理",
+    "description": "检测到不安全行为后，系统通过 WebSocket 将告警实时推送到页面，值班人员第一时间知晓；预警记录支持按条件查询，并可一键导出 Excel 报表，用于复盘、上报与归档，让“发现问题—记录问题—处置问题”形成闭环。",
+    "image": null,
+    "highlights": [
+     "WebSocket 实时推送",
+     "预警信息查询",
+     "Excel 一键导出"
+    ]
+   },
+   {
+    "title": "数据可视化大屏",
+    "description": "基于 ECharts 与高德地图构建巡检数据大屏，把无人机、任务、预警等关键数据汇总到一屏，巡检态势总览直观清晰，适合值班室投屏值守与向管理层汇报展示。",
+    "image": null,
+    "highlights": [
+     "ECharts 可视化",
+     "高德地图定位",
+     "巡检态势总览",
+     "实时数据刷新"
+    ]
+   }
+  ],
+  "operationInstructions": "一、进入应用\n1. 打开网址：在浏览器地址栏输入 http://47.115.223.159:8905，回车。获得结果：进入系统登录页，页面显示账号、密码与验证码输入框。\n2. 登录系统：输入账号和密码（默认账号为 admin，初始密码请向系统管理员获取），再输入页面显示的图形验证码，点击「登录」。获得结果：登录成功后进入系统首页；若提示验证码错误，点击验证码图片刷新后重新输入即可。\n\n二、查看巡检数据总览\n3. 查看数据大屏：进入大屏展示页面，即可总览巡检相关的关键数据与地图态势。获得结果：基于高德地图与图表的可视化大屏，无人机、任务、预警等数据一屏呈现，适合值班室投屏值守。\n4. 浏览首页与统计：在系统首页查看各类业务数据的统计汇总。获得结果：快速掌握当前巡检业务的整体概况。\n\n三、查看无人机实时画面\n5. 进入无人机监控模块：在左侧菜单中点击「无人机监控」（具体菜单名称以系统实际显示为准）。获得结果：打开实时监控页面。\n6. 查看实时视频：选择已接入的无人机，即可观看其回传的实时视频画面与飞行状态信息。获得结果：作业现场实时画面在网页中流畅播放，飞行状态同步显示，无需到现场即可掌握现场情况。\n\n四、处理预警信息\n7. 接收实时告警：当 AI 检测模块识别到不安全行为时，告警会通过 WebSocket 实时推送到页面，无需手动刷新。获得结果：页面即时弹出/显示新的预警提醒。\n8. 查询预警记录：进入「预警管理」模块，按时间、类型等条件查询历史预警。获得结果：显示符合条件的预警列表，可逐条查看详情。\n9. 导出 Excel 报表：在预警管理页面点击导出按钮。获得结果：浏览器下载预警信息 Excel 文件，可用于复盘、上报与归档。\n\n五、系统管理（管理员）\n10. 用户与角色管理：管理员在「系统管理」中维护用户账号、分配角色与菜单权限。获得结果：不同岗位人员只能看到各自职责范围内的功能，权限清晰可控。\n11. 查看操作日志：在「日志管理」中查询操作记录。获得结果：系统操作留痕可查，满足政企单位的规范化管理要求。\n\n六、注意事项\n12. 视频数据前提：系统需接入真实无人机或 RTSP 推流端（视频流推送设备）后，监控页面才会有实时画面；未接入时页面无视频属正常现象。\n13. AI 检测前提：AI 不安全行为检测依赖模型分析服务在线运行；若模型服务未启动，画面可正常查看，但不会产生自动告警。\n14. 合规提示：无人机飞行须遵守国家相关规定——所有民用无人机需在民航局 UOM 平台完成实名登记，真高 120 米以上或进入管制空域需提前申请，商用作业需持有 CAAC（中国民用航空局）颁发的操控员执照。",
+  "applicationScenarios": [
+   {
+    "title": "电力巡检",
+    "description": "解决什么问题：输电线路、变电站跨度大、点位多，人工巡视要爬塔穿山，效率低、风险高。用无人机代替人员对线路通道、杆塔本体进行空中巡查，回传画面实时进入本系统，管理人员足不出户掌握现场情况；若现场存在违章作业、人员靠近带电区域等不安全行为，AI 模型自动识别并推送预警，值班人员可第一时间处置。带来什么价值：减少人员登高与涉险作业，扩大单日巡检覆盖范围，隐患发现更及时；巡检记录与预警信息可查询、可导出 Excel，方便归档与上报。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "安防监控",
+    "description": "解决什么问题：园区、厂区、库区等场景围墙长、死角多，固定摄像头覆盖有限，夜间与突发事件的响应速度是难点。无人机按计划升空巡逻，画面实时回传本系统，与地面监控互为补充；AI 检测自动发现翻越围栏、闯入禁区等不安全行为并实时告警，不再依赖人工盯屏。带来什么价值：用更少的人力覆盖更大范围，突发情况第一时间发现、第一时间处置；告警记录可导出留存，为事后追溯与责任认定提供依据。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "交通巡检",
+    "description": "解决什么问题：高速公路、国省道的日常巡查需要大量路面人力，拥堵、事故、违章占道等信息往往滞后。无人机对重点路段进行空中巡查，实时画面汇入本系统，值班人员可快速发现拥堵点、事故现场与异常占道；AI 检测对画面中的不安全行为自动预警，缩短从“发生”到“发现”的时间。带来什么价值：降低路面巡查人员的安全风险，提升事件发现速度与处置效率；巡检数据与预警记录可导出，为路况分析和工作总结提供依据。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "农业监测",
+    "description": "解决什么问题：种植面积大、地块分散，靠人走田埂查看长势与病虫害，费时费力且覆盖不全。无人机定期对农田进行空中巡查，画面实时回传本系统，管理人员直观查看作物长势、灌溉与受灾情况；AI 检测可对画面中的异常情况自动提示预警。带来什么价值：把“凭经验巡田”变成“看数据管田”，巡检频次更容易保证，问题区域早发现早处理；巡查画面与记录可留存导出，为农事安排提供影像依据。",
+    "coreValue": null,
+    "image": null
+   }
+  ],
+  "coverImage": "",
+  "descriptionImages": [],
+  "source": {
+   "platform_agent": "572"
+  }
+ },
+ "c089a3daeb33c480": {
+  "coreFeatures": [
+   {
+    "title": "智能对话工作台",
+    "description": "流式输出的多会话对话界面，支持 Markdown 表格、代码高亮与 KaTeX 公式渲染，短期/长期记忆分层管理，上下文自动保留最近 20 轮。",
+    "image": "/uploads/case/tianshu/489130b6676742af857158279d6abf34.png",
+    "highlights": [
+     "多会话并行管理",
+     "SSE 流式逐字输出",
+     "内置 15 组示例会话"
+    ]
+   },
+   {
+    "title": "RAG 知识库问答",
+    "description": "上传文档自动分段、向量化入库（pgvector 存储），提问时检索知识库生成带溯源出处的回答，有效降低大模型幻觉。",
+    "image": "/uploads/case/tianshu/08a176eb764a46a885b14285f9a2c0fc.png",
+    "highlights": [
+     "支持 PDF/Word/TXT/Markdown/ZIP",
+     "单文件 150MB、ZIP 1GB",
+     "内置 5 个演示知识库",
+     "回答可溯源到原文"
+    ]
+   },
+   {
+    "title": "MCP 工具调用与 ReAct 推理",
+    "description": "内置 MCP 协议客户端，JSON 配置热加载接入外部工具；复杂任务自动进入推理-行动-观察循环，按任务类型智能路由模型。",
+    "image": "/uploads/case/tianshu/ce79bea437fb4dc59d15a030dc00c2c8.png",
+    "highlights": [
+     "MCP 服务热加载",
+     "ReAct 推理轨迹可视化",
+     "四级任务模型路由"
+    ]
+   },
+   {
+    "title": "多模型管理与轻量部署",
+    "description": "OpenAI 兼容网关统一接入 多家主流大模型；Java 17 + Spring Boot + Vue 3 前后端分离，Docker Compose 一键部署。",
+    "image": "/uploads/case/tianshu/56e0c2ced1374be199743a62731fb4be.png",
+    "highlights": [
+     "多模型按任务路由",
+     "主备模型自动降级",
+     "Docker Compose 全栈部署"
+    ]
+   }
+  ],
+  "operationInstructions": "【进入应用】\n1. 打开应用访问地址 http://47.115.223.159:8834（建议 Chrome/Edge），无需注册登录，打开即进入对话工作台。\n2. 服务状态可访问 /health，返回 healthy 即在线。\n\n【开始对话】\n3. 左侧会话列表点击「新建会话」（已预置 15 组示例会话可直接查看）。\n4. 模型选择器选定模型：默认 旗舰模型，可切换 轻量模型、轻量推理模型。\n5. 输入问题回车发送，回答流式逐字输出；上下文自动保留最近 20 轮。\n\n【知识库（RAG）】\n6. 进入「知识库」页面，内置 5 个演示知识库（含 20 篇示例文档）。\n7. 新建知识库后上传文档：PDF/Word/TXT/Markdown 单文件 ≤150MB；ZIP ≤1GB。\n8. 上传后自动完成抽取→分段→向量化→入库，无需人工配置。\n9. 对话页选中知识库后提问，回答引用命中文档段落并显示溯源。\n\n【MCP 工具】\n10. 「MCP 工具」页查看已注册 MCP 服务器；编辑 JSON 配置（URL/认证头/超时重试）保存即热加载。\n11. 对话中开启工具开关，Agent 自动调用并展示调用过程。\n\n【注意事项】\n12. 大模型 API KEY 未配置时对话返回网关错误属预期；在服务器 .env 填入 大模型网关 API KEY 后重建 backend 即可。\n13. 数据持久化：MySQL 存会话、pgvector 存向量，容器 restart: unless-stopped 自动拉起。",
+  "applicationScenarios": [
+   {
+    "title": "企业内部知识问答",
+    "description": "将产品手册、制度文档、FAQ 上传至知识库，员工在对话工作台直接提问，系统检索相关段落生成带出处的回答，替代翻文档找答案。",
+    "coreValue": "新员工上手时间显著缩短；回答可溯源、可验证，降低大模型幻觉带来的误导风险。",
+    "image": null
+   },
+   {
+    "title": "智能客服与售前咨询",
+    "description": "面向产品咨询场景搭建对话助手，结合知识库秒级响应常见问题，复杂问题通过 MCP 工具对接工单/CRM 系统流转人工。",
+    "coreValue": "7×24 秒级响应，客服人力聚焦高价值问题；对话记录全量持久化，可复盘优化。",
+    "image": null
+   },
+   {
+    "title": "研发辅助助手",
+    "description": "接入技术文档知识库与检索工具，研发人员以自然语言查询 API 用法、排查思路与内部规范，ReAct 模式自动执行多步查询并汇总结论。",
+    "coreValue": "减少上下文切换成本，输出结构化技术结论，提升研发效率。",
+    "image": null
+   },
+   {
+    "title": "团队 AI 能力中台",
+    "description": "以 OpenAI 兼容网关统一接入多家模型服务，各业务团队在同一平台内选用不同模型与工具组合，避免重复建设。",
+    "coreValue": "模型可替换、成本可控；任务级路由让简单问题走轻量模型、复杂任务走旗舰模型。",
+    "image": null
+   }
+  ],
+  "coverImage": "/uploads/case/tianshu/3a9754f707194775a3cb99a8e0e2f478.png",
+  "descriptionImages": [
+   "/uploads/case/tianshu/3a9754f707194775a3cb99a8e0e2f478.png",
+   "/uploads/case/tianshu/489130b6676742af857158279d6abf34.png",
+   "/uploads/case/tianshu/08a176eb764a46a885b14285f9a2c0fc.png"
+  ],
+  "source": {
+   "platform_agent": "624"
+  }
+ },
+ "96465aba477743c0": {
+  "coreFeatures": [
+   {
+    "title": "能力目录：业务能力统一治理",
+    "description": "Agent 直连未治理接口，权限乱、变更没人管（痛点）。能力目录把已接入系统的业务能力统一登记、评审、授权后再开放调用（功能），10 项演示能力即登记即生效，来源项目、调用入口、读写属性一目了然（价值）。",
+    "image": "/uploads/case/bizdone/8165ef476eff4e9da7e67abdd5505f61.png",
+    "highlights": [
+     "统一登记评审",
+     "读写属性标注",
+     "来源可追溯",
+     "能力变化审计"
+    ]
+   },
+   {
+    "title": "Workflow Studio：可视化流程编排",
+    "description": "跨系统办理一件事要人肉串多个菜单和表单（痛点）。Workflow Studio 把「理解意图 → 检索制度 → 预填表单 → 用户确认 → 提交」编成可执行流程，版本化发布与回滚（功能），当前 10 个 Workflow 图形化可编排，改流程不用改代码（价值）。",
+    "image": "/uploads/case/bizdone/43d4bda76ebe48f0ab19ce029daee459.png",
+    "highlights": [
+     "GraphSpec 可编排",
+     "版本化发布",
+     "确认后写入",
+     "全量视图"
+    ]
+   },
+   {
+    "title": "知识库 RAG：回答有依据、办理有参照",
+    "description": "制度和历史案例散在 Wiki、邮件、代码里，一线人员查不到（痛点）。知识库统一管理知识源、向量化模型与文件资产，支撑问答与业务办理检索（功能），内置 10 个演示知识库，Milvus 2.4 向量检索（价值）。",
+    "image": "/uploads/case/bizdone/9afdd00a711649268682006deff5d551.png",
+    "highlights": [
+     "Milvus 向量检索",
+     "统一知识源",
+     "文件资产入库",
+     "检索状态可视"
+    ]
+   },
+   {
+    "title": "Agent 编排：模型 + 护栏 + 运行观测",
+    "description": "通用聊天机器人没有业务身份，不敢接生产数据（痛点）。Agent 统一管理身份、项目归属、Supervisor 配置与可用 Workflow，绑定知识库与模型网关，运行全程进 RunOps 观测（功能），10 个演示 Agent 一键启用（价值）。",
+    "image": "/uploads/case/bizdone/ce8fd6207c234552b5a9a8223222d4aa.png",
+    "highlights": [
+     "Supervisor 架构",
+     "模型网关",
+     "Skill 市场复用",
+     "RunOps 全链路"
+    ]
+   }
+  ],
+  "operationInstructions": "【访问入口】\n1. 打开欢迎页，点击「进入系统」按钮，跳转控制台 http://47.115.223.159:8832（账号 admin（口令见交付说明）已自动预填，直接点登录）。\n2. 登录后进入「平台实况指挥台」首页：项目 / Agent / Workflow / 运行 / 服务状态实时汇总。\n\n【核心操作】\n3. 项目管理：登记 OA / ERP / CRM 等业务系统，跟踪 SDK / 页面接入状态。\n4. 能力目录：登记并评审业务能力（查询、填表、办理），标注读写属性与调用入口。\n5. Workflow Studio：可视化编排多步骤流程，版本化发布与回滚。\n6. Agent 管理：创建智能体，绑定模型网关、知识库、Skill 与护栏，启用后挂到页面助手。\n7. 知识库：新建知识库并上传文档，向量化入库后支撑问答与办理检索。\n\n【获得结果】\n8. 业务人员在原系统页面唤起 AI 助手，用自然语言完成查询、填表、办理；关键写操作经确认后执行。\n9. 运行中心查看每次运行的轨迹、耗时与失败原因；运营概览量化使用效果。\n\n【注意事项】\n10. 默认账号 admin（口令见交付说明）仅用于演示体验，生产环境请修改密码并完成密钥加固。\n11. 平台为全栈 Docker 部署（MySQL / Redis / Milvus / 五大后端服务），容器随服务器自动重启恢复，7×24 可用。",
+  "applicationScenarios": [
+   {
+    "title": "OA：一句话汇总待办",
+    "description": "员工在 OA 页面唤起助手：「汇总我今天的待办，并打开最紧急的一项」。助手结合登录身份与页面上下文，仅调用已授权的待办查询能力，关键动作执行前逐项确认。核心价值：跨模块查询从多次点选缩短为一句话，办理路径全程可审计。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "eHR：异常考勤批量筛查",
+    "description": "HR 在 eHR 系统里说「查询本月异常考勤，筛出还没有处理的记录」。平台经能力目录调用考勤查询与筛选能力，结果直接落在原页面，后续处理写入需确认。核心价值：批量筛查从人工逐条核对变成 AI 秒级完成，准确且留痕。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "采购：创建申请并确认提交",
+    "description": "采购员说「帮我创建办公用品采购申请，提交前给我确认」。Workflow 检索采购制度与历史案例，预填表单，用户核对后确认提交。核心价值：填表出错率显著下降，提交前强制确认，合规风险可控。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "CRM / 工单 / 合同：制度检索与起草核对",
+    "description": "销售与售后人员用自然语言检索制度与历史案例，AI 依据知识库 RAG 给出带出处的答复，辅助起草跟进计划、核对合同条款。核心价值：新人上手快，回复口径统一，知识沉淀在平台内持续复利。",
+    "coreValue": null,
+    "image": null
+   }
+  ],
+  "coverImage": "/uploads/case/bizdone/28414f4c87a64ac5ba5f8e2e8f1057c5.png",
+  "descriptionImages": [
+   "/uploads/case/bizdone/28414f4c87a64ac5ba5f8e2e8f1057c5.png",
+   "/uploads/case/bizdone/ce8fd6207c234552b5a9a8223222d4aa.png",
+   "/uploads/case/bizdone/43d4bda76ebe48f0ab19ce029daee459.png"
+  ],
+  "source": {
+   "platform_agent": "616"
+  }
+ },
+ "abf3bf2976c355f8": {
+  "coreFeatures": [
+   {
+    "title": "多模型管理",
+    "description": "统一接入与管理多种大语言模型（LLM），按需灵活切换，屏蔽底层模型差异。",
+    "image": null,
+    "highlights": [
+     "✔ 兼容主流大模型与 OpenAI 协议接口 ✔ 集中式密钥与配额管理 ✔ 运行时动态切换模型"
+    ]
+   },
+   {
+    "title": "智能体编排",
+    "description": "可编排、可扩展的 Agent 框架，支持多 Agent 协作与任务链路编排。",
+    "image": null,
+    "highlights": [
+     "✔ 可视化提示词与工具编排 ✔ 多 Agent 协同处理复杂任务 ✔ 可插拔的能力扩展"
+    ]
+   },
+   {
+    "title": "RAG 知识库",
+    "description": "基于向量检索的检索增强生成，支持 Milvus / Elasticsearch 等向量存储。",
+    "image": null,
+    "highlights": [
+     "✔ 企业私有知识沉淀 ✔ 检索增强",
+     "降低幻觉 ✔ 多向量库适配"
+    ]
+   },
+   {
+    "title": "长期记忆",
+    "description": "Agent 对话记忆持久化，跨会话保持上下文连贯。",
+    "image": null,
+    "highlights": [
+     "✔ 对话历史可追溯 ✔ 上下文连续性提升 ✔ 用户画像逐步成型"
+    ]
+   },
+   {
+    "title": "技能管理",
+    "description": "可配置的技能（Skill）体系，灵活扩展 Agent 的能力边界与工具集。",
+    "image": null,
+    "highlights": [
+     "✔ 内置 / 自定义技能 ✔ 工具调用标准化 ✔ 能力边界按需扩展"
+    ]
+   },
+   {
+    "title": "资源管理与 OpenAPI",
+    "description": "文档解析（PDF / Office）、对象存储（MinIO）与标准化 API 集成。",
+    "image": null,
+    "highlights": [
+     "✔ 企业文档结构化入库 ✔ 对象存储统一管控 ✔ OpenAPI 对外赋能"
+    ]
+   }
+  ],
+  "operationInstructions": "1. 进入控制台：浏览器访问 http://47.115.223.159:8902，使用管理员账号 admin（口令见交付说明）登录。\n2. 配置模型：在「模型管理」中新增模型，填写 API 基础地址与密钥（兼容 OpenAI 协议）。\n3. 创建智能体：在「智能体」中配置提示词、绑定技能、记忆与知识库。\n4. 使用与验证：通过对话界面体验效果，或用 OpenAPI 接入自有业务系统。\n5. 数据持久化：所有配置与对话数据持久化于 MySQL（snail_ai 库），服务重启不丢失。",
+  "applicationScenarios": [
+   {
+    "title": "企业智能客服",
+    "description": "基于企业知识库构建 7×24 在线客服，RAG 精准应答，降低人工成本。",
+    "coreValue": "提升应答准确率，沉淀服务知识",
+    "image": null
+   },
+   {
+    "title": "内部知识助手",
+    "description": "对接内部文档（PDF / Office），辅助员工检索与问答。",
+    "coreValue": "知识触手可及，减少重复咨询",
+    "image": null
+   },
+   {
+    "title": "业务流程自动化",
+    "description": "多 Agent 协作编排，处理复杂任务链路与跨系统操作。",
+    "coreValue": "释放人力，提升流程效率",
+    "image": null
+   },
+   {
+    "title": "二次开发集成",
+    "description": "通过 OpenAPI 将 AI 能力嵌入现有业务系统。",
+    "coreValue": "平滑接入，保护既有投资",
+    "image": null
+   }
+  ],
+  "coverImage": "/uploads/case/snail-ai/56011400-9e27-42b9-9c2f-79f504c400dc-%E9%A6%96%E9%A1%B5.png",
+  "descriptionImages": [
+   "/uploads/case/snail-ai/56011400-9e27-42b9-9c2f-79f504c400dc-%E9%A6%96%E9%A1%B5.png",
+   "/uploads/case/snail-ai/a5d7ad9a-f8ee-42c8-97f5-320c61416362-%E6%99%BA%E8%83%BD%E4%BD%93.png",
+   "/uploads/case/snail-ai/f15700ff-de2f-49e6-b834-c2c3d3c0eced-rag.png",
+   "/uploads/case/snail-ai/bb02deb5-4f3f-495c-ac0c-89de5ada6159-%E6%A8%A1%E5%9E%8B%E7%AE%A1%E7%90%86.png",
+   "/uploads/case/snail-ai/372f0616-6470-4eb6-a044-ed00df91af09-%E6%8A%80%E8%83%BD%E7%AE%A1%E7%90%86.png"
+  ],
+  "source": {
+   "platform_agent": "556"
+  }
+ },
+ "1e2e43bb85e57544": {
+  "coreFeatures": [
+   {
+    "title": "多渠道统一接入",
+    "description": "不同平台消息分散、配置分散、运营动作分散，是多渠道客服的通病。本系统把网页客服、HTTP API、微信公众号、企业微信、抖音、快手、小红书、闲鱼等渠道统一接入，凭证字段与回调地址按平台分区维护，所有来源会话集中进同一工作台，渠道支持一键启停。",
+    "image": "/uploads/case/zhikefu/b769351bc5434a089f1bfa3b4dbbfbba.png",
+    "highlights": [
+     "8 类渠道",
+     "统一凭证管理",
+     "一键启停",
+     "集中工作台"
+    ]
+   },
+   {
+    "title": "模型统一配置 + 意图 Agent 路由",
+    "description": "各模块各自写 Key、各自配模型的排查噩梦就此终结：OpenAI 兼容接口一处配置，全渠道 Agent 共用同一模型能力；默认客服、议价、技术咨询、分类等意图 Agent 各配独立提示词与温度参数，新消息按意图自动分派最合适的回复策略。",
+    "image": "/uploads/case/zhikefu/08d981761af04ad4820d06fee58c9aa7.png",
+    "highlights": [
+     "OpenAI 兼容",
+     "大模型",
+     "意图路由",
+     "独立提示词"
+    ]
+   },
+   {
+    "title": "知识库沉淀与统一口径",
+    "description": "优秀回复只留在个人经验里，回复质量就会随人员波动。FAQ、售后规则、商品说明结构化沉淀为知识条目，启停开关控制是否参与检索，标准口径让自动回复质量稳定可复用，新客服上手成本显著降低。",
+    "image": "/uploads/case/zhikefu/94d0d5734fe942f49d50250c8998a6bb.png",
+    "highlights": [
+     "FAQ/售后规则",
+     "启停检索",
+     "口径统一",
+     "经验资产化"
+    ]
+   },
+   {
+    "title": "会话工作台 + 数据看板",
+    "description": "自动回复常见问题、复杂会话一键人工接管、结束会话关闭归档，三态流转让人机协同边界清晰可控；看板集中展示渠道数、会话量、人工接管率、消息总数与近 7 天趋势、渠道占比、回复效率、服务质量，用数据持续迭代策略。",
+    "image": "/uploads/case/zhikefu/80ffbfe3aab6449fafb892a89f0548ea.png",
+    "highlights": [
+     "三态流转",
+     "人工接管",
+     "7 天趋势",
+     "效率量化"
+    ]
+   }
+  ],
+  "operationInstructions": "1. 进入系统：打开控制台 http://47.115.223.159:8860（或点击欢迎页「进入系统」按钮），默认进入数据看板。\n2. 配置模型：进入「Agent 配置」→ 在模型配置区粘贴模型 API Key（已预置阿里云百炼 大模型，可更换任意 OpenAI 兼容端点）→ 点击「验证并保存」，系统调用 models 接口验证通过后全渠道生效。\n3. 接入渠道：进入「渠道管理」→ 按平台创建渠道（网页客服组件 / HTTP API / 微信公众号 / 企业微信 / 抖音 / 快手 / 小红书 / 闲鱼），按表单填写凭证字段与回调地址，保存后启用。\n4. 维护知识库：进入「知识库」→ 逐条录入 FAQ、售后规则、商品说明（支持启用/停用），启用条目自动参与检索。\n5. 验证链路：进入「测试接入」→ 通过网页客服组件或 HTTP API 模拟入站消息，观察自动回复内容与命中的意图 Agent。\n6. 日常运营：进入「会话工作台」查看会话列表与消息详情，按需执行「人工接管 / 恢复自动 / 关闭归档」；「数据看板」复盘会话趋势、渠道占比与回复效率。\n7. 注意事项：数据持久化于 SQLite（data/chat_history.db），容器重启不丢；模型未配置 Key 时自动回复不可用，请先完成第 2 步；服务 7×24 在线，异常自动重启（restart: unless-stopped）。",
+  "applicationScenarios": [
+   {
+    "title": "电商多店铺私信统一运营",
+    "description": "同时经营抖音、快手、小红书、闲鱼等平台的商家，私信咨询分散在各 App 来回切换。统一接入后所有平台咨询进同一工作台，商品规则复杂、售后政策多的咨询由知识库统一口径自动回复，运营人员只处理需要人工介入的会话。",
+    "coreValue": "切换成本归零：多平台私信一屏管理，重复咨询自动应答，人力集中在高价值订单沟通。",
+    "image": null
+   },
+   {
+    "title": "中小团队客服提效",
+    "description": "客服人力有限但咨询量持续增长的团队，先由模型自动回复常见问题，复杂会话切换人工接管；看板实时展示人工接管量与回复效率，管理者能清楚知道何时该补人、该补哪类知识。",
+    "coreValue": "首响时间从分钟级降到秒级，重复问答占比显著下降，把人工精力留给真正需要判断的会话。",
+    "image": null
+   },
+   {
+    "title": "官网 / 公众号 AI 客服试点",
+    "description": "希望小范围验证智能客服效果的团队，用网页客服组件或 HTTP API 通过「测试接入」先走通全链路，验证自动回复质量后再逐步扩大渠道接入范围，试点零风险、见效快。",
+    "coreValue": "分钟级走通试点链路：无需改造现有系统，一条 Webhook 即可接入验证。",
+    "image": null
+   },
+   {
+    "title": "客服知识资产沉淀与质量管控",
+    "description": "商品规则复杂、售后政策多、口径易不一致的业务，把标准答案沉淀进知识库并持续维护，回复口径全渠道统一；服务质量趋势看板让回复质量的波动可观测、可归因。",
+    "coreValue": "客服经验从「个人记忆」变成「组织资产」，新人即战力，质量波动可量化。",
+    "image": null
+   }
+  ],
+  "coverImage": "/uploads/case/zhikefu/9f8de9d2ddb7445d9a29d702fc503d24.png",
+  "descriptionImages": [
+   "/uploads/case/zhikefu/c855f3f5a188453e97a1b8c8aec08d73.png",
+   "/uploads/case/zhikefu/625d01ef3f7f4bdeaabc471b6b2078f1.png"
+  ],
+  "source": {
+   "platform_agent": "615"
+  }
+ },
+ "3ddd0aad69ea5fc2": {
+  "coreFeatures": [
+   {
+    "title": "多类型调研一体化",
+    "description": "做一次调研要来回换工具太折腾——问卷、考试、投票、报名、表单五合一，内置 20+ 题型（单选/多选/填空/矩阵/评分/文件上传），模板中心一键套用，分钟级出卷。",
+    "image": "/uploads/case/surveyking/b03e419be6964e62b77b469dfc076bd9.png",
+    "highlights": [
+     "问卷调查",
+     "在线考试",
+     "20+ 题型"
+    ]
+   },
+   {
+    "title": "可视化逻辑编排",
+    "description": "复杂分支问卷靠人工约定容易出错——题目逻辑跳转、显示逻辑、显隐规则全部可视化配置，拖拽即可完成复杂问卷编排。",
+    "image": null,
+    "highlights": [
+     "逻辑跳转",
+     "显示逻辑",
+     "可视化编排"
+    ]
+   },
+   {
+    "title": "实时统计与导出",
+    "description": "手工汇总答卷费时费力——回收数据实时出报表，饼图/柱状图/折线图自动生成，支持交叉分析与 Excel/SPSS 明细导出。",
+    "image": "/uploads/case/surveyking/7d2e28d6f3b74575b60a9c16a7599abd.png",
+    "highlights": [
+     "实时报表",
+     "交叉分析",
+     "Excel/SPSS 导出"
+    ]
+   },
+   {
+    "title": "私有化部署 · 数据自持",
+    "description": "公有云问卷平台有样本量与答卷量限制——Docker 一键私有化部署，数据完全自持，无答卷量限制，可对接自有用户体系。",
+    "image": null,
+    "highlights": [
+     "Docker 部署",
+     "数据自持",
+     "无限答卷"
+    ]
+   }
+  ],
+  "operationInstructions": "1. 打开 http://47.115.223.159:8840 进入系统（或点击欢迎页「进入系统」按钮）\n2. 管理员账号 admin（口令见交付说明），登录后请及时修改密码\n3. 「我的项目」→ 新建 → 选择 问卷调查/在线考试/模板导入，编辑器拖拽加题后保存\n4. 发布项目并把答卷链接分发出去；「数据」「报表」页实时查看回收情况，支持 Excel/SPSS 导出\n5. 「模板广场」提供现成问卷模板，可一键复用",
+  "applicationScenarios": [
+   {
+    "title": "高校与培训机构",
+    "description": "课程满意度调查、在线测验、教学评估，考试模式支持自动判分与成绩排名。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "企业 HR",
+    "description": "员工满意度、360 评估、招聘报名登记，数据闭环沉淀在自有服务器。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "市场调研",
+    "description": "产品反馈收集、用户画像问卷、活动投票，实时报表辅助快速决策。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "政务与社区",
+    "description": "信息登记表、民生问卷、常态化填报，模板复用降低重复工作量。",
+    "coreValue": null,
+    "image": null
+   }
+  ],
+  "coverImage": "/uploads/case/surveyking/747d621a5f184bbcad6f1700344da9b2.png",
+  "descriptionImages": [
+   "/uploads/case/surveyking/b03e419be6964e62b77b469dfc076bd9.png",
+   "/uploads/case/surveyking/7d2e28d6f3b74575b60a9c16a7599abd.png"
+  ],
+  "source": {
+   "platform_agent": "610"
+  }
+ },
+ "345a74c79c678b76": {
+  "coreFeatures": [
+   {
+    "title": "数据分析驾驶舱",
+    "description": "各单位考试运营情况靠人工拉表汇总，滞后且容易错 → 管理端首页内置单位数/用户数/考试数/考试次数四维统计卡与趋势图 → 打开即看全局，运营数据秒级掌握。",
+    "image": "/uploads/case/sg-exam/e216e745b0654e83b7e2ce6c97ca91a5.png",
+    "highlights": [
+     "统计大盘",
+     "趋势图表",
+     "多维概览"
+    ]
+   },
+   {
+    "title": "全流程考试管理",
+    "description": "传统纸考从出卷、印刷到监考动辄数天，跨地域组织更难 → 考务管理覆盖课程→考试→题库全链路，创建考试关联题库一键发布 → 考生扫码即考，组卷效率大幅提升。",
+    "image": "/uploads/case/sg-exam/70e492cf20994f3cad3d36b0218dd912.png",
+    "highlights": [
+     "考试发布",
+     "课程关联",
+     "流程编排"
+    ]
+   },
+   {
+    "title": "成绩自动判分与统计",
+    "description": "人工阅卷标准不一、汇总靠 Excel 复制粘贴 → 客观题交卷即判分，成绩管理自动按单位/考试维度汇总 → 秒级出分，人工阅卷工作量显著下降。",
+    "image": "/uploads/case/sg-exam/5d2ca95d4cdc499d9cbeea3e196291ec.png",
+    "highlights": [
+     "自动判分",
+     "成绩汇总",
+     "导出即用"
+    ]
+   },
+   {
+    "title": "考生端在线学习与刷题",
+    "description": "培训材料散落网盘、学习进度无从追踪 → 考生端聚合考试/课程/刷题入口，答题记录全程可回溯 → 课程-考试-成绩数据闭环，培训效果可量化。",
+    "image": "/uploads/case/sg-exam/0993cfee02594f40bc39722776c7fe18.png",
+    "highlights": [
+     "在线课程",
+     "刷题练习",
+     "记录回溯"
+    ]
+   }
+  ],
+  "operationInstructions": "1. 点击欢迎页「进入系统」按钮打开控制台（http://47.115.223.159:8815），演示账号 admin（口令见交付说明），登录页已预填，直接点登录\n2. 管理端首页查看单位数/用户数/考试数统计大盘\n3. 考务管理 → 题库管理：按科目维护试题，支持多题型录入\n4. 考务管理 → 考试管理：创建考试、关联题库、设置考试时长并发布\n5. 考生端打开首页（http://47.115.223.159:8815），注册或登录后进入考试作答\n6. 考务管理 → 成绩管理：查看自动判分结果与单位维度统计\n7. 系统管理：维护单位、用户、角色与权限",
+  "applicationScenarios": [
+   {
+    "title": "企业内训与合规考核",
+    "description": "入职培训、安全生产与合规考试：单位架构分层管理，员工扫码参考，成绩自动归档到部门维度。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "高校与职教课堂",
+    "description": "随堂测验、期中期末模拟：题库复用组卷，客观题自动判分，教师零阅卷负担。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "认证与招录考试",
+    "description": "资格认证、招录模拟考：限时考试 + 成绩统计排行，快速筛选达标人员。",
+    "coreValue": null,
+    "image": null
+   },
+   {
+    "title": "知识竞赛与日常刷题",
+    "description": "趣味竞赛、日常练习刷题：练习模式即时反馈，答题记录可回溯复盘。",
+    "coreValue": null,
+    "image": null
+   }
+  ],
+  "coverImage": "/uploads/case/sg-exam/e216e745b0654e83b7e2ce6c97ca91a5.png",
+  "descriptionImages": [
+   "/uploads/case/sg-exam/70e492cf20994f3cad3d36b0218dd912.png",
+   "/uploads/case/sg-exam/5d2ca95d4cdc499d9cbeea3e196291ec.png",
+   "/uploads/case/sg-exam/0993cfee02594f40bc39722776c7fe18.png"
+  ],
+  "source": {
+   "platform_agent": "601"
+  }
+ },
+ "e12a4245e20ed221": {
+  "coreFeatures": [
+   {
+    "title": "Web 智能标注 + AI 辅助预标注",
+    "description": "大批量图片靠人工逐张画框，一天只能标几百张，还容易漏标错标。平台在浏览器内提供 Fabric.js 画框标注，标签体系可增删改，标注结果自动落盘为 YOLOv8 标准 .txt 格式；再叠加视觉大模型辅助预标注，自动生成候选框，人工只做微调确认。标注效率提升 3 倍以上，千张级数据集可当日完成。",
+    "image": "/uploads/case/zhimou/1b86bef978f14eeb90fc7274dc9c6028.png",
+    "highlights": [
+     "Fabric.js 画框标注",
+     "AI 辅助预标注",
+     "YOLO txt 自动落盘",
+     "标签体系可增删改"
+    ]
+   },
+   {
+    "title": "数据集管理与一键划分",
+    "description": "手工整理 train / val / test 目录结构容易出错，路径写错就得推倒重来。平台支持单张上传、批量上传与 ZIP 整包导入，一键把素材划分为训练集、验证集、测试集，自动生成标准目录结构与 data.yaml 配置文件。零手工建目录，数据集准备从半天缩短到 1 分钟。",
+    "image": "/uploads/case/zhimou/f2296f00d3044126bcae35e77bba3b18.png",
+    "highlights": [
+     "ZIP 整包导入",
+     "一键划分 train/val/test",
+     "data.yaml 自动生成"
+    ]
+   },
+   {
+    "title": "YOLOv8 可视化训练引擎",
+    "description": "传统训练要先配 CUDA、写训练脚本、盯着终端刷日志。平台内置 Ultralytics YOLOv8 训练引擎，n/s/m/l/x 五档模型规格页面直接选，epochs、batch size、输入尺寸可视化配置，训练在后台线程执行，页面实时回传日志与进度，支持中途停止与重新提交。环境配置时间从数小时降为 0，全程无需一行命令。",
+    "image": "/uploads/case/zhimou/0d5aacdfd9ee412a8bf1e33f0072c19c.png",
+    "highlights": [
+     "YOLOv8 n/s/m/l/x 五档",
+     "后台训练 + 实时日志",
+     "支持中途停止",
+     "GPU / CPU 自动选择"
+    ]
+   },
+   {
+    "title": "模型导出与实时视频流推理",
+    "description": "训练完的模型往往卡在导出与对接：要自己写导出脚本，还要重新对接摄像头做推理。平台支持 ONNX、TorchScript 等格式一键导出；内置单图、批量、视频与 RTSP 多路实时检测，结果支持 HLS 在浏览器直接播放，并可选用 ByteTrack 做多目标轨迹跟踪。训练产物到业务推理零改造，模型交付周期从数天压缩到分钟级。",
+    "image": "/uploads/case/zhimou/18127dbda11b4c70970af0dc7d222bfe.png",
+    "highlights": [
+     "ONNX / TorchScript 导出",
+     "RTSP 多路实时检测",
+     "ByteTrack 目标跟踪",
+     "HLS 浏览器播放"
+    ]
+   }
+  ],
+  "operationInstructions": "1. 访问入口：浏览器打开 http://47.115.223.159:8807，进入「智眸 YOLO 视觉训练平台」控制台。系统无需注册登录，打开即用。\n2. 创建项目：首页点击新建项目，填写项目名称与描述。图片、标注、模型均按项目隔离归档，可同时维护多个检测任务。\n3. 上传训练素材：进入项目 → 图片管理，支持单张上传、多选批量上传与拖拽上传；已有素材可打包成 ZIP 一次性导入，系统自动生成缩略图预览。\n4. 标注数据：进入项目 → 图片标注，在画布上拖拽拉框即可标注目标。先维护标签类别，标注结果实时保存并自动生成 YOLOv8 格式 .txt 文件，可用上一张 / 下一张连续标注。\n5. 启用 AI 辅助标注（可选，强烈推荐）：先在「大模型配置」页面填入任意 OpenAI 兼容服务的 Base URL 与 API Key（例如 大模型服务地址），再在标注页点击 AI 辅助标注，系统调用视觉大模型自动生成候选框，人工只需微调确认。\n6. 划分数据集：进入项目 → 数据集管理，把图片批量标记为训练集 / 验证集 / 测试集，平台自动生成标准目录结构与 data.yaml。建议训练集与验证集比例约为 8:2。\n7. 训练模型：进入项目 → 模型训练，选择基础模型规格（YOLOv8n/s/m/l/x）、轮次 epochs、图像尺寸与 batch size，点击开始训练。训练在服务器后台执行，页面实时显示日志与进度，可随时停止。注意：CPU 环境可完整跑通训练流程，但速度较慢，正式训练建议使用带 GPU 的服务器。\n8. 查看训练结果：训练结束后页面展示模型指标、训练曲线与混淆矩阵，最佳模型 best.pt 自动归档到项目模型库。\n9. 导出模型：进入项目 → 模型导出，选择 ONNX 或 TorchScript 等格式一键导出，导出文件可直接用于产线设备、边缘盒子或其他推理框架。\n10. 实时检测：进入项目 → 实时检测，上传单张图片、选用项目内图片、上传视频，或填写 RTSP 视频流地址即可发起推理；检测结果以边界框、类别与置信度叠加显示，视频流结果支持在浏览器内播放。\n11. 智能问答（可选）：进入「AI 对话」页面，可就标注规范、训练参数调优、模型选型等问题提问，回答由你在「大模型配置」中接入的模型生成。\n12. 注意事项：\n  ① 数据持久化：图片、标注、模型与数据库均存放于服务器应用目录下的挂载卷，容器重启不丢数据；\n  ② 首次训练前请确认项目下至少存在 1 个标签类别，且数据已划分训练集与验证集；\n  ③ RTSP 实时检测需自建媒体服务器（支持 RTSP 接收 + HLS 输出），未配置时不影响标注、训练、导出等核心功能；\n  ④ 服务 7×24 常驻运行，容器异常会自动拉起。",
+  "applicationScenarios": [
+   {
+    "title": "工业质检与表面缺陷检测",
+    "description": "产线相机采集的产品表面图像存在划痕、凹坑、脏污等缺陷，需要按缺陷类型分类并定位位置。团队可在平台上完成缺陷图片标注、YOLOv8 训练与 ONNX 导出，再把模型接入产线视觉检测程序。\n核心价值：把原本依赖外部算法供应商的缺陷检测模型，变成产线工程师可自维护的资产——新增缺陷类型只需补标注、重训练、替换模型文件，迭代周期从数周缩短到数天，数据与模型全程留在自有服务器。",
+    "coreValue": null,
+    "image": "/uploads/case/zhimou/f2296f00d3044126bcae35e77bba3b18.png"
+   },
+   {
+    "title": "安防监控与视频流实时分析",
+    "description": "园区、厂区、工地等场景已部署大量 RTSP 摄像头，但只能录像回放，无法自动识别异常。平台支持接入多路 RTSP 视频流做在线目标检测，识别结果实时叠加显示并支持浏览器播放，训练好的模型可直接复用。\n核心价值：不更换现有摄像头硬件，仅通过软件接入即让传统监控具备 AI 识别能力，异常事件从「事后翻录像」变为「实时可见」。",
+    "coreValue": null,
+    "image": "/uploads/case/zhimou/0d5aacdfd9ee412a8bf1e33f0072c19c.png"
+   },
+   {
+    "title": "小样本快速建模与数据闭环",
+    "description": "新品类、新场景往往只有几十张样本，标注完也只能训出一个粗糙模型。平台支持「小数据训练 → 模型辅助标注 → 数据增强 → 重训练」的迭代闭环：先用少量标注训出初始模型，再用它辅助标注剩余图片，人工微调后回炉重训。\n核心价值：标注工作量随迭代逐轮递减，通常两到三轮即可把精度拉到可用水平，把冷启动周期从数周压缩到数天。",
+    "coreValue": null,
+    "image": "/uploads/case/zhimou/18127dbda11b4c70970af0dc7d222bfe.png"
+   },
+   {
+    "title": "高校科研与算法教学实验平台",
+    "description": "目标检测课程与科研实验通常受限于环境搭建繁琐、学生上机环境不统一。平台容器化交付、浏览器即用，教师可下发统一实验环境，学生直接上传数据集、训练模型、导出结果，实验过程与指标全程可追溯。\n核心价值：把课堂从「装环境」推进到「做实验」，单台服务器即可承载全班同时在线实验，无需为每台机器单独配置 GPU。",
+    "coreValue": null,
+    "image": "/uploads/case/zhimou/1b86bef978f14eeb90fc7274dc9c6028.png"
+   }
+  ],
+  "coverImage": "/uploads/case/zhimou/f2296f00d3044126bcae35e77bba3b18.png",
+  "descriptionImages": [
+   "/uploads/case/zhimou/1b86bef978f14eeb90fc7274dc9c6028.png",
+   "/uploads/case/zhimou/f2296f00d3044126bcae35e77bba3b18.png",
+   "/uploads/case/zhimou/0d5aacdfd9ee412a8bf1e33f0072c19c.png",
+   "/uploads/case/zhimou/18127dbda11b4c70970af0dc7d222bfe.png"
+  ],
+  "source": {
+   "platform_agent": "574"
+  }
+ },
+ "e2837043bbc60bf6": {
+  "coreFeatures": [
+   {
+    "title": "三维户型自由搭建",
+    "description": "通过墙、门、窗、楼板等建筑元素，快速绘制多层户型；支持楼层增删、标高调整与用地红线定位，零 CAD 基础也能上手搭建。",
+    "image": null,
+    "highlights": [
+     "墙体绘制、门窗开洞、楼层管理、实时 3D 预览"
+    ]
+   },
+   {
+    "title": "海量家具素材库",
+    "description": "内置家具、电器、厨卫、户外等分类模型库，一键拖拽摆放；支持本地/社区/我的资源筛选，界面字号已放大，方便不同年龄客户使用。",
+    "image": null,
+    "highlights": [
+     "分类浏览、一键拖拽、智能放置、字号放大"
+    ]
+   },
+   {
+    "title": "多格式导入导出",
+    "description": "支持导入扫描图/平面图/GLB 模型，导出 GLB/STL/OBJ 等通用格式，打通设计、渲染与 3D 打印全链路。",
+    "image": null,
+    "highlights": [
+     "图片/GLB 导入、GLB/STL/OBJ 导出、平面图纸生成"
+    ]
+   },
+   {
+    "title": "实时渲染与分享",
+    "description": "浏览器内实时渲染光影与材质，一键生成可分享链接；支持公开/仅自己可见等权限设置，方案沟通更便捷。",
+    "image": null,
+    "highlights": [
+     "实时渲染、权限控制、链接分享、云端保存"
+    ]
+   }
+  ],
+  "operationInstructions": "1. 点击“打开已保存场景”或新建空白画布进入编辑器。\n2. 在“建筑”面板选择结构/布置/区域模式，绘制墙体、添加楼层或导入扫描/平面图。\n3. 切换到“物品”面板，从分类库中拖拽家具、电器等模型到场景中。\n4. 使用鼠标旋转/缩放视角，实时查看 3D 效果；选中对象可调整属性。\n5. 点击“设置”保存构建、导出 GLB/STL/OBJ，或设置分享权限后复制链接。",
+  "applicationScenarios": [
+   {
+    "title": "家装方案快速出图",
+    "description": "业主或设计师上传户型图后，快速摆放家具、调整布局，实时查看 3D 效果，缩短沟通周期。",
+    "coreValue": "降低出图门槛，提升方案沟通效率。",
+    "image": null
+   },
+   {
+    "title": "房产销售三维展示",
+    "description": "售楼顾问用 3D 户型和家具布置向客户直观展示空间尺度与装修效果，支持线上转发。",
+    "coreValue": "增强客户沉浸感，加速成交决策。",
+    "image": null
+   },
+   {
+    "title": "教学实训与创意表达",
+    "description": "建筑/室内设计课程中学生可零代码搭建空间，快速验证设计想法并导出模型。",
+    "coreValue": "理论与实践结合，提升空间认知能力。",
+    "image": null
+   }
+  ],
+  "coverImage": "/uploads/case/pascal/209f00d0a4734faa872e4a215f82f7b7.png",
+  "descriptionImages": [
+   "/uploads/case/pascal/3fc34b92-bd9f-4acd-925a-2fe37ceca4c5-1.png",
+   "/uploads/case/pascal/17539f20-bffc-46c5-b3bd-cc18e892d3f2-2.png",
+   "/uploads/case/pascal/e1abf4f5-c196-4ede-8852-8fdebbf7d0a9-3.png",
+   "/uploads/case/pascal/4e661469-df70-4abf-a5b5-b2543ead6868-4.png",
+   "/uploads/case/pascal/f16e3123-7db4-4e94-998b-e37862abe2d3-5.png",
+   "/uploads/case/pascal/cfcceb93-1342-4aac-a4e3-135fae7e26a7-6.png"
+  ],
+  "source": {
+   "platform_agent": "546"
+  }
+ }
+}

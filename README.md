@@ -49,13 +49,17 @@
 ├── prd_sessions.py      # 售前方案会话账本：生成即存档/版本回放/只读分享/一键入库
 ├── mcp_bridge.py        # MCP 桥（客户端本机 stdio）：智能体暴露为标准 MCP 工具
 ├── mcp_endpoint.py      # MCP 远程端点（服务端 /mcp，Streamable HTTP JSON-RPC）
+├── showcase.py          # 对外示例域：每个智能体一条实测样例结果 + 后台挑选 + 公开只读
+├── approval.py          # 审批留痕中间层：智能体产出先审后用（pending / 批准 / 驳回）
+├── listing.py           # 上架物料流水线：体检 → 样例实测 → 文案 → 分镜 → 审批出包
+├── case_detail.py       # 案例详情域：卡片「查看详情」的图文说明（出厂种子 + 后台覆盖）
 ├── notify.py            # 邮件通知（预约演示）
 ├── agents/              # 多智能体包：registry（注册表）/ runtime（依赖注入）/ planner / 各智能体
 ├── rag/                 # 知识库引擎：store（存储）/ engine（WeKnora 桥）/ intents / chunkers /
 │                        #   retrievers / embedding / llm / evaluate（离线评测）/ telemetry
 ├── frontend/            # React 前端（Vite 工程：src 组件 + index.html + package.json，
 │                        #   build 产物输出到根 dist/ 供后端托管）
-├── tests/               # 离线自组织断言测试（12 个文件，310+ 断言，不依赖外部服务）
+├── tests/               # 离线自组织断言测试（23 个文件，679 条断言，不依赖外部服务）
 ├── docs/archive/        # 历史设计文档与报告归档（增量真相来源见 DEV_LOG.md）
 ├── DEV_LOG.md           # 开发日志：每个切片的背景/设计/测试/坑——唯一增量真相来源
 ├── Dockerfile           # 后端镜像（python:3.12-slim + 编译好的 dist）
@@ -89,7 +93,7 @@ npm run build                                     # 产出根目录 dist/ 供后
 ```bash
 # 全量离线测试（缺 faiss/bs4 时测试文件自带桩，无需额外安装）
 python tests/test_prd_sessions.py    # 单个文件
-for f in tests/test_*.py; do python "$f"; done   # 全部（22 文件，660 条断言）
+for f in tests/test_*.py; do python "$f"; done   # 全部（23 文件，679 条断言）
 ```
 
 ## MCP 接入（A5 stdio 桥 / A6 远程端点）
