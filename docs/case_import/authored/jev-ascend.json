@@ -1,0 +1,64 @@
+{
+  "case": "昇腾 Jev 决策模型适配",
+  "_note": "证据取自 2026-11-30 无头浏览器实测：8875 展示页四张成果卡（go=No/confidence 1.0、228→85ms、约 2.7×、vLLM-Ascend 0.18.0 · CANN 8.5.1、接口 /v1/systemone）\n  与 8876 体验页点「运行决策（演示版）」后左侧返回的演示 JSON（confidence 0.9427）和右侧「真实昇腾结果对照」（knowline No/1.0/83.1ms、jev No/0.999/85.1ms）。\n  01-showcase.png 是裁掉页脚的上半屏（页脚列了公开作品仓与权重来源链接，不放进对外配图）。体验页明确「CPU 演示逻辑 + 真实昇腾结果对照、不占用昇腾卡」，\n  文案照这个口径写，不把演示版说成真机推理。",
+  "detail": {
+    "coverImage": "/uploads/case/jev-ascend/01-showcase.png",
+    "descriptionImages": [
+      "/uploads/case/jev-ascend/01-showcase.png",
+      "/uploads/case/jev-ascend/02-demo-run.png"
+    ],
+    "coreFeatures": [
+      {
+        "title": "决策模型迁到昇腾环境跑通，结果可核对",
+        "description": "展示页直接给结论：KnowLine 适配在红灯样例上输出 go = No、confidence 1.0；推理在 Ascend910 上完成，走 Model Agent / vLLM-Ascend 链路，对外接口是 /v1/systemone，返回结构化的决策结果（选哪一项与置信度）。适配是否等价，用同一批样例在两侧对结果就能验。",
+        "highlights": ["Ascend910 真机推理", "接口 /v1/systemone", "红灯样例 confidence 1.0", "choice 决策字段"],
+        "image": "/uploads/case/jev-ascend/01-showcase.png"
+      },
+      {
+        "title": "推理延迟从 228 ms 压到 85 ms",
+        "description": "Jev-Omni 调优成果：无缓存 P50 从 228 ms 降到 85 ms，约 2.7 倍。手段是常驻 + 预热 + bf16 三件事——模型常驻避免每次拉起、请求前先预热把首包开销吃掉、权重与计算降到 bf16。体验页给出的真机对照延迟是 83.1 ms 与 85.1 ms，与展示页数字对得上。",
+        "highlights": ["228 → 85 ms", "无缓存 P50 口径", "常驻 + 预热 + bf16", "约 2.7 倍"],
+        "image": null
+      },
+      {
+        "title": "推理引擎与算子栈版本写死在页面上",
+        "description": "展示页标注推理引擎为 vLLM-Ascend 0.18.0，配套 CANN 8.5.1。版本固定写出来，客户复现或后续升级时不必猜环境，适配工作也不会变成「装好了但不知道装的是什么」。",
+        "highlights": ["vLLM-Ascend 0.18.0", "CANN 8.5.1", "版本对外可见", "可复现"],
+        "image": null
+      },
+      {
+        "title": "公网体验页：演示逻辑与真机结果并排",
+        "description": "8876 体验页左侧填 state 与 question，点「运行决策（演示版）」即时返回 JSON（实测 choice=No、confidence 0.9427，并给出 Yes/No 概率分布，note 标注为演示版启发式）；右侧「真实昇腾结果对照」同时显示 knowline 与 jev 两侧的真机结果：No / 1.0 / 83.1 ms 与 No / 0.999 / 85.1 ms。演示跑在 CPU 上，不占用昇腾卡。",
+        "highlights": ["左右并排对照", "概率分布可见", "不占用昇腾卡", "真机延迟同屏"],
+        "image": "/uploads/case/jev-ascend/02-demo-run.png"
+      }
+    ],
+    "operationInstructions": "1. 打开 {CARD_URL}，这是成果展示页：上方四张卡依次是 KnowLine 适配（go = No，红灯样例 · confidence 1.0）、Jev-Omni 调优（228 → 85 ms，无缓存 P50 · 约 2.7×）、推理引擎（vLLM-Ascend 0.18.0 · CANN 8.5.1）、接口（/v1/systemone，返回决策选项与置信度）。\n2. 页面中部「在线体验（演示版）」写清了口径：交互式决策试玩用 CPU 演示逻辑 + 真实昇腾结果对照，不占用昇腾卡。点「打开在线决策演示」进入体验页。\n3. 体验页左侧填 state 与 question（默认已带一条样例），点「运行决策（演示版）」。\n4. 左侧 JSON 立刻返回：mode 为 demo、choice 为 No、confidence 约 0.9427，probabilities 给出 Yes 与 No 两个概率，note 说明这是演示版启发式、真机结果见对照接口。\n5. 看右侧「真实昇腾结果对照」：knowline 一条是 No / confidence 1 / 延迟 83.1 ms，jev 一条是 No / confidence 0.999 / 延迟 85.1 ms，与展示页的 85 ms 口径一致。\n6. 换一条 state 再点一次，比较演示版与真机对照的结论是否一致——这是判断能不能替换现有决策入口的最直接做法。\n7. 需要看真机链路（Ascend910 + Model Agent + vLLM-Ascend 的部署与压测过程）请预约演示，我们现场把接口调用与延迟曲线跑给客户看。",
+    "applicationScenarios": [
+      {
+        "title": "算力要国产化，模型不能重训一遍",
+        "description": "在昇腾环境把已有决策模型跑通并对齐精度：红灯样例上真机 confidence 1.0，与适配前的判定一致，业务侧只换推理入口。",
+        "coreValue": "换算力平台不换业务逻辑，判定结果可核对",
+        "image": "/uploads/case/jev-ascend/01-showcase.png"
+      },
+      {
+        "title": "决策接口要卡在产线节拍里",
+        "description": "无缓存 P50 从 228 ms 降到 85 ms，一次判定加上下游调用仍能落在秒级节拍内；常驻 + 预热 + bf16 是可直接复用的调优路径。",
+        "coreValue": "首包不拖慢线，冷启动不再等几秒",
+        "image": null
+      },
+      {
+        "title": "对外要能自己验，而不是听我们说跑通了",
+        "description": "公网体验页把演示版输出与真机对照并排给出，客户自己填一条状态就能看到两侧结论与延迟，不需要我们代跑。",
+        "coreValue": "结论可自证，验收不靠口头承诺",
+        "image": "/uploads/case/jev-ascend/02-demo-run.png"
+      },
+      {
+        "title": "版本与接口写清楚，后续升级有依据",
+        "description": "引擎与算子栈版本（vLLM-Ascend 0.18.0 / CANN 8.5.1）和接口路径 /v1/systemone 都公示在页面上，客户运维接手时不用反推环境。",
+        "coreValue": "交付可维护，升级有基线",
+        "image": null
+      }
+    ]
+  }
+}

@@ -18,7 +18,7 @@
     "category": "rd",
     "scene": "",
     "alive": true,
-    "last_check": "2026-11-30T09:21:22.122787",
+    "last_check": "2026-11-30T14:43:53.295551",
     "scenario": "研发设计"
   },
   {
@@ -40,7 +40,7 @@
     "category": "rd",
     "scene": "eng-bom",
     "alive": true,
-    "last_check": "2026-11-30T09:21:22.125182",
+    "last_check": "2026-11-30T14:43:53.297992",
     "scenario": "研发设计"
   },
   {
@@ -62,7 +62,7 @@
     "category": "rd",
     "scene": "",
     "alive": true,
-    "last_check": "2026-11-30T09:21:22.127657",
+    "last_check": "2026-11-30T14:43:53.302533",
     "scenario": "研发设计"
   },
   {
@@ -84,7 +84,7 @@
     "category": "qc",
     "scene": "qa-visual",
     "alive": true,
-    "last_check": "2026-11-30T09:21:22.130626",
+    "last_check": "2026-11-30T14:43:53.305555",
     "scenario": "质量检测"
   },
   {
@@ -106,7 +106,7 @@
     "category": "qc",
     "scene": "",
     "alive": true,
-    "last_check": "2026-11-30T09:21:22.132541",
+    "last_check": "2026-11-30T14:43:53.307625",
     "scenario": "质量检测"
   },
   {
@@ -128,7 +128,7 @@
     "category": "asset",
     "scene": "adm-equip",
     "alive": true,
-    "last_check": "2026-11-30T09:21:22.136059",
+    "last_check": "2026-11-30T14:43:53.311228",
     "scenario": "生产制造"
   },
   {
@@ -150,7 +150,7 @@
     "category": "data",
     "scene": "qa-visual",
     "alive": true,
-    "last_check": "2026-11-30T09:21:22.137955",
+    "last_check": "2026-11-30T14:43:53.313223",
     "scenario": "其他"
   },
   {
@@ -172,7 +172,7 @@
     "category": "data",
     "scene": "",
     "alive": true,
-    "last_check": "2026-11-30T09:21:22.139840",
+    "last_check": "2026-11-30T14:43:53.315179",
     "scenario": "其他"
   },
   {
@@ -194,7 +194,7 @@
     "category": "platform",
     "scene": "",
     "alive": true,
-    "last_check": "2026-11-30T09:21:22.141826",
+    "last_check": "2026-11-30T14:43:53.317081",
     "scenario": "其他"
   },
   {
@@ -216,7 +216,7 @@
     "category": "market",
     "scene": "",
     "alive": true,
-    "last_check": "2026-11-30T09:21:22.145553",
+    "last_check": "2026-11-30T14:43:53.320661",
     "scenario": "售后服务"
   },
   {
@@ -238,7 +238,7 @@
     "category": "platform",
     "scene": "",
     "alive": true,
-    "last_check": "2026-11-30T09:21:22.147672",
+    "last_check": "2026-11-30T14:43:53.322639",
     "scenario": "其他"
   },
   {
@@ -260,7 +260,7 @@
     "category": "platform",
     "scene": "fin-reimburse",
     "alive": true,
-    "last_check": "2026-11-30T09:21:22.149817",
+    "last_check": "2026-11-30T14:43:53.324485",
     "scenario": "其他"
   },
   {
@@ -282,7 +282,7 @@
     "category": "prod",
     "scene": "",
     "alive": false,
-    "last_check": "2026-11-30T09:21:22.152668",
+    "last_check": "2026-11-30T14:43:53.326645",
     "scenario": "生产制造"
   },
   {
@@ -304,7 +304,7 @@
     "category": "prod",
     "scene": "",
     "alive": false,
-    "last_check": "2026-11-30T09:21:22.154813",
+    "last_check": "2026-11-30T14:43:53.328736",
     "scenario": "生产制造"
   },
   {
@@ -325,8 +325,8 @@
     "emoji": "⚡",
     "category": "prod",
     "scene": "",
-    "alive": false,
-    "last_check": "2026-11-30T09:21:22.156738",
+    "alive": true,
+    "last_check": "2026-11-30T14:43:53.331028",
     "scenario": "生产制造"
   },
   {
@@ -348,7 +348,7 @@
     "category": "asset",
     "scene": "",
     "alive": false,
-    "last_check": "2026-11-30T09:21:22.159094",
+    "last_check": "2026-11-30T14:43:53.333131",
     "scenario": "生产制造"
   },
   {
@@ -370,7 +370,7 @@
     "category": "asset",
     "scene": "",
     "alive": false,
-    "last_check": "2026-11-30T09:21:22.161265",
+    "last_check": "2026-11-30T14:43:53.335222",
     "scenario": "生产制造"
   },
   {
@@ -392,7 +392,7 @@
     "category": "asset",
     "scene": "adm-it",
     "alive": false,
-    "last_check": "2026-11-30T09:21:22.163421",
+    "last_check": "2026-11-30T14:43:53.337530",
     "scenario": "生产制造"
   },
   {
@@ -414,7 +414,7 @@
     "category": "asset",
     "scene": "",
     "alive": false,
-    "last_check": "2026-11-30T09:21:22.165849",
+    "last_check": "2026-11-30T14:43:53.340039",
     "scenario": "生产制造"
   },
   {
@@ -436,7 +436,7 @@
     "category": "asset",
     "scene": "",
     "alive": false,
-    "last_check": "2026-11-30T09:21:22.167828",
+    "last_check": "2026-11-30T14:43:53.342100",
     "scenario": "生产制造"
   },
   {
@@ -458,7 +458,7 @@
     "category": "platform",
     "scene": "",
     "alive": false,
-    "last_check": "2026-11-30T09:21:22.169698",
+    "last_check": "2026-11-30T14:43:53.344273",
     "scenario": "其他"
   },
   {
@@ -480,7 +480,7 @@
     "category": "platform",
     "scene": "",
     "alive": false,
-    "last_check": "2026-11-30T09:21:22.171661",
+    "last_check": "2026-11-30T14:43:53.346789",
     "scenario": "其他"
   },
   {
@@ -502,7 +502,7 @@
     "category": "platform",
     "scene": "",
     "alive": false,
-    "last_check": "2026-11-30T09:21:22.174274",
+    "last_check": "2026-11-30T14:43:53.348817",
     "scenario": "其他"
   },
   {
@@ -524,7 +524,7 @@
     "category": "market",
     "scene": "biz-cs",
     "alive": false,
-    "last_check": "2026-11-30T09:21:22.176259",
+    "last_check": "2026-11-30T14:43:53.350961",
     "scenario": "售后服务"
   },
   {
@@ -546,7 +546,7 @@
     "category": "market",
     "scene": "",
     "alive": false,
-    "last_check": "2026-11-30T09:21:22.178232",
+    "last_check": "2026-11-30T14:43:53.354083",
     "scenario": "售后服务"
   },
   {
@@ -568,7 +568,7 @@
     "category": "platform",
     "scene": "",
     "alive": false,
-    "last_check": "2026-11-30T09:21:22.180752",
+    "last_check": "2026-11-30T14:43:53.356172",
     "scenario": "其他"
   },
   {
@@ -590,7 +590,7 @@
     "category": "data",
     "scene": "qa-visual",
     "alive": false,
-    "last_check": "2026-11-30T09:21:22.182786",
+    "last_check": "2026-11-30T14:43:53.358314",
     "scenario": "其他"
   },
   {
@@ -612,7 +612,7 @@
     "category": "rd",
     "scene": "",
     "alive": false,
-    "last_check": "2026-11-30T09:21:22.184881",
+    "last_check": "2026-11-30T14:43:53.360945",
     "scenario": "研发设计"
   },
   {
@@ -634,7 +634,7 @@
     "category": "platform",
     "scene": "",
     "alive": false,
-    "last_check": "",
+    "last_check": "2026-11-30T14:43:53.360955",
     "scenario": "其他"
   },
   {
@@ -656,7 +656,7 @@
     "category": "platform",
     "scene": "",
     "alive": false,
-    "last_check": "",
+    "last_check": "2026-11-30T14:43:53.360958",
     "scenario": "其他"
   },
   {
@@ -678,7 +678,7 @@
     "category": "asset",
     "scene": "",
     "alive": false,
-    "last_check": "",
+    "last_check": "2026-11-30T14:43:53.360960",
     "scenario": "生产制造"
   },
   {
@@ -700,7 +700,7 @@
     "category": "qc",
     "scene": "",
     "alive": false,
-    "last_check": "",
+    "last_check": "2026-11-30T14:43:53.360963",
     "scenario": "质量检测"
   },
   {
@@ -722,7 +722,7 @@
     "category": "asset",
     "scene": "",
     "alive": false,
-    "last_check": "",
+    "last_check": "2026-11-30T14:43:53.360966",
     "scenario": "生产制造"
   },
   {
@@ -744,7 +744,7 @@
     "category": "asset",
     "scene": "",
     "alive": false,
-    "last_check": "",
+    "last_check": "2026-11-30T14:43:53.360968",
     "scenario": "生产制造"
   },
   {
@@ -766,7 +766,7 @@
     "category": "asset",
     "scene": "",
     "alive": false,
-    "last_check": "",
+    "last_check": "2026-11-30T14:43:53.360971",
     "scenario": "其他"
   },
   {
@@ -788,7 +788,7 @@
     "category": "rd",
     "scene": "",
     "alive": false,
-    "last_check": "",
+    "last_check": "2026-11-30T14:43:53.360974",
     "scenario": "生产制造"
   },
   {
@@ -810,7 +810,29 @@
     "category": "market",
     "scene": "",
     "alive": false,
-    "last_check": "",
+    "last_check": "2026-11-30T14:43:53.360977",
     "scenario": "售后服务"
+  },
+  {
+    "id": "dbbae0bde39b07d7",
+    "name": "智训工作台",
+    "role": "AutoML 自动训练",
+    "desc": "上传数据后自动完成特征处理、模型选型与超参搜索，输出可用的分类或回归模型，降低建模门槛。",
+    "url": "http://47.115.223.159:8091",
+    "heartbeatUrl": "",
+    "image": "",
+    "caps": [
+      "自动特征处理",
+      "多模型对比",
+      "超参搜索",
+      "模型导出"
+    ],
+    "color": "#f59e0b",
+    "emoji": "🤖",
+    "category": "data",
+    "scene": "",
+    "scenario": "其他",
+    "alive": true,
+    "last_check": ""
   }
 ]

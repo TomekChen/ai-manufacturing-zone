@@ -209,7 +209,9 @@ check("方盒沙箱卡片不给访问地址", fanghe is not None and not fanghe.
       fanghe and fanghe.get("url"))
 with open(os.path.join(_ROOT, "data", "case_details_seed.json"), encoding="utf-8") as f:
     shipped = json.load(f)
-check("出厂种子里没有方盒沙箱详情", fanghe is not None and fanghe["id"] not in shipped)
+check("出厂种子里的方盒详情来自手写稿", fanghe is not None
+      and shipped.get(fanghe["id"], {}).get("source") == {"authored": "fanghe.json"},
+      fanghe and shipped.get(fanghe["id"], {}).get("source"))
 check("仓库手写稿并入条数", merged == len([f for f in os.listdir(imp.AUTHORED_DIR)
                                      if f.endswith(".json")]), merged)
 for fname in sorted(os.listdir(imp.AUTHORED_DIR)):

@@ -1,0 +1,64 @@
+{
+  "case": "数联 DataLink",
+  "_note": "证据取自 2026-11-30 无头浏览器实测 8812：填「点名/地址/单位」点「添加点位」真新增一条 1#炉温，采集点位与在线点位从 4/4 变成 5/5，\n  两张截图（01-main 初始四点、02-point-added 新增后五点）都是这个动作的实拍。页面自带「演示模拟器 simulated://localhost」，\n  对外文案照实写：协议接入用连接串示例说明，不谎称现场已接了哪台 PLC。页脚的上游驱动署名属于开源许可署名，保留在页面里，但不写进对外文案。",
+  "detail": {
+    "coverImage": "/uploads/case/datalink/01-main.png",
+    "descriptionImages": [
+      "/uploads/case/datalink/01-main.png",
+      "/uploads/case/datalink/02-point-added.png"
+    ],
+    "coreFeatures": [
+      {
+        "title": "三种接入方式，一条连接串说清",
+        "description": "设备连接区支持 Modbus TCP、西门子 S7 与模拟演示三类目标，添加连接时按协议填连接串：Modbus 写 modbus-tcp://192.168.0.10:502，S7 写 s7://192.168.0.20?remote-rack=0&remote-slot=0，先用 simulated://localhost 把点位与曲线跑通再接真机。页面顶部实时汇总设备连接、采集点位、在线点位三个计数。",
+        "highlights": ["Modbus TCP", "西门子 S7", "模拟演示先验证", "连接数与点位数同屏"],
+        "image": "/uploads/case/datalink/01-main.png"
+      },
+      {
+        "title": "点位表就是采集结果表，不用另开监控页",
+        "description": "实时点位表按「点名 / 所属连接 / 地址 / 最新值 / 状态 / 趋势 / 周期 / 操作」排列，实测四条点位：温度传感器 50.66℃、管道压力 1.1MPa、电机转速 894.35rpm、液位高度 5.52m，状态列显示在线，周期分别为 2s、2s、2s、3s，趋势列直接画近 180 点曲线。",
+        "highlights": ["带单位的最新值", "近 180 点趋势", "逐点采集周期", "在线状态一眼可辨"],
+        "image": "/uploads/case/datalink/02-point-added.png"
+      },
+      {
+        "title": "地址语法按协议分开写，配错当场就能看出来",
+        "description": "添加点位时页面给出各协议的地址写法：模拟用 RANDOM/temperature:REAL（类型可选 REAL/INT/BOOL），Modbus 用 holding-register:1:INT、coil:1:BOOL，S7 用 %I0.0、%DB1.DBD4:REAL。实测填「1#炉温 + RANDOM/furnace_temp:REAL」提交后，采集点位与在线点位同步从 4 变 5，新行立刻出现在表尾并开始刷新数值。",
+        "highlights": ["点名+地址+单位三填", "类型 REAL/INT/BOOL", "新增即参与采集", "计数同步校验"],
+        "image": null
+      },
+      {
+        "title": "给上层留好取数口子",
+        "description": "点位统一带点名、地址、周期与最新值，采集结果按点位落库，供看板、告警与智能体直接取数；产线接入时只改连接串和地址，不改上层分析。",
+        "highlights": ["点位结构化", "周期可配", "上层只读点位", "换协议不改分析"],
+        "image": null
+      }
+    ],
+    "operationInstructions": "1. 打开 {CARD_URL}，先看顶部三个计数：设备连接、采集点位、在线点位。\n2. 「设备连接」区选协议标签（Modbus TCP / 西门子 S7 / 模拟演示），按下方连接串示例填地址，点「添加连接」；演示环境里 simulated://localhost 显示「已连接」。\n3. 在「实时点位」表核对每条点位：点名、所属连接、地址、最新值（带单位）、状态、趋势与周期。\n4. 点「添加点位」，填点名（如 1#炉温）、地址（如 RANDOM/furnace_temp:REAL）、单位，提交后新行出现在表尾，顶部采集点位与在线点位计数各加一。\n5. 需要停某路数据时，用行末「✕」删除该点位或删除整条连接，计数随之回落。\n6. 接真机时只改两样：连接串换成现场 PLC 的 IP 与端口，地址换成 PLC 程序里的实际变量地址（Modbus 用 holding-register:1:INT，S7 用 %DB1.DBD4:REAL）。\n7. 采集稳定性用「状态」列与趋势曲线判断：状态持续在线、曲线连续刷新即说明周期内都取到了数。\n8. 演示环境的数据来自内置模拟器，数值会随机变化；接现场后同样的表格里读的是真实工艺量。",
+    "applicationScenarios": [
+      {
+        "title": "老设备没有联网口，先靠数采把工艺量拿上来",
+        "description": "产线上的 Modbus TCP 仪表与西门子 PLC 用一条连接串接入，温度、压力、转速、液位统一进一张点位表，不必为老设备改程序。",
+        "coreValue": "不换 PLC、不改工艺程序，也能拿到连续工艺数据",
+        "image": "/uploads/case/datalink/01-main.png"
+      },
+      {
+        "title": "上MES/看板之前先把点位口径定下来",
+        "description": "点名、地址、单位、周期在网关侧一次配好，上层系统按点名取数；后续加点位只是加一行，不动看板与工单逻辑。",
+        "coreValue": "数据接入与业务系统解耦，加测点不用改上层",
+        "image": "/uploads/case/datalink/02-point-added.png"
+      },
+      {
+        "title": "设备状态与能耗分析要连续量",
+        "description": "近 180 点趋势与 2s/3s 采集周期足够支撑停机识别、空转识别与单耗核算，不必额外上高频采集系统。",
+        "coreValue": "用秒级采集支撑状态判断，成本远低于高频数采方案",
+        "image": null
+      },
+      {
+        "title": "给质量与智能体供数",
+        "description": "检测、预测类智能体需要工艺侧上下文（炉温、压力、转速），网关把这些量按点位结构化输出，智能体直接引用。",
+        "coreValue": "AI 分析不再只靠人工录入的班报数据",
+        "image": null
+      }
+    ]
+  }
+}

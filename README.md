@@ -59,7 +59,7 @@
 │                        #   retrievers / embedding / llm / evaluate（离线评测）/ telemetry
 ├── frontend/            # React 前端（Vite 工程：src 组件 + index.html + package.json，
 │                        #   build 产物输出到根 dist/ 供后端托管）
-├── tests/               # 离线自组织断言测试（24 个文件，722 条断言，不依赖外部服务）
+├── tests/               # 离线自组织断言测试（24 个文件，758 条断言，不依赖外部服务）
 ├── docs/archive/        # 历史设计文档与报告归档（增量真相来源见 DEV_LOG.md）
 ├── DEV_LOG.md           # 开发日志：每个切片的背景/设计/测试/坑——唯一增量真相来源
 ├── Dockerfile           # 后端镜像（python:3.12-slim + 编译好的 dist）
@@ -93,7 +93,7 @@ npm run build                                     # 产出根目录 dist/ 供后
 ```bash
 # 全量离线测试（缺 faiss/bs4 时测试文件自带桩，无需额外安装）
 python tests/test_prd_sessions.py    # 单个文件
-for f in tests/test_*.py; do python "$f"; done   # 全部（24 文件，722 条断言）
+for f in tests/test_*.py; do python "$f"; done   # 全部（24 文件，758 条断言）
 ```
 
 ## MCP 接入（A5 stdio 桥 / A6 远程端点）
