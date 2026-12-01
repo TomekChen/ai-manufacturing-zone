@@ -1748,3 +1748,39 @@ Slice 5 离线 RAGAS-lite 手动评测 + 抽样裁判。
 **质量**：全量回归 24 文件 **758** 条断言 0 失败（`tests/test_case_import.py` 73→79：手写稿从 5 份涨到 7 份后，逐份断言核心功能与场景齐备、操作说明成段、配图文件在磁盘、正文无内部字样；出厂种子的两条总账改为 189 张图全部在盘）。方盒那条「出厂种子里没有方盒沙箱详情」的断言按新口径改成「出厂种子里的方盒详情来自手写稿」（断言 `source == {"authored": "fanghe.json"}`），而不是删掉——这条断言本来就是防止有人顺手把平台模板稿搬回来的门禁。README 的测试规模同步为 24 文件 758 条。
 
 **待办**：本节新增——豆瓣代理停用对 NAS 侧 MoonTV 海报的实际影响待确认（要恢复就先给它换端口）、3200 仍是公网可直接访问的未完成原型（加访问口令或下掉）、AI CAD 界面技能下拉仍显示 `(build123d)` 这个库名（属可见 UI 标签，本轮只改了模型标识）、方盒另外三页的上游痕迹要不要连界面一起改掉再补配图；沿用上节——后台可视化编辑详情的表单、语料裸文件名重采、体检纳入依赖服务可达性、文案出稿前数字校验、兑换码模块、首页滚动动画 6 张静帧。
+
+## 五十九、A18 三件收尾：豆瓣代理搬去 8890、AI CAD 界面去库名、3200 查明是纯模拟前端（2026-12-01）
+
+**起因**：老板对上节待办三条给了指令。①「3200 是什么原型？」——要事实依据，好决定是加访问口令还是下掉；②「豆瓣代理你换一个空闲端口，我去加规则」——服务器侧迁走，安全组由老板放行；③「AI CAD 的就按你的建议来」——把技能下拉里的库名标签去掉。
+
+**做了什么**：
+
+1. A17 遗留①：豆瓣读书代理从 8091 迁到 **8890**，并把端口从代码里提出来改成环境变量。`/opt/douban-proxy/proxy.py` 加 `PORT = int(os.environ.get("DOUBAN_PROXY_PORT", "8890"))`（2727→2887 字节，原文件与 unit 都留了 `.bak-20261201111305`），`douban-proxy.service` 加一行 `Environment=DOUBAN_PROXY_PORT=8890`——下次再换端口不必动代码。8091 交还给智训工作台，`ss` 确认 8091 由 docker-proxy 持有、8890 由 python3 持有，两个服务不再抢端口。
+2. A17 遗留③：AI CAD 工作台的界面文案去库名，一共 8 处。服务端 `SKILL_LABELS` 里 4 个标签去掉括号库名（`STEP 参数化建模`、`2D DXF 工程图`、`标准件库`、`AGV底盘参数化建模`）、构建阶段进度文案从「正在调用 build123d 构建三维模型」改成「正在构建三维模型」、前端 `GenerateWorkspace.jsx` 那条兜底 label 与已构建产物 `dist/assets/index-DDv5Zdn7.js` 各 1 处、`skills/agv/SKILL.md` 的 description 去掉 `(CadQuery)`。改动脚本幂等（`backups/debrand_skill_labels_20261201.py`），4 个被改文件 + compose 全部有 `.bak-20261201111758`。
+3. 顺手还掉一笔技术债：A17 为了不发版给 `generate_cad.py` 挂的只读热补丁挂载，这次重建镜像后删掉了（`docker cp` 出来的镜像内文件与宿主机文件 `diff` 完全一致，行为不变）。所有 `.bak` 与构建日志归位到 `/data/projects/ai-cad-studio/backups/`（1.2M），不再散在源码树和 `dist/assets/` 里被当作产物。
+4. A17 遗留②：3200 的实质查清了——`fanghe-sandbox` 容器是 `nginx:alpine` 裸挂一个 1.6M 的 Vite 构建产物目录，**没有任何后端**；目录里有 `mockServiceWorker.js`（9120 字节），产物里命中 `VITE_USE_MOCK`，也就是说页面所有「创建沙箱 / 申请 GPU / 实例列表」的响应都是浏览器内假造的，页面右上角也常驻「模拟开启」标记。登录是前端硬编码的演示账号 `admin`/`admin`，这行文案明写在产物和 `downloads/DEPLOY.md` 里。而 `/downloads/fanghe-sandbox-console-src.zip`（197285 字节、117 个文件）公网直接 200 可下载，包里带着 `SPDX-License-Identifier: Apache-2.0` 和 `cube*` 上游命名。
+5. 关键点：**这个原型和专区没有耦合**。方盒卡片 `url` 是空的，客户只能「查看详情 + 预约演示」，`data/projects.json` 与出厂种子里没有任何指向 3200 的引用（全量 grep 唯一的「3200」命中是某个 UUID 的中间 4 位）。3200 只是上节写手写稿时的截图取证来源，取证已完成、配图已落到 8804 的 `data/uploads/case/fanghe/`。
+
+**取证数字**：
+
+- 代理端到端：经 8890 抓 `movie.douban.com/top250` 得 60615 字节；从榜单里取第一个海报 `p2936346968.webp` 得 **200 image/webp 20358 字节**；SSRF 拦截仍生效——`url=http://127.0.0.1:8804/` 得 **403**。首测三种拼接形状全 502 是我凭空造了个不存在的 photo ID，返回体写明 `HTTP Error 404`，不是代理坏了。
+- AI CAD 真实生成回归（因为标签会被拼进系统提示词，改文案等于改提示词）：提示词「建一个圆柱，直径 20mm，高 50mm，顶部倒角 2mm」→ 87 个流式事件（status 4 / token 82 / done 1），`done.result.ok = true`，首轮构建失败后自动修正 1 次成功，落盘 `cad_20261201_112905_r1/output.step` + GLB；模型仍写对 `chamfer(top_edge, length=2.0)` 的两参数签名，说明去掉标签里的库名没把建模依据一起弄丢（依据来自提示词里那段 build123d 0.11 API 速查和技能正文）。
+- 无头浏览器（1600×950 干净视角）：点开技能选择器，12 项文案全部无库名；首屏连续采样 40×60ms，`(build123d)` 闪现 **0 次**；`/_generate/config` 回 `model: 云端大模型`。
+- 线上端口：8804 / 8091 / 8800 / 3200 全 200；`douban-proxy` enabled + active 且监听 8890。
+
+**待老板动作**：安全组放行 **TCP 8890 入方向**（本机侧现在打 `http://47.115.223.159:8890/dp?url=...` 是超时，对照 8804 是 200，说明只差规则）。放行后 NAS 侧 MoonTV 的图片代理前缀要同步从 `http://47.115.223.159:8091/dp?url=` 改成 `http://47.115.223.159:8890/dp?url=`。8091 的消费方不在本机——全盘 grep 只有 `autogluon-studio/docker-compose.yml` 命中，属噪声。
+
+**明确没动、要老板定的**：① AI CAD「添加模型」对话框里的 `PROVIDER_PRESETS` 列了百炼/DeepSeek/OpenAI/Moonshot/智谱/Ollama 和 `qwen3.8-max-preview`、`gpt-4o` 这类型号示例，这是 BYO-Key 功能本身要的东西，收了就不能自带密钥，先只报告；② 生成出来的 Python 代码正文必然有 `from build123d import *`（那是真正执行的建模引擎），除非换引擎，否则代码面板去不掉；③ 技能说明里保留的生态兼容表述：`step.parts` 标准件平台、`Bambu Lab` 打印机、`SolidWorks` 导入、`MoveIt2` 规划、`GLSL SDF`。3200 的处置我的建议是**停掉容器**（目录留在 `/data/projects/fanghe-sandbox`，要看随时 `docker compose up -d` 起），比加口令干净：反正它没有真实后端，客户拿到的演示也全是假数据，而源码包和 `admin/admin` 一直挂在公网上是净风险。
+
+**坑**：
+
+1. **改界面标签等于改提示词**。`SKILL_LABELS` 的 label 不只用于下拉展示，还被 `_BASE_ROLE` 拼进「你加载了『{label}』技能」这句系统提示。所以「只是改个文案」也必须跑一次真实生成回归，不能只看界面。
+2. **备份文件放错地方会被算进产物**。一开始把 `index-DDv5Zdn7.js.bak-*` 丢在 `dist/assets/` 里，统计产物里 `build123d` 命中数直接从 1 变 2，差点误判没改干净。项目根和 `dist/` 都是镜像构建上下文（这项目**没有 `.dockerignore`），备份一律先挪进 `backups/`。
+3. **构建没结束就 `up -d` 会起在旧镜像**。第一次 `up -d` 撞上构建还在 `exporting layers`，容器用的仍是上一个 tag；等日志出现 `naming to docker.io/library/... done` 且构建进程退出后再 `up -d`，`docker inspect` 的 IMAGE 才变成 `49ebd22ea0de`。判断依据要用镜像 ID，不能用「容器刚重启」。
+4. **`cd X && nohup … &` 会把 `cd` 一起送进后台子 shell**。后面前台的 `tail build-debrand.log` 因而在 home 目录报文件不存在。远端命令里的路径一律写绝对路径。
+5. **首次构建失败不算回归破坏**。流式事件里 `stage=retry`「正在自动修正代码（第 1/2 次）」是这个产品既有的修正回路，最终 `ok: true` 出件即算通过。
+6. **AI CAD 的源码目录不是 git 仓**，`/data/projects/ai-cad-studio` 上的改动只能靠 `.bak` 回滚。以后再动它，先考虑纳入版本控制。
+
+**质量**：专区本仓零代码改动（本轮动的是服务器上两个外部项目），758 条断言基线不变；`data/case_details_seed.json` 未动，md5 仍是 `b1e4cf4e7379ae8991b25482afe08b9c`，无需重传种子与配图。
+
+**待办**：本节新增——3200 建议停容器（等老板拍板）、AI CAD「添加模型」里的供应商与型号示例要不要一并收、`app/skills/*/SKILL.md` 正文里的上游名是否清理、方盒另外三页的上游痕迹；沿用上节——方盒其余页面重做配图、后台可视化编辑详情的表单、语料裸文件名重采、体检纳入依赖服务可达性、兑换码模块、首页滚动动画 6 张静帧。
